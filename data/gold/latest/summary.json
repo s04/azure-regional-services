@@ -1,14 +1,306 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
-      "removed": 0,
-      "removedSamples": [],
-      "stateChanged": 0,
-      "stateChangedSamples": []
+      "added": 19,
+      "addedSamples": [
+        {
+          "geography": "India",
+          "offering": "API Management",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "App Service",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "App Service",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "App Service Premium v3",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure AI Search",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure Stream Analytics",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Consumption Plan",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Dedicated Plan",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Dedicated Plan Linux",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Premium Plan",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Functions",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Premium Plan Linux",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Key Vault",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Logic Apps",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Network Watcher",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Network Watcher",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Traffic Analytics",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Machines",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Ddsv5-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Machines",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Dlsv5-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Network",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Microsoft Foundry",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Azure Document Intelligence",
+          "state": "GA"
+        }
+      ],
+      "removed": 5,
+      "removedSamples": [
+        {
+          "geography": "India",
+          "offering": "Backup",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Redis Cache",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Machines",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Dedicated Host",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Machines",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Mv2 SKL-series",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Virtual Machines",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "NDasr A100 v4-Series",
+          "state": "GA"
+        }
+      ],
+      "stateChanged": 4,
+      "stateChangedSamples": [
+        {
+          "from": "Preview",
+          "offering": "Microsoft Foundry",
+          "region": "West Europe",
+          "sku": "Azure Content Understanding",
+          "to": "GA"
+        },
+        {
+          "from": "Preview",
+          "offering": "Microsoft Foundry",
+          "region": "West US",
+          "sku": "Azure Content Understanding",
+          "to": "GA"
+        },
+        {
+          "from": "Preview",
+          "offering": "Microsoft Foundry",
+          "region": "West US 2",
+          "sku": "Azure Content Understanding",
+          "to": "GA"
+        },
+        {
+          "from": "Preview",
+          "offering": "Microsoft Foundry",
+          "region": "West US 3",
+          "sku": "Azure Content Understanding",
+          "to": "GA"
+        }
+      ]
     },
-    "dataHash": "045c49aa32747df79c6c91ab4fff0594801f55f73ebffe8e7be3c0f95f45bd2f",
+    "dataHash": "812f5bdfc12c16650fe22076d9f3449b86ee889d0f0b2c916896778214a6cd14",
     "summary": {
       "geographies": [
         {
@@ -65,7 +357,7 @@
         },
         {
           "geography": "India",
-          "rowCount": 821
+          "rowCount": 834
         },
         {
           "geography": "Indonesia",
@@ -77,7 +369,7 @@
         },
         {
           "geography": "Italy",
-          "rowCount": 251
+          "rowCount": 252
         },
         {
           "geography": "Japan",
@@ -162,6 +454,15 @@
         },
         {
           "geographyCount": 33,
+          "offering": "App Service",
+          "regionCount": 68,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 169
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "Azure Cosmos DB",
           "regionCount": 68,
           "skuCount": 1,
@@ -209,6 +510,17 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Functions",
+          "regionCount": 68,
+          "skuCount": 9,
+          "stateCounts": {
+            "Closing Down": 35,
+            "GA": 435,
+            "Preview": 30
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "IP Services",
           "regionCount": 68,
           "skuCount": 5,
@@ -222,7 +534,7 @@
           "regionCount": 68,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 194
+            "GA": 195
           }
         },
         {
@@ -232,7 +544,7 @@
           "skuCount": 8,
           "stateCounts": {
             "Closing Down": 74,
-            "GA": 290
+            "GA": 289
           }
         },
         {
@@ -287,7 +599,7 @@
           "skuCount": 162,
           "stateCounts": {
             "Closing Down": 643,
-            "GA": 4575,
+            "GA": 4574,
             "Preview": 39
           }
         },
@@ -297,16 +609,7 @@
           "regionCount": 68,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 203
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "App Service",
-          "regionCount": 67,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 167
+            "GA": 204
           }
         },
         {
@@ -321,16 +624,6 @@
           }
         },
         {
-          "geographyCount": 32,
-          "offering": "Backup",
-          "regionCount": 67,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 80,
-            "Preview": 12
-          }
-        },
-        {
           "geographyCount": 33,
           "offering": "Cloud Services",
           "regionCount": 67,
@@ -338,17 +631,6 @@
           "stateCounts": {
             "Closing Down": 67,
             "GA": 292
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Functions",
-          "regionCount": 67,
-          "skuCount": 9,
-          "stateCounts": {
-            "Closing Down": 35,
-            "GA": 429,
-            "Preview": 30
           }
         },
         {
@@ -396,6 +678,16 @@
           "stateCounts": {
             "GA": 147,
             "Preview": 28
+          }
+        },
+        {
+          "geographyCount": 32,
+          "offering": "Backup",
+          "regionCount": 66,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 79,
+            "Preview": 12
           }
         },
         {
@@ -561,7 +853,7 @@
           "regionCount": 63,
           "skuCount": 2,
           "stateCounts": {
-            "GA": 109,
+            "GA": 110,
             "Preview": 11
           }
         },
@@ -596,11 +888,29 @@
         {
           "geographyCount": 31,
           "offering": "Logic Apps",
-          "regionCount": 61,
+          "regionCount": 62,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 106,
+            "GA": 107,
             "Preview": 10
+          }
+        },
+        {
+          "geographyCount": 29,
+          "offering": "Network Watcher",
+          "regionCount": 61,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 111
+          }
+        },
+        {
+          "geographyCount": 26,
+          "offering": "API Management",
+          "regionCount": 60,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 60
           }
         },
         {
@@ -623,15 +933,6 @@
           }
         },
         {
-          "geographyCount": 29,
-          "offering": "Network Watcher",
-          "regionCount": 60,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 109
-          }
-        },
-        {
           "geographyCount": 31,
           "offering": "Standby Pool",
           "regionCount": 60,
@@ -639,15 +940,6 @@
           "stateCounts": {
             "GA": 57,
             "Preview": 3
-          }
-        },
-        {
-          "geographyCount": 26,
-          "offering": "API Management",
-          "regionCount": 59,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 59
           }
         },
         {
@@ -762,8 +1054,8 @@
           "skuCount": 26,
           "stateCounts": {
             "Closing Down": 150,
-            "GA": 453,
-            "Preview": 23
+            "GA": 458,
+            "Preview": 19
           }
         },
         {
@@ -776,21 +1068,21 @@
           }
         },
         {
+          "geographyCount": 30,
+          "offering": "Azure AI Search",
+          "regionCount": 54,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 122
+          }
+        },
+        {
           "geographyCount": 26,
           "offering": "Azure Synapse Analytics",
           "regionCount": 54,
           "skuCount": 1,
           "stateCounts": {
             "GA": 54
-          }
-        },
-        {
-          "geographyCount": 30,
-          "offering": "Azure AI Search",
-          "regionCount": 53,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 121
           }
         },
         {
@@ -2348,8 +2640,8 @@
           "skuCount": 426,
           "stateCounts": {
             "Closing Down": 55,
-            "GA": 350,
-            "Preview": 21
+            "GA": 351,
+            "Preview": 20
           }
         },
         {
@@ -2432,8 +2724,8 @@
           "skuCount": 388,
           "stateCounts": {
             "Closing Down": 45,
-            "GA": 330,
-            "Preview": 13
+            "GA": 331,
+            "Preview": 12
           }
         },
         {
@@ -2504,8 +2796,8 @@
           "skuCount": 356,
           "stateCounts": {
             "Closing Down": 40,
-            "GA": 300,
-            "Preview": 16
+            "GA": 301,
+            "Preview": 15
           }
         },
         {
@@ -2516,8 +2808,8 @@
           "skuCount": 345,
           "stateCounts": {
             "Closing Down": 30,
-            "GA": 305,
-            "Preview": 10
+            "GA": 306,
+            "Preview": 9
           }
         },
         {
@@ -2731,10 +3023,10 @@
           "offeringCount": 92,
           "region": "Italy North",
           "regionFlags": [],
-          "skuCount": 251,
+          "skuCount": 252,
           "stateCounts": {
             "Closing Down": 14,
-            "GA": 232,
+            "GA": 233,
             "Preview": 5
           }
         },
@@ -3172,15 +3464,15 @@
         },
         {
           "geography": "India",
-          "offeringCount": 34,
+          "offeringCount": 39,
           "region": "India South Central",
           "regionFlags": [
             "early_access"
           ],
-          "skuCount": 97,
+          "skuCount": 110,
           "stateCounts": {
             "Closing Down": 7,
-            "GA": 89,
+            "GA": 102,
             "Preview": 1
           }
         }
@@ -3593,12 +3885,12 @@
           "state": "Closing Down"
         }
       ],
-      "rowCount": 17265,
+      "rowCount": 17279,
       "skuCount": 520,
       "stateCounts": {
         "Closing Down": 1604,
-        "GA": 15273,
-        "Preview": 388
+        "GA": 15291,
+        "Preview": 384
       },
       "topOfferingsByRegionCount": [
         {
@@ -3608,6 +3900,15 @@
           "skuCount": 4,
           "stateCounts": {
             "GA": 125
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "App Service",
+          "regionCount": 68,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 169
           }
         },
         {
@@ -3659,6 +3960,17 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Functions",
+          "regionCount": 68,
+          "skuCount": 9,
+          "stateCounts": {
+            "Closing Down": 35,
+            "GA": 435,
+            "Preview": 30
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "IP Services",
           "regionCount": 68,
           "skuCount": 5,
@@ -3672,7 +3984,7 @@
           "regionCount": 68,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 194
+            "GA": 195
           }
         },
         {
@@ -3682,7 +3994,7 @@
           "skuCount": 8,
           "stateCounts": {
             "Closing Down": 74,
-            "GA": 290
+            "GA": 289
           }
         },
         {
@@ -3737,7 +4049,7 @@
           "skuCount": 162,
           "stateCounts": {
             "Closing Down": 643,
-            "GA": 4575,
+            "GA": 4574,
             "Preview": 39
           }
         },
@@ -3747,16 +4059,7 @@
           "regionCount": 68,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 203
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "App Service",
-          "regionCount": 67,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 167
+            "GA": 204
           }
         },
         {
@@ -3771,16 +4074,6 @@
           }
         },
         {
-          "geographyCount": 32,
-          "offering": "Backup",
-          "regionCount": 67,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 80,
-            "Preview": 12
-          }
-        },
-        {
           "geographyCount": 33,
           "offering": "Cloud Services",
           "regionCount": 67,
@@ -3788,17 +4081,6 @@
           "stateCounts": {
             "Closing Down": 67,
             "GA": 292
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Functions",
-          "regionCount": 67,
-          "skuCount": 9,
-          "stateCounts": {
-            "Closing Down": 35,
-            "GA": 429,
-            "Preview": 30
           }
         },
         {
@@ -3837,6 +4119,16 @@
             "Closing Down": 50,
             "GA": 121
           }
+        },
+        {
+          "geographyCount": 32,
+          "offering": "Azure Database for PostgreSQL",
+          "regionCount": 66,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 147,
+            "Preview": 28
+          }
         }
       ],
       "topRegionsByOfferingCount": [
@@ -3860,8 +4152,8 @@
           "skuCount": 426,
           "stateCounts": {
             "Closing Down": 55,
-            "GA": 350,
-            "Preview": 21
+            "GA": 351,
+            "Preview": 20
           }
         },
         {
@@ -3944,8 +4236,8 @@
           "skuCount": 388,
           "stateCounts": {
             "Closing Down": 45,
-            "GA": 330,
-            "Preview": 13
+            "GA": 331,
+            "Preview": 12
           }
         },
         {
@@ -4016,8 +4308,8 @@
           "skuCount": 356,
           "stateCounts": {
             "Closing Down": 40,
-            "GA": 300,
-            "Preview": 16
+            "GA": 301,
+            "Preview": 15
           }
         },
         {
@@ -4028,8 +4320,8 @@
           "skuCount": 345,
           "stateCounts": {
             "Closing Down": 30,
-            "GA": 305,
-            "Preview": 10
+            "GA": 306,
+            "Preview": 9
           }
         },
         {
@@ -4143,7 +4435,7 @@
       ]
     }
   },
-  "generatedAt": "2026-07-06T11:03:54Z",
+  "generatedAt": "2026-07-07T10:01:10Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14233,9 +14525,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3284686,
-      "etag": "\"0d2eeb89a7dd1:0\"",
-      "lastModified": "Mon, 29 Jun 2026 07:41:40 GMT",
+      "contentLength": 3287256,
+      "etag": "\"06ff3673ddd1:0\"",
+      "lastModified": "Mon, 06 Jul 2026 18:12:38 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
