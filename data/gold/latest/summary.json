@@ -1,14 +1,102 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
+      "added": 9,
+      "addedSamples": [
+        {
+          "geography": "Austria",
+          "offering": "Functions",
+          "region": "Austria East",
+          "regionDisplayName": "Austria East",
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "Belgium",
+          "offering": "Functions",
+          "region": "Belgium Central",
+          "regionDisplayName": "Belgium Central",
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Functions",
+          "region": "Germany North",
+          "regionDisplayName": "Germany North *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "Indonesia",
+          "offering": "Azure Container Apps",
+          "region": "Indonesia Central",
+          "regionDisplayName": "Indonesia Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Korea",
+          "offering": "Functions",
+          "region": "Korea South",
+          "regionDisplayName": "Korea South *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Container Apps",
+          "region": "Malaysia West",
+          "regionDisplayName": "Malaysia West",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Norway",
+          "offering": "Functions",
+          "region": "Norway West",
+          "regionDisplayName": "Norway West *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "South Africa",
+          "offering": "Functions",
+          "region": "South Africa West",
+          "regionDisplayName": "South Africa West *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Flex Consumption",
+          "state": "GA"
+        },
+        {
+          "geography": "United Arab Emirates",
+          "offering": "Functions",
+          "region": "UAE Central",
+          "regionDisplayName": "UAE Central *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Flex Consumption",
+          "state": "GA"
+        }
+      ],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "c5c8a50a15905fcf18446792f29ab0f0f26d5578f426bcea50cae680a4a113d5",
+    "dataHash": "c5484044b130f2952a7d2273726bb5684eaeedfc6faab299a4b842125ba31853",
     "summary": {
       "geographies": [
         {
@@ -21,7 +109,7 @@
         },
         {
           "geography": "Austria",
-          "rowCount": 182
+          "rowCount": 183
         },
         {
           "geography": "Azure Government",
@@ -29,7 +117,7 @@
         },
         {
           "geography": "Belgium",
-          "rowCount": 197
+          "rowCount": 198
         },
         {
           "geography": "Brazil",
@@ -61,7 +149,7 @@
         },
         {
           "geography": "Germany",
-          "rowCount": 515
+          "rowCount": 516
         },
         {
           "geography": "India",
@@ -69,7 +157,7 @@
         },
         {
           "geography": "Indonesia",
-          "rowCount": 213
+          "rowCount": 214
         },
         {
           "geography": "Israel",
@@ -85,11 +173,11 @@
         },
         {
           "geography": "Korea",
-          "rowCount": 510
+          "rowCount": 511
         },
         {
           "geography": "Malaysia",
-          "rowCount": 176
+          "rowCount": 177
         },
         {
           "geography": "Mexico",
@@ -101,7 +189,7 @@
         },
         {
           "geography": "Norway",
-          "rowCount": 435
+          "rowCount": 436
         },
         {
           "geography": "Poland",
@@ -113,7 +201,7 @@
         },
         {
           "geography": "South Africa",
-          "rowCount": 458
+          "rowCount": 459
         },
         {
           "geography": "Spain",
@@ -133,7 +221,7 @@
         },
         {
           "geography": "United Arab Emirates",
-          "rowCount": 487
+          "rowCount": 488
         },
         {
           "geography": "United Kingdom",
@@ -223,7 +311,7 @@
           "skuCount": 9,
           "stateCounts": {
             "Closing Down": 35,
-            "GA": 435,
+            "GA": 442,
             "Preview": 30
           }
         },
@@ -915,6 +1003,16 @@
           }
         },
         {
+          "geographyCount": 24,
+          "offering": "Azure Container Apps",
+          "regionCount": 44,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 70,
+            "Preview": 4
+          }
+        },
+        {
           "geographyCount": 30,
           "offering": "Azure Migrate",
           "regionCount": 44,
@@ -949,16 +1047,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 43
-          }
-        },
-        {
-          "geographyCount": 22,
-          "offering": "Azure Container Apps",
-          "regionCount": 42,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 68,
-            "Preview": 4
           }
         },
         {
@@ -2819,10 +2907,10 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 205,
+          "skuCount": 206,
           "stateCounts": {
             "Closing Down": 14,
-            "GA": 189,
+            "GA": 190,
             "Preview": 2
           }
         },
@@ -2848,6 +2936,18 @@
             "Closing Down": 13,
             "GA": 173,
             "Preview": 3
+          }
+        },
+        {
+          "geography": "Indonesia",
+          "offeringCount": 76,
+          "region": "Indonesia Central",
+          "regionFlags": [],
+          "skuCount": 214,
+          "stateCounts": {
+            "Closing Down": 15,
+            "GA": 197,
+            "Preview": 2
           }
         },
         {
@@ -2883,23 +2983,11 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 176,
+          "skuCount": 177,
           "stateCounts": {
             "Closing Down": 13,
-            "GA": 160,
+            "GA": 161,
             "Preview": 3
-          }
-        },
-        {
-          "geography": "Indonesia",
-          "offeringCount": 75,
-          "region": "Indonesia Central",
-          "regionFlags": [],
-          "skuCount": 213,
-          "stateCounts": {
-            "Closing Down": 15,
-            "GA": 196,
-            "Preview": 2
           }
         },
         {
@@ -2923,10 +3011,10 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 173,
+          "skuCount": 174,
           "stateCounts": {
             "Closing Down": 13,
-            "GA": 157,
+            "GA": 158,
             "Preview": 3
           }
         },
@@ -2935,10 +3023,10 @@
           "offeringCount": 70,
           "region": "Belgium Central",
           "regionFlags": [],
-          "skuCount": 197,
+          "skuCount": 198,
           "stateCounts": {
             "Closing Down": 15,
-            "GA": 181,
+            "GA": 182,
             "Preview": 1
           }
         },
@@ -2961,10 +3049,10 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 189,
+          "skuCount": 190,
           "stateCounts": {
             "Closing Down": 14,
-            "GA": 172,
+            "GA": 173,
             "Preview": 3
           }
         },
@@ -3001,10 +3089,10 @@
           "offeringCount": 68,
           "region": "Austria East",
           "regionFlags": [],
-          "skuCount": 182,
+          "skuCount": 183,
           "stateCounts": {
             "Closing Down": 9,
-            "GA": 172,
+            "GA": 173,
             "Preview": 1
           }
         },
@@ -3023,16 +3111,28 @@
           }
         },
         {
+          "geography": "Malaysia",
+          "offeringCount": 67,
+          "region": "Malaysia West",
+          "regionFlags": [],
+          "skuCount": 177,
+          "stateCounts": {
+            "Closing Down": 8,
+            "GA": 166,
+            "Preview": 3
+          }
+        },
+        {
           "geography": "South Africa",
           "offeringCount": 67,
           "region": "South Africa West",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 179,
+          "skuCount": 180,
           "stateCounts": {
             "Closing Down": 13,
-            "GA": 163,
+            "GA": 164,
             "Preview": 3
           }
         },
@@ -3058,18 +3158,6 @@
             "Closing Down": 8,
             "GA": 162,
             "Preview": 2
-          }
-        },
-        {
-          "geography": "Malaysia",
-          "offeringCount": 66,
-          "region": "Malaysia West",
-          "regionFlags": [],
-          "skuCount": 176,
-          "stateCounts": {
-            "Closing Down": 8,
-            "GA": 165,
-            "Preview": 3
           }
         },
         {
@@ -3593,11 +3681,11 @@
           "state": "Closing Down"
         }
       ],
-      "rowCount": 17323,
+      "rowCount": 17332,
       "skuCount": 520,
       "stateCounts": {
         "Closing Down": 1607,
-        "GA": 15332,
+        "GA": 15341,
         "Preview": 384
       },
       "topOfferingsByRegionCount": [
@@ -3673,7 +3761,7 @@
           "skuCount": 9,
           "stateCounts": {
             "Closing Down": 35,
-            "GA": 435,
+            "GA": 442,
             "Preview": 30
           }
         },
@@ -4143,7 +4231,7 @@
       ]
     }
   },
-  "generatedAt": "2026-07-19T19:33:00Z",
+  "generatedAt": "2026-07-20T09:34:15Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14233,9 +14321,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3295869,
-      "etag": "\"070df52ad12dd1:0\"",
-      "lastModified": "Mon, 13 Jul 2026 09:52:32 GMT",
+      "contentLength": 3297537,
+      "etag": "\"0b611de1718dd1:0\"",
+      "lastModified": "Mon, 20 Jul 2026 07:17:48 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
