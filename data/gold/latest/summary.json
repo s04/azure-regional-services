@@ -8,7 +8,7 @@
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "b5cb0b60db88e8fc567929b09c3825c0191d81fd8e5996af1d757915b14dae22",
+    "dataHash": "2929ebb1e8bb9feea6f9b901dbae026ec5d7ce3303310be65924483df2360247",
     "summary": {
       "geographies": [
         {
@@ -3140,9 +3140,7 @@
           "geography": "India",
           "offeringCount": 39,
           "region": "India South Central",
-          "regionFlags": [
-            "early_access"
-          ],
+          "regionFlags": [],
           "skuCount": 110,
           "stateCounts": {
             "Closing Down": 7,
@@ -4109,7 +4107,7 @@
       ]
     }
   },
-  "generatedAt": "2026-07-28T19:53:39Z",
+  "generatedAt": "2026-07-29T19:44:36Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14199,9 +14197,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3353865,
-      "etag": "\"0c4ba66cd1ddd1:0\"",
-      "lastModified": "Mon, 27 Jul 2026 13:39:52 GMT",
+      "contentLength": 3353535,
+      "etag": "\"0c0ead1cb1edd1:0\"",
+      "lastModified": "Tue, 28 Jul 2026 20:01:04 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
