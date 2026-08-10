@@ -5,10 +5,277 @@
       "addedSamples": [],
       "removed": 0,
       "removedSamples": [],
-      "stateChanged": 0,
-      "stateChangedSamples": []
+      "stateChanged": 38,
+      "stateChangedSamples": [
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Australia East",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Belgium Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Brazil South",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Canada Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Canada East",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Central India",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Central US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "China East",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "China North",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "China North 2",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "China North 3",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "East Asia",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "East US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "East US 2",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "France Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Germany West Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Indonesia Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Italy North",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Japan East",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Japan West",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Korea Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "North Central US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "North Europe",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Norway East",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Qatar Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "South Africa North",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "South Central US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Southeast Asia",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Sweden Central",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Switzerland North",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "Switzerland West",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "UAE North",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "UK South",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "West Central US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "West Europe",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "West US",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "West US 2",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Microsoft Foundry",
+          "region": "West US 3",
+          "sku": "Azure Vision",
+          "to": "Closing Down"
+        }
+      ]
     },
-    "dataHash": "3e8a74e65fb37ddb35479de62e7aad88d2c41543b65cd53c1fd96c2ecfc3d91f",
+    "dataHash": "260dae2d541bac0c80306437357f300090dade27db8a4e7bf978309ef89574cc",
     "summary": {
       "geographies": [
         {
@@ -801,8 +1068,8 @@
           "regionCount": 52,
           "skuCount": 26,
           "stateCounts": {
-            "Closing Down": 144,
-            "GA": 442,
+            "Closing Down": 182,
+            "GA": 404,
             "Preview": 19
           }
         },
@@ -2339,8 +2606,8 @@
           "regionFlags": [],
           "skuCount": 416,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
+            "Closing Down": 51,
+            "GA": 344,
             "Preview": 21
           }
         },
@@ -2351,8 +2618,8 @@
           "regionFlags": [],
           "skuCount": 430,
           "stateCounts": {
-            "Closing Down": 55,
-            "GA": 354,
+            "Closing Down": 56,
+            "GA": 353,
             "Preview": 21
           }
         },
@@ -2363,8 +2630,8 @@
           "regionFlags": [],
           "skuCount": 399,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 339,
+            "Closing Down": 49,
+            "GA": 338,
             "Preview": 12
           }
         },
@@ -2375,8 +2642,8 @@
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 51,
-            "GA": 336,
+            "Closing Down": 52,
+            "GA": 335,
             "Preview": 16
           }
         },
@@ -2387,8 +2654,8 @@
           "regionFlags": [],
           "skuCount": 398,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 340,
+            "Closing Down": 49,
+            "GA": 339,
             "Preview": 10
           }
         },
@@ -2399,8 +2666,8 @@
           "regionFlags": [],
           "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 343,
+            "Closing Down": 51,
+            "GA": 342,
             "Preview": 9
           }
         },
@@ -2411,8 +2678,8 @@
           "regionFlags": [],
           "skuCount": 404,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 341,
+            "Closing Down": 49,
+            "GA": 340,
             "Preview": 15
           }
         },
@@ -2423,8 +2690,8 @@
           "regionFlags": [],
           "skuCount": 397,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 335,
+            "Closing Down": 49,
+            "GA": 334,
             "Preview": 14
           }
         },
@@ -2435,8 +2702,8 @@
           "regionFlags": [],
           "skuCount": 406,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
+            "Closing Down": 51,
+            "GA": 344,
             "Preview": 11
           }
         },
@@ -2447,8 +2714,8 @@
           "regionFlags": [],
           "skuCount": 362,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 311,
+            "Closing Down": 44,
+            "GA": 310,
             "Preview": 8
           }
         },
@@ -2459,8 +2726,8 @@
           "regionFlags": [],
           "skuCount": 381,
           "stateCounts": {
-            "Closing Down": 44,
-            "GA": 331,
+            "Closing Down": 45,
+            "GA": 330,
             "Preview": 6
           }
         },
@@ -2471,8 +2738,8 @@
           "regionFlags": [],
           "skuCount": 377,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 326,
+            "Closing Down": 43,
+            "GA": 325,
             "Preview": 9
           }
         },
@@ -2483,8 +2750,8 @@
           "regionFlags": [],
           "skuCount": 353,
           "stateCounts": {
-            "Closing Down": 30,
-            "GA": 312,
+            "Closing Down": 31,
+            "GA": 311,
             "Preview": 11
           }
         },
@@ -2495,8 +2762,8 @@
           "regionFlags": [],
           "skuCount": 351,
           "stateCounts": {
-            "Closing Down": 38,
-            "GA": 301,
+            "Closing Down": 39,
+            "GA": 300,
             "Preview": 12
           }
         },
@@ -2507,8 +2774,8 @@
           "regionFlags": [],
           "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 37,
-            "GA": 290,
+            "Closing Down": 38,
+            "GA": 289,
             "Preview": 8
           }
         },
@@ -2519,8 +2786,8 @@
           "regionFlags": [],
           "skuCount": 364,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 305,
+            "Closing Down": 43,
+            "GA": 304,
             "Preview": 17
           }
         },
@@ -2531,8 +2798,8 @@
           "regionFlags": [],
           "skuCount": 358,
           "stateCounts": {
-            "Closing Down": 30,
-            "GA": 320,
+            "Closing Down": 31,
+            "GA": 319,
             "Preview": 8
           }
         },
@@ -2543,8 +2810,8 @@
           "regionFlags": [],
           "skuCount": 344,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 305,
+            "Closing Down": 30,
+            "GA": 304,
             "Preview": 10
           }
         },
@@ -2555,8 +2822,8 @@
           "regionFlags": [],
           "skuCount": 346,
           "stateCounts": {
-            "Closing Down": 39,
-            "GA": 297,
+            "Closing Down": 40,
+            "GA": 296,
             "Preview": 10
           }
         },
@@ -2567,8 +2834,8 @@
           "regionFlags": [],
           "skuCount": 342,
           "stateCounts": {
-            "Closing Down": 37,
-            "GA": 292,
+            "Closing Down": 38,
+            "GA": 291,
             "Preview": 13
           }
         },
@@ -2579,8 +2846,8 @@
           "regionFlags": [],
           "skuCount": 329,
           "stateCounts": {
-            "Closing Down": 34,
-            "GA": 287,
+            "Closing Down": 35,
+            "GA": 286,
             "Preview": 8
           }
         },
@@ -2591,8 +2858,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 286,
+            "Closing Down": 29,
+            "GA": 285,
             "Preview": 11
           }
         },
@@ -2603,8 +2870,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 285,
+            "Closing Down": 29,
+            "GA": 284,
             "Preview": 12
           }
         },
@@ -2615,8 +2882,8 @@
           "regionFlags": [],
           "skuCount": 324,
           "stateCounts": {
-            "Closing Down": 32,
-            "GA": 285,
+            "Closing Down": 33,
+            "GA": 284,
             "Preview": 7
           }
         },
@@ -2627,8 +2894,8 @@
           "regionFlags": [],
           "skuCount": 299,
           "stateCounts": {
-            "Closing Down": 24,
-            "GA": 263,
+            "Closing Down": 25,
+            "GA": 262,
             "Preview": 12
           }
         },
@@ -2639,8 +2906,8 @@
           "regionFlags": [],
           "skuCount": 308,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 275,
+            "Closing Down": 29,
+            "GA": 274,
             "Preview": 5
           }
         },
@@ -2651,8 +2918,8 @@
           "regionFlags": [],
           "skuCount": 303,
           "stateCounts": {
-            "Closing Down": 27,
-            "GA": 270,
+            "Closing Down": 28,
+            "GA": 269,
             "Preview": 6
           }
         },
@@ -2663,8 +2930,8 @@
           "regionFlags": [],
           "skuCount": 286,
           "stateCounts": {
-            "Closing Down": 21,
-            "GA": 259,
+            "Closing Down": 22,
+            "GA": 258,
             "Preview": 6
           }
         },
@@ -2699,8 +2966,8 @@
           "regionFlags": [],
           "skuCount": 284,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 248,
+            "Closing Down": 30,
+            "GA": 247,
             "Preview": 7
           }
         },
@@ -2711,8 +2978,8 @@
           "regionFlags": [],
           "skuCount": 283,
           "stateCounts": {
-            "Closing Down": 18,
-            "GA": 259,
+            "Closing Down": 19,
+            "GA": 258,
             "Preview": 6
           }
         },
@@ -2735,8 +3002,8 @@
           "regionFlags": [],
           "skuCount": 226,
           "stateCounts": {
-            "Closing Down": 16,
-            "GA": 206,
+            "Closing Down": 17,
+            "GA": 205,
             "Preview": 4
           }
         },
@@ -2749,8 +3016,8 @@
           ],
           "skuCount": 226,
           "stateCounts": {
-            "Closing Down": 18,
-            "GA": 205,
+            "Closing Down": 19,
+            "GA": 204,
             "Preview": 3
           }
         },
@@ -2797,8 +3064,8 @@
           "regionFlags": [],
           "skuCount": 246,
           "stateCounts": {
-            "Closing Down": 16,
-            "GA": 228,
+            "Closing Down": 17,
+            "GA": 227,
             "Preview": 2
           }
         },
@@ -2809,8 +3076,8 @@
           "regionFlags": [],
           "skuCount": 210,
           "stateCounts": {
-            "Closing Down": 15,
-            "GA": 187,
+            "Closing Down": 16,
+            "GA": 186,
             "Preview": 8
           }
         },
@@ -2847,8 +3114,8 @@
           "regionFlags": [],
           "skuCount": 176,
           "stateCounts": {
-            "Closing Down": 17,
-            "GA": 156,
+            "Closing Down": 18,
+            "GA": 155,
             "Preview": 3
           }
         },
@@ -2871,8 +3138,8 @@
           "regionFlags": [],
           "skuCount": 222,
           "stateCounts": {
-            "Closing Down": 15,
-            "GA": 206,
+            "Closing Down": 16,
+            "GA": 205,
             "Preview": 1
           }
         },
@@ -3107,8 +3374,8 @@
           "regionFlags": [],
           "skuCount": 95,
           "stateCounts": {
-            "Closing Down": 13,
-            "GA": 78,
+            "Closing Down": 14,
+            "GA": 77,
             "Preview": 4
           }
         },
@@ -3119,8 +3386,8 @@
           "regionFlags": [],
           "skuCount": 90,
           "stateCounts": {
-            "Closing Down": 10,
-            "GA": 76,
+            "Closing Down": 11,
+            "GA": 75,
             "Preview": 4
           }
         },
@@ -3560,8 +3827,8 @@
       "rowCount": 17627,
       "skuCount": 520,
       "stateCounts": {
-        "Closing Down": 1645,
-        "GA": 15557,
+        "Closing Down": 1683,
+        "GA": 15519,
         "Preview": 425
       },
       "topOfferingsByRegionCount": [
@@ -3811,8 +4078,8 @@
           "regionFlags": [],
           "skuCount": 416,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
+            "Closing Down": 51,
+            "GA": 344,
             "Preview": 21
           }
         },
@@ -3823,8 +4090,8 @@
           "regionFlags": [],
           "skuCount": 430,
           "stateCounts": {
-            "Closing Down": 55,
-            "GA": 354,
+            "Closing Down": 56,
+            "GA": 353,
             "Preview": 21
           }
         },
@@ -3835,8 +4102,8 @@
           "regionFlags": [],
           "skuCount": 399,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 339,
+            "Closing Down": 49,
+            "GA": 338,
             "Preview": 12
           }
         },
@@ -3847,8 +4114,8 @@
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 51,
-            "GA": 336,
+            "Closing Down": 52,
+            "GA": 335,
             "Preview": 16
           }
         },
@@ -3859,8 +4126,8 @@
           "regionFlags": [],
           "skuCount": 398,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 340,
+            "Closing Down": 49,
+            "GA": 339,
             "Preview": 10
           }
         },
@@ -3871,8 +4138,8 @@
           "regionFlags": [],
           "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 343,
+            "Closing Down": 51,
+            "GA": 342,
             "Preview": 9
           }
         },
@@ -3883,8 +4150,8 @@
           "regionFlags": [],
           "skuCount": 404,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 341,
+            "Closing Down": 49,
+            "GA": 340,
             "Preview": 15
           }
         },
@@ -3895,8 +4162,8 @@
           "regionFlags": [],
           "skuCount": 397,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 335,
+            "Closing Down": 49,
+            "GA": 334,
             "Preview": 14
           }
         },
@@ -3907,8 +4174,8 @@
           "regionFlags": [],
           "skuCount": 406,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
+            "Closing Down": 51,
+            "GA": 344,
             "Preview": 11
           }
         },
@@ -3919,8 +4186,8 @@
           "regionFlags": [],
           "skuCount": 362,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 311,
+            "Closing Down": 44,
+            "GA": 310,
             "Preview": 8
           }
         },
@@ -3931,8 +4198,8 @@
           "regionFlags": [],
           "skuCount": 381,
           "stateCounts": {
-            "Closing Down": 44,
-            "GA": 331,
+            "Closing Down": 45,
+            "GA": 330,
             "Preview": 6
           }
         },
@@ -3943,8 +4210,8 @@
           "regionFlags": [],
           "skuCount": 377,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 326,
+            "Closing Down": 43,
+            "GA": 325,
             "Preview": 9
           }
         },
@@ -3955,8 +4222,8 @@
           "regionFlags": [],
           "skuCount": 353,
           "stateCounts": {
-            "Closing Down": 30,
-            "GA": 312,
+            "Closing Down": 31,
+            "GA": 311,
             "Preview": 11
           }
         },
@@ -3967,8 +4234,8 @@
           "regionFlags": [],
           "skuCount": 351,
           "stateCounts": {
-            "Closing Down": 38,
-            "GA": 301,
+            "Closing Down": 39,
+            "GA": 300,
             "Preview": 12
           }
         },
@@ -3979,8 +4246,8 @@
           "regionFlags": [],
           "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 37,
-            "GA": 290,
+            "Closing Down": 38,
+            "GA": 289,
             "Preview": 8
           }
         },
@@ -3991,8 +4258,8 @@
           "regionFlags": [],
           "skuCount": 364,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 305,
+            "Closing Down": 43,
+            "GA": 304,
             "Preview": 17
           }
         },
@@ -4003,8 +4270,8 @@
           "regionFlags": [],
           "skuCount": 358,
           "stateCounts": {
-            "Closing Down": 30,
-            "GA": 320,
+            "Closing Down": 31,
+            "GA": 319,
             "Preview": 8
           }
         },
@@ -4015,8 +4282,8 @@
           "regionFlags": [],
           "skuCount": 344,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 305,
+            "Closing Down": 30,
+            "GA": 304,
             "Preview": 10
           }
         },
@@ -4027,8 +4294,8 @@
           "regionFlags": [],
           "skuCount": 346,
           "stateCounts": {
-            "Closing Down": 39,
-            "GA": 297,
+            "Closing Down": 40,
+            "GA": 296,
             "Preview": 10
           }
         },
@@ -4039,8 +4306,8 @@
           "regionFlags": [],
           "skuCount": 342,
           "stateCounts": {
-            "Closing Down": 37,
-            "GA": 292,
+            "Closing Down": 38,
+            "GA": 291,
             "Preview": 13
           }
         },
@@ -4051,8 +4318,8 @@
           "regionFlags": [],
           "skuCount": 329,
           "stateCounts": {
-            "Closing Down": 34,
-            "GA": 287,
+            "Closing Down": 35,
+            "GA": 286,
             "Preview": 8
           }
         },
@@ -4063,8 +4330,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 286,
+            "Closing Down": 29,
+            "GA": 285,
             "Preview": 11
           }
         },
@@ -4075,8 +4342,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 285,
+            "Closing Down": 29,
+            "GA": 284,
             "Preview": 12
           }
         },
@@ -4087,8 +4354,8 @@
           "regionFlags": [],
           "skuCount": 324,
           "stateCounts": {
-            "Closing Down": 32,
-            "GA": 285,
+            "Closing Down": 33,
+            "GA": 284,
             "Preview": 7
           }
         },
@@ -4099,15 +4366,15 @@
           "regionFlags": [],
           "skuCount": 299,
           "stateCounts": {
-            "Closing Down": 24,
-            "GA": 263,
+            "Closing Down": 25,
+            "GA": 262,
             "Preview": 12
           }
         }
       ]
     }
   },
-  "generatedAt": "2026-08-09T07:17:15Z",
+  "generatedAt": "2026-08-10T19:17:19Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14197,9 +14464,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3353340,
-      "etag": "\"0a8bad2423dd1:0\"",
-      "lastModified": "Mon, 03 Aug 2026 08:47:12 GMT",
+      "contentLength": 3353720,
+      "etag": "\"0e051899728dd1:0\"",
+      "lastModified": "Mon, 10 Aug 2026 07:12:00 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
