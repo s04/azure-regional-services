@@ -1,14 +1,797 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
-      "removed": 0,
-      "removedSamples": [],
-      "stateChanged": 0,
-      "stateChangedSamples": []
+      "added": 132,
+      "addedSamples": [
+        {
+          "geography": "Austria",
+          "offering": "Azure Database Migration Service",
+          "region": "Austria East",
+          "regionDisplayName": "Austria East",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Belgium",
+          "offering": "Azure Container Apps",
+          "region": "Belgium Central",
+          "regionDisplayName": "Belgium Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Virtual Machines",
+          "region": "Brazil South",
+          "regionDisplayName": "Brazil South",
+          "sku": "Eadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Virtual Machines",
+          "region": "Brazil South",
+          "regionDisplayName": "Brazil South",
+          "sku": "Easv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Chile",
+          "offering": "Azure Container Apps",
+          "region": "Chile Central",
+          "regionDisplayName": "Chile Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Chile",
+          "offering": "Azure Database Migration Service",
+          "region": "Chile Central",
+          "regionDisplayName": "Chile Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Denmark",
+          "offering": "Azure Database Migration Service",
+          "region": "Denmark East",
+          "regionDisplayName": "Denmark East",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Dadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Daldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Dalsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Dasv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Eadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Easv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Fadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Faldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Falsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Famdsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Famsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Fasv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Dadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Daldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Dalsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Dasv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Eadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Easv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Fadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Faldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Falsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Famdsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Famsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "France",
+          "offering": "Virtual Machines",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Fasv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Azure Container Apps",
+          "region": "Germany North",
+          "regionDisplayName": "Germany North *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Ddsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Dldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Dlsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Dsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Edsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Esv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Israel",
+          "offering": "Azure Database Migration Service",
+          "region": "Israel Central",
+          "regionDisplayName": "Israel Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Dadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Daldsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Dalsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Dasv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Eadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Easv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Fadsv7-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Italy",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "regionDisplayName": "Italy North",
+          "sku": "Faldsv7-series",
+          "state": "GA"
+        }
+      ],
+      "removed": 7,
+      "removedSamples": [
+        {
+          "geography": "Belgium",
+          "offering": "Azure Monitor",
+          "region": "Belgium Central",
+          "regionDisplayName": "Belgium Central",
+          "sku": "Log Analytics",
+          "state": "GA"
+        },
+        {
+          "geography": "Belgium",
+          "offering": "IoT Hub",
+          "region": "Belgium Central",
+          "regionDisplayName": "Belgium Central",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Taiwan",
+          "offering": "Virtual Machines",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "NCads A100 v4-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "Taiwan",
+          "offering": "Virtual Machines",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "NDsr H100 v5-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "App Service",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "App Service Free",
+          "state": "GA"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Virtual Machines",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "D-Series",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Virtual Machines",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "NDsr H100 v5-Series",
+          "state": "GA"
+        }
+      ],
+      "stateChanged": 45,
+      "stateChangedSamples": [
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Central India",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Central India",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Central India",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Central India",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East Asia",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East Asia",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East Asia",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East Asia",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "North Europe",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "North Europe",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "North Europe",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "North Europe",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "South India",
+          "sku": "DCdsv3-Series",
+          "to": "GA"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Switzerland North",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Switzerland North",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Switzerland North",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Switzerland North",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "UAE North",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "UAE North",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "UAE North",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "UAE North",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "sku": "DCads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "sku": "DCas_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "sku": "ECads_cc_v5-series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "sku": "ECas_cc_v5-series",
+          "to": "Closing Down"
+        }
+      ]
     },
-    "dataHash": "260dae2d541bac0c80306437357f300090dade27db8a4e7bf978309ef89574cc",
+    "dataHash": "110d4ac59bb9c9f1d405697563804b57dac92e028c62ca50c4dce19e528172a0",
     "summary": {
       "geographies": [
         {
@@ -21,15 +804,15 @@
         },
         {
           "geography": "Austria",
-          "rowCount": 205
+          "rowCount": 206
         },
         {
           "geography": "Belgium",
-          "rowCount": 222
+          "rowCount": 221
         },
         {
           "geography": "Brazil",
-          "rowCount": 506
+          "rowCount": 508
         },
         {
           "geography": "Canada",
@@ -37,7 +820,7 @@
         },
         {
           "geography": "Chile",
-          "rowCount": 189
+          "rowCount": 191
         },
         {
           "geography": "China (operated by 21Vianet)",
@@ -45,7 +828,7 @@
         },
         {
           "geography": "Denmark",
-          "rowCount": 178
+          "rowCount": 179
         },
         {
           "geography": "Europe",
@@ -53,11 +836,11 @@
         },
         {
           "geography": "France",
-          "rowCount": 522
+          "rowCount": 534
         },
         {
           "geography": "Germany",
-          "rowCount": 535
+          "rowCount": 543
         },
         {
           "geography": "India",
@@ -69,11 +852,11 @@
         },
         {
           "geography": "Israel",
-          "rowCount": 205
+          "rowCount": 206
         },
         {
           "geography": "Italy",
-          "rowCount": 283
+          "rowCount": 295
         },
         {
           "geography": "Japan",
@@ -81,7 +864,7 @@
         },
         {
           "geography": "Korea",
-          "rowCount": 530
+          "rowCount": 531
         },
         {
           "geography": "Malaysia",
@@ -93,7 +876,7 @@
         },
         {
           "geography": "New Zealand",
-          "rowCount": 211
+          "rowCount": 212
         },
         {
           "geography": "Norway",
@@ -117,7 +900,7 @@
         },
         {
           "geography": "Sweden",
-          "rowCount": 502
+          "rowCount": 508
         },
         {
           "geography": "Switzerland",
@@ -125,19 +908,19 @@
         },
         {
           "geography": "Taiwan",
-          "rowCount": 197
+          "rowCount": 222
         },
         {
           "geography": "United Arab Emirates",
-          "rowCount": 515
+          "rowCount": 527
         },
         {
           "geography": "United Kingdom",
-          "rowCount": 683
+          "rowCount": 681
         },
         {
           "geography": "United States",
-          "rowCount": 3360
+          "rowCount": 3404
         },
         {
           "geography": "Unknown",
@@ -173,6 +956,16 @@
           "skuCount": 4,
           "stateCounts": {
             "GA": 165
+          }
+        },
+        {
+          "geographyCount": 32,
+          "offering": "Application Gateway",
+          "regionCount": 65,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 139,
+            "Preview": 1
           }
         },
         {
@@ -214,6 +1007,15 @@
         },
         {
           "geographyCount": 32,
+          "offering": "Event Hubs",
+          "regionCount": 65,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 114
+          }
+        },
+        {
+          "geographyCount": 32,
           "offering": "ExpressRoute",
           "regionCount": 65,
           "skuCount": 2,
@@ -228,7 +1030,7 @@
           "regionCount": 65,
           "skuCount": 9,
           "stateCounts": {
-            "Closing Down": 47,
+            "Closing Down": 48,
             "GA": 426,
             "Preview": 30
           }
@@ -319,11 +1121,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 161,
+          "skuCount": 164,
           "stateCounts": {
-            "Closing Down": 690,
-            "GA": 4832,
-            "Preview": 49
+            "Closing Down": 733,
+            "GA": 4928,
+            "Preview": 7
           }
         },
         {
@@ -346,22 +1148,22 @@
         },
         {
           "geographyCount": 31,
-          "offering": "Application Gateway",
-          "regionCount": 64,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 137,
-            "Preview": 1
-          }
-        },
-        {
-          "geographyCount": 31,
           "offering": "Azure Data Explorer",
           "regionCount": 64,
           "skuCount": 1,
           "stateCounts": {
             "GA": 59,
             "Preview": 5
+          }
+        },
+        {
+          "geographyCount": 32,
+          "offering": "Azure Database for PostgreSQL",
+          "regionCount": 64,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 153,
+            "Preview": 28
           }
         },
         {
@@ -380,7 +1182,7 @@
           "skuCount": 7,
           "stateCounts": {
             "Closing Down": 15,
-            "GA": 228,
+            "GA": 227,
             "Preview": 4
           }
         },
@@ -428,17 +1230,8 @@
           "regionCount": 64,
           "skuCount": 2,
           "stateCounts": {
-            "GA": 97,
+            "GA": 98,
             "Preview": 1
-          }
-        },
-        {
-          "geographyCount": 31,
-          "offering": "Event Hubs",
-          "regionCount": 64,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 112
           }
         },
         {
@@ -467,16 +1260,6 @@
           "stateCounts": {
             "Closing Down": 47,
             "GA": 120
-          }
-        },
-        {
-          "geographyCount": 31,
-          "offering": "Azure Database for PostgreSQL",
-          "regionCount": 63,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 152,
-            "Preview": 28
           }
         },
         {
@@ -610,6 +1393,15 @@
         },
         {
           "geographyCount": 32,
+          "offering": "Batch",
+          "regionCount": 61,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 61
+          }
+        },
+        {
+          "geographyCount": 32,
           "offering": "Logic Apps",
           "regionCount": 61,
           "skuCount": 4,
@@ -630,7 +1422,7 @@
         },
         {
           "geographyCount": 31,
-          "offering": "Batch",
+          "offering": "Azure Database Migration Service",
           "regionCount": 60,
           "skuCount": 1,
           "stateCounts": {
@@ -666,22 +1458,22 @@
           }
         },
         {
+          "geographyCount": 32,
+          "offering": "HDInsight",
+          "regionCount": 59,
+          "skuCount": 2,
+          "stateCounts": {
+            "Closing Down": 47,
+            "GA": 59
+          }
+        },
+        {
           "geographyCount": 27,
           "offering": "SQL Server on Azure Virtual Machines",
           "regionCount": 59,
           "skuCount": 1,
           "stateCounts": {
             "GA": 59
-          }
-        },
-        {
-          "geographyCount": 31,
-          "offering": "HDInsight",
-          "regionCount": 58,
-          "skuCount": 2,
-          "stateCounts": {
-            "Closing Down": 47,
-            "GA": 58
           }
         },
         {
@@ -700,15 +1492,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 57
-          }
-        },
-        {
-          "geographyCount": 27,
-          "offering": "Azure Database Migration Service",
-          "regionCount": 56,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 56
           }
         },
         {
@@ -758,6 +1541,17 @@
           }
         },
         {
+          "geographyCount": 24,
+          "offering": "Automation",
+          "regionCount": 54,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 25,
+            "GA": 77,
+            "Preview": 1
+          }
+        },
+        {
           "geographyCount": 32,
           "offering": "Azure AI Search",
           "regionCount": 54,
@@ -776,17 +1570,6 @@
           }
         },
         {
-          "geographyCount": 23,
-          "offering": "Automation",
-          "regionCount": 53,
-          "skuCount": 3,
-          "stateCounts": {
-            "Closing Down": 25,
-            "GA": 76,
-            "Preview": 1
-          }
-        },
-        {
           "geographyCount": 31,
           "offering": "Microsoft Entra Domain Services",
           "regionCount": 52,
@@ -801,8 +1584,8 @@
           "regionCount": 52,
           "skuCount": 26,
           "stateCounts": {
-            "Closing Down": 182,
-            "GA": 404,
+            "Closing Down": 183,
+            "GA": 406,
             "Preview": 19
           }
         },
@@ -816,21 +1599,21 @@
           }
         },
         {
+          "geographyCount": 21,
+          "offering": "IoT Hub",
+          "regionCount": 50,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 86
+          }
+        },
+        {
           "geographyCount": 28,
           "offering": "Azure Red Hat OpenShift (ARO)",
           "regionCount": 49,
           "skuCount": 1,
           "stateCounts": {
             "GA": 49
-          }
-        },
-        {
-          "geographyCount": 20,
-          "offering": "IoT Hub",
-          "regionCount": 49,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 85
           }
         },
         {
@@ -850,6 +1633,16 @@
           "stateCounts": {
             "GA": 46,
             "Preview": 1
+          }
+        },
+        {
+          "geographyCount": 26,
+          "offering": "Azure Container Apps",
+          "regionCount": 46,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 72,
+            "Preview": 4
           }
         },
         {
@@ -944,16 +1737,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 44
-          }
-        },
-        {
-          "geographyCount": 23,
-          "offering": "Azure Container Apps",
-          "regionCount": 41,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 67,
-            "Preview": 4
           }
         },
         {
@@ -1080,20 +1863,20 @@
         },
         {
           "geographyCount": 18,
+          "offering": "Azure Data Share",
+          "regionCount": 32,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 48
+          }
+        },
+        {
+          "geographyCount": 18,
           "offering": "Azure Spring Apps",
           "regionCount": 32,
           "skuCount": 5,
           "stateCounts": {
             "Closing Down": 119
-          }
-        },
-        {
-          "geographyCount": 17,
-          "offering": "Azure Data Share",
-          "regionCount": 31,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 47
           }
         },
         {
@@ -1106,23 +1889,23 @@
           }
         },
         {
+          "geographyCount": 19,
+          "offering": "Azure Health Data Services",
+          "regionCount": 30,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 26,
+            "GA": 44,
+            "Preview": 9
+          }
+        },
+        {
           "geographyCount": 18,
           "offering": "Azure Monitor for SAP Solutions",
           "regionCount": 30,
           "skuCount": 1,
           "stateCounts": {
             "GA": 30
-          }
-        },
-        {
-          "geographyCount": 18,
-          "offering": "Azure Health Data Services",
-          "regionCount": 29,
-          "skuCount": 3,
-          "stateCounts": {
-            "Closing Down": 26,
-            "GA": 43,
-            "Preview": 9
           }
         },
         {
@@ -1218,12 +2001,12 @@
           }
         },
         {
-          "geographyCount": 11,
+          "geographyCount": 12,
           "offering": "Azure Analysis Services",
-          "regionCount": 22,
+          "regionCount": 23,
           "skuCount": 1,
           "stateCounts": {
-            "GA": 22
+            "GA": 23
           }
         },
         {
@@ -1290,12 +2073,12 @@
           }
         },
         {
-          "geographyCount": 8,
+          "geographyCount": 9,
           "offering": "IoT Central",
-          "regionCount": 16,
+          "regionCount": 17,
           "skuCount": 1,
           "stateCounts": {
-            "GA": 16
+            "GA": 17
           }
         },
         {
@@ -1417,6 +2200,15 @@
           }
         },
         {
+          "geographyCount": 6,
+          "offering": "Azure Data Lake Storage Gen1",
+          "regionCount": 9,
+          "skuCount": 1,
+          "stateCounts": {
+            "Closing Down": 9
+          }
+        },
+        {
           "geographyCount": 1,
           "offering": "Azure Enclave",
           "regionCount": 9,
@@ -1486,15 +2278,6 @@
           "skuCount": 1,
           "stateCounts": {
             "Preview": 7
-          }
-        },
-        {
-          "geographyCount": 4,
-          "offering": "Azure Data Lake Storage Gen1",
-          "regionCount": 7,
-          "skuCount": 1,
-          "stateCounts": {
-            "Closing Down": 7
           }
         },
         {
@@ -2337,11 +3120,11 @@
           "offeringCount": 149,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 416,
+          "skuCount": 429,
           "stateCounts": {
-            "Closing Down": 51,
-            "GA": 344,
-            "Preview": 21
+            "Closing Down": 55,
+            "GA": 356,
+            "Preview": 18
           }
         },
         {
@@ -2351,9 +3134,9 @@
           "regionFlags": [],
           "skuCount": 430,
           "stateCounts": {
-            "Closing Down": 56,
+            "Closing Down": 60,
             "GA": 353,
-            "Preview": 21
+            "Preview": 17
           }
         },
         {
@@ -2375,20 +3158,20 @@
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 52,
+            "Closing Down": 56,
             "GA": 335,
-            "Preview": 16
+            "Preview": 12
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 139,
+          "offeringCount": 140,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 398,
+          "skuCount": 396,
           "stateCounts": {
             "Closing Down": 49,
-            "GA": 339,
+            "GA": 337,
             "Preview": 10
           }
         },
@@ -2397,10 +3180,10 @@
           "offeringCount": 138,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 402,
+          "skuCount": 408,
           "stateCounts": {
             "Closing Down": 51,
-            "GA": 342,
+            "GA": 348,
             "Preview": 9
           }
         },
@@ -2411,9 +3194,9 @@
           "regionFlags": [],
           "skuCount": 404,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 53,
             "GA": 340,
-            "Preview": 15
+            "Preview": 11
           }
         },
         {
@@ -2421,10 +3204,10 @@
           "offeringCount": 138,
           "region": "West US 2",
           "regionFlags": [],
-          "skuCount": 397,
+          "skuCount": 403,
           "stateCounts": {
             "Closing Down": 49,
-            "GA": 334,
+            "GA": 340,
             "Preview": 14
           }
         },
@@ -2433,11 +3216,11 @@
           "offeringCount": 137,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 407,
           "stateCounts": {
             "Closing Down": 51,
             "GA": 344,
-            "Preview": 11
+            "Preview": 12
           }
         },
         {
@@ -2481,10 +3264,10 @@
           "offeringCount": 125,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 353,
+          "skuCount": 359,
           "stateCounts": {
             "Closing Down": 31,
-            "GA": 311,
+            "GA": 317,
             "Preview": 11
           }
         },
@@ -2495,9 +3278,9 @@
           "regionFlags": [],
           "skuCount": 351,
           "stateCounts": {
-            "Closing Down": 39,
+            "Closing Down": 43,
             "GA": 300,
-            "Preview": 12
+            "Preview": 8
           }
         },
         {
@@ -2505,10 +3288,10 @@
           "offeringCount": 123,
           "region": "Brazil South",
           "regionFlags": [],
-          "skuCount": 335,
+          "skuCount": 337,
           "stateCounts": {
             "Closing Down": 38,
-            "GA": 289,
+            "GA": 291,
             "Preview": 8
           }
         },
@@ -2517,11 +3300,11 @@
           "offeringCount": 123,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 364,
+          "skuCount": 376,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 304,
-            "Preview": 17
+            "Closing Down": 47,
+            "GA": 316,
+            "Preview": 13
           }
         },
         {
@@ -2529,11 +3312,11 @@
           "offeringCount": 120,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 358,
+          "skuCount": 365,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 319,
-            "Preview": 8
+            "Closing Down": 35,
+            "GA": 325,
+            "Preview": 5
           }
         },
         {
@@ -2541,10 +3324,10 @@
           "offeringCount": 120,
           "region": "Sweden Central",
           "regionFlags": [],
-          "skuCount": 344,
+          "skuCount": 350,
           "stateCounts": {
             "Closing Down": 30,
-            "GA": 304,
+            "GA": 310,
             "Preview": 10
           }
         },
@@ -2567,9 +3350,9 @@
           "regionFlags": [],
           "skuCount": 342,
           "stateCounts": {
-            "Closing Down": 38,
+            "Closing Down": 42,
             "GA": 291,
-            "Preview": 13
+            "Preview": 9
           }
         },
         {
@@ -2577,10 +3360,10 @@
           "offeringCount": 117,
           "region": "France Central",
           "regionFlags": [],
-          "skuCount": 329,
+          "skuCount": 341,
           "stateCounts": {
             "Closing Down": 35,
-            "GA": 286,
+            "GA": 298,
             "Preview": 8
           }
         },
@@ -2589,11 +3372,11 @@
           "offeringCount": 117,
           "region": "UAE North",
           "regionFlags": [],
-          "skuCount": 325,
+          "skuCount": 337,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 285,
-            "Preview": 11
+            "Closing Down": 33,
+            "GA": 297,
+            "Preview": 7
           }
         },
         {
@@ -2603,9 +3386,9 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 29,
+            "Closing Down": 33,
             "GA": 284,
-            "Preview": 12
+            "Preview": 8
           }
         },
         {
@@ -2709,11 +3492,11 @@
           "offeringCount": 102,
           "region": "Italy North",
           "regionFlags": [],
-          "skuCount": 283,
+          "skuCount": 295,
           "stateCounts": {
-            "Closing Down": 19,
-            "GA": 258,
-            "Preview": 6
+            "Closing Down": 23,
+            "GA": 270,
+            "Preview": 2
           }
         },
         {
@@ -2724,8 +3507,8 @@
           "skuCount": 263,
           "stateCounts": {
             "Closing Down": 20,
-            "GA": 238,
-            "Preview": 5
+            "GA": 239,
+            "Preview": 4
           }
         },
         {
@@ -2815,6 +3598,20 @@
           }
         },
         {
+          "geography": "Korea",
+          "offeringCount": 82,
+          "region": "Korea South",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "skuCount": 207,
+          "stateCounts": {
+            "Closing Down": 14,
+            "GA": 191,
+            "Preview": 2
+          }
+        },
+        {
           "geography": "China (operated by 21Vianet)",
           "offeringCount": 81,
           "region": "China East 2",
@@ -2827,17 +3624,41 @@
           }
         },
         {
-          "geography": "Korea",
-          "offeringCount": 81,
-          "region": "Korea South",
+          "geography": "Taiwan",
+          "offeringCount": 80,
+          "region": "Taiwan North",
           "regionFlags": [
-            "restricted_access"
+            "early_access"
           ],
+          "skuCount": 222,
+          "stateCounts": {
+            "Closing Down": 16,
+            "GA": 204,
+            "Preview": 2
+          }
+        },
+        {
+          "geography": "Israel",
+          "offeringCount": 78,
+          "region": "Israel Central",
+          "regionFlags": [],
           "skuCount": 206,
           "stateCounts": {
-            "Closing Down": 14,
-            "GA": 190,
-            "Preview": 2
+            "Closing Down": 11,
+            "GA": 192,
+            "Preview": 3
+          }
+        },
+        {
+          "geography": "Belgium",
+          "offeringCount": 77,
+          "region": "Belgium Central",
+          "regionFlags": [],
+          "skuCount": 221,
+          "stateCounts": {
+            "Closing Down": 16,
+            "GA": 204,
+            "Preview": 1
           }
         },
         {
@@ -2853,27 +3674,17 @@
           }
         },
         {
-          "geography": "Israel",
-          "offeringCount": 77,
-          "region": "Israel Central",
-          "regionFlags": [],
-          "skuCount": 205,
-          "stateCounts": {
-            "Closing Down": 11,
-            "GA": 191,
-            "Preview": 3
-          }
-        },
-        {
-          "geography": "Belgium",
+          "geography": "Germany",
           "offeringCount": 76,
-          "region": "Belgium Central",
-          "regionFlags": [],
-          "skuCount": 222,
+          "region": "Germany North",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "skuCount": 178,
           "stateCounts": {
-            "Closing Down": 16,
-            "GA": 205,
-            "Preview": 1
+            "Closing Down": 13,
+            "GA": 162,
+            "Preview": 3
           }
         },
         {
@@ -2915,20 +3726,6 @@
           }
         },
         {
-          "geography": "Germany",
-          "offeringCount": 75,
-          "region": "Germany North",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "skuCount": 177,
-          "stateCounts": {
-            "Closing Down": 13,
-            "GA": 161,
-            "Preview": 3
-          }
-        },
-        {
           "geography": "Australia",
           "offeringCount": 74,
           "region": "Australia Central 2",
@@ -2944,25 +3741,25 @@
         },
         {
           "geography": "Austria",
-          "offeringCount": 73,
+          "offeringCount": 74,
           "region": "Austria East",
           "regionFlags": [],
-          "skuCount": 205,
+          "skuCount": 206,
           "stateCounts": {
             "Closing Down": 11,
-            "GA": 193,
+            "GA": 194,
             "Preview": 1
           }
         },
         {
           "geography": "New Zealand",
-          "offeringCount": 73,
+          "offeringCount": 74,
           "region": "New Zealand North",
           "regionFlags": [],
-          "skuCount": 211,
+          "skuCount": 212,
           "stateCounts": {
             "Closing Down": 11,
-            "GA": 199,
+            "GA": 200,
             "Preview": 1
           }
         },
@@ -2978,6 +3775,18 @@
             "Closing Down": 16,
             "GA": 162,
             "Preview": 3
+          }
+        },
+        {
+          "geography": "Chile",
+          "offeringCount": 71,
+          "region": "Chile Central",
+          "regionFlags": [],
+          "skuCount": 191,
+          "stateCounts": {
+            "Closing Down": 11,
+            "GA": 179,
+            "Preview": 1
           }
         },
         {
@@ -3021,18 +3830,6 @@
           }
         },
         {
-          "geography": "Chile",
-          "offeringCount": 69,
-          "region": "Chile Central",
-          "regionFlags": [],
-          "skuCount": 189,
-          "stateCounts": {
-            "Closing Down": 11,
-            "GA": 177,
-            "Preview": 1
-          }
-        },
-        {
           "geography": "China (operated by 21Vianet)",
           "offeringCount": 69,
           "region": "China East 3",
@@ -3047,17 +3844,15 @@
           }
         },
         {
-          "geography": "Taiwan",
-          "offeringCount": 68,
-          "region": "Taiwan North",
-          "regionFlags": [
-            "early_access"
-          ],
-          "skuCount": 197,
+          "geography": "Denmark",
+          "offeringCount": 67,
+          "region": "Denmark East",
+          "regionFlags": [],
+          "skuCount": 179,
           "stateCounts": {
-            "Closing Down": 13,
-            "GA": 182,
-            "Preview": 2
+            "Closing Down": 12,
+            "GA": 166,
+            "Preview": 1
           }
         },
         {
@@ -3072,18 +3867,6 @@
             "Closing Down": 13,
             "GA": 164,
             "Preview": 3
-          }
-        },
-        {
-          "geography": "Denmark",
-          "offeringCount": 66,
-          "region": "Denmark East",
-          "regionFlags": [],
-          "skuCount": 178,
-          "stateCounts": {
-            "Closing Down": 12,
-            "GA": 165,
-            "Preview": 1
           }
         },
         {
@@ -3383,6 +4166,25 @@
           "state": "Closing Down"
         },
         {
+          "geography": "Taiwan",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
           "geography": "United States",
           "offering": "Azure Data Lake Storage Gen1",
           "region": "Central US",
@@ -3536,33 +4338,14 @@
           "regionDisplayName": "West Europe",
           "sku": "",
           "state": "Closing Down"
-        },
-        {
-          "geography": "France",
-          "offering": "Azure Database for MariaDB",
-          "region": "France Central",
-          "regionDisplayName": "France Central",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "France",
-          "offering": "Azure Database for MariaDB",
-          "region": "France South",
-          "regionDisplayName": "France South *",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "sku": "",
-          "state": "Closing Down"
         }
       ],
-      "rowCount": 17627,
-      "skuCount": 520,
+      "rowCount": 17752,
+      "skuCount": 523,
       "stateCounts": {
-        "Closing Down": 1683,
-        "GA": 15519,
-        "Preview": 425
+        "Closing Down": 1730,
+        "GA": 15639,
+        "Preview": 383
       },
       "topOfferingsByRegionCount": [
         {
@@ -3591,6 +4374,16 @@
           "skuCount": 4,
           "stateCounts": {
             "GA": 165
+          }
+        },
+        {
+          "geographyCount": 32,
+          "offering": "Application Gateway",
+          "regionCount": 65,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 139,
+            "Preview": 1
           }
         },
         {
@@ -3632,6 +4425,15 @@
         },
         {
           "geographyCount": 32,
+          "offering": "Event Hubs",
+          "regionCount": 65,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 114
+          }
+        },
+        {
+          "geographyCount": 32,
           "offering": "ExpressRoute",
           "regionCount": 65,
           "skuCount": 2,
@@ -3646,7 +4448,7 @@
           "regionCount": 65,
           "skuCount": 9,
           "stateCounts": {
-            "Closing Down": 47,
+            "Closing Down": 48,
             "GA": 426,
             "Preview": 30
           }
@@ -3737,11 +4539,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 161,
+          "skuCount": 164,
           "stateCounts": {
-            "Closing Down": 690,
-            "GA": 4832,
-            "Preview": 49
+            "Closing Down": 733,
+            "GA": 4928,
+            "Preview": 7
           }
         },
         {
@@ -3764,16 +4566,6 @@
         },
         {
           "geographyCount": 31,
-          "offering": "Application Gateway",
-          "regionCount": 64,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 137,
-            "Preview": 1
-          }
-        },
-        {
-          "geographyCount": 31,
           "offering": "Azure Data Explorer",
           "regionCount": 64,
           "skuCount": 1,
@@ -3784,22 +4576,12 @@
         },
         {
           "geographyCount": 32,
-          "offering": "Azure Firewall",
+          "offering": "Azure Database for PostgreSQL",
           "regionCount": 64,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 244
-          }
-        },
-        {
-          "geographyCount": 32,
-          "offering": "Azure Monitor",
-          "regionCount": 64,
-          "skuCount": 7,
-          "stateCounts": {
-            "Closing Down": 15,
-            "GA": 228,
-            "Preview": 4
+            "GA": 153,
+            "Preview": 28
           }
         }
       ],
@@ -3809,11 +4591,11 @@
           "offeringCount": 149,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 416,
+          "skuCount": 429,
           "stateCounts": {
-            "Closing Down": 51,
-            "GA": 344,
-            "Preview": 21
+            "Closing Down": 55,
+            "GA": 356,
+            "Preview": 18
           }
         },
         {
@@ -3823,9 +4605,9 @@
           "regionFlags": [],
           "skuCount": 430,
           "stateCounts": {
-            "Closing Down": 56,
+            "Closing Down": 60,
             "GA": 353,
-            "Preview": 21
+            "Preview": 17
           }
         },
         {
@@ -3847,20 +4629,20 @@
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 52,
+            "Closing Down": 56,
             "GA": 335,
-            "Preview": 16
+            "Preview": 12
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 139,
+          "offeringCount": 140,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 398,
+          "skuCount": 396,
           "stateCounts": {
             "Closing Down": 49,
-            "GA": 339,
+            "GA": 337,
             "Preview": 10
           }
         },
@@ -3869,10 +4651,10 @@
           "offeringCount": 138,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 402,
+          "skuCount": 408,
           "stateCounts": {
             "Closing Down": 51,
-            "GA": 342,
+            "GA": 348,
             "Preview": 9
           }
         },
@@ -3883,9 +4665,9 @@
           "regionFlags": [],
           "skuCount": 404,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 53,
             "GA": 340,
-            "Preview": 15
+            "Preview": 11
           }
         },
         {
@@ -3893,10 +4675,10 @@
           "offeringCount": 138,
           "region": "West US 2",
           "regionFlags": [],
-          "skuCount": 397,
+          "skuCount": 403,
           "stateCounts": {
             "Closing Down": 49,
-            "GA": 334,
+            "GA": 340,
             "Preview": 14
           }
         },
@@ -3905,11 +4687,11 @@
           "offeringCount": 137,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 407,
           "stateCounts": {
             "Closing Down": 51,
             "GA": 344,
-            "Preview": 11
+            "Preview": 12
           }
         },
         {
@@ -3953,10 +4735,10 @@
           "offeringCount": 125,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 353,
+          "skuCount": 359,
           "stateCounts": {
             "Closing Down": 31,
-            "GA": 311,
+            "GA": 317,
             "Preview": 11
           }
         },
@@ -3967,9 +4749,9 @@
           "regionFlags": [],
           "skuCount": 351,
           "stateCounts": {
-            "Closing Down": 39,
+            "Closing Down": 43,
             "GA": 300,
-            "Preview": 12
+            "Preview": 8
           }
         },
         {
@@ -3977,10 +4759,10 @@
           "offeringCount": 123,
           "region": "Brazil South",
           "regionFlags": [],
-          "skuCount": 335,
+          "skuCount": 337,
           "stateCounts": {
             "Closing Down": 38,
-            "GA": 289,
+            "GA": 291,
             "Preview": 8
           }
         },
@@ -3989,11 +4771,11 @@
           "offeringCount": 123,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 364,
+          "skuCount": 376,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 304,
-            "Preview": 17
+            "Closing Down": 47,
+            "GA": 316,
+            "Preview": 13
           }
         },
         {
@@ -4001,11 +4783,11 @@
           "offeringCount": 120,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 358,
+          "skuCount": 365,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 319,
-            "Preview": 8
+            "Closing Down": 35,
+            "GA": 325,
+            "Preview": 5
           }
         },
         {
@@ -4013,10 +4795,10 @@
           "offeringCount": 120,
           "region": "Sweden Central",
           "regionFlags": [],
-          "skuCount": 344,
+          "skuCount": 350,
           "stateCounts": {
             "Closing Down": 30,
-            "GA": 304,
+            "GA": 310,
             "Preview": 10
           }
         },
@@ -4039,9 +4821,9 @@
           "regionFlags": [],
           "skuCount": 342,
           "stateCounts": {
-            "Closing Down": 38,
+            "Closing Down": 42,
             "GA": 291,
-            "Preview": 13
+            "Preview": 9
           }
         },
         {
@@ -4049,10 +4831,10 @@
           "offeringCount": 117,
           "region": "France Central",
           "regionFlags": [],
-          "skuCount": 329,
+          "skuCount": 341,
           "stateCounts": {
             "Closing Down": 35,
-            "GA": 286,
+            "GA": 298,
             "Preview": 8
           }
         },
@@ -4061,11 +4843,11 @@
           "offeringCount": 117,
           "region": "UAE North",
           "regionFlags": [],
-          "skuCount": 325,
+          "skuCount": 337,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 285,
-            "Preview": 11
+            "Closing Down": 33,
+            "GA": 297,
+            "Preview": 7
           }
         },
         {
@@ -4075,9 +4857,9 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 29,
+            "Closing Down": 33,
             "GA": 284,
-            "Preview": 12
+            "Preview": 8
           }
         },
         {
@@ -4107,7 +4889,7 @@
       ]
     }
   },
-  "generatedAt": "2026-08-16T18:47:26Z",
+  "generatedAt": "2026-08-17T18:57:58Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14197,9 +14979,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3353720,
-      "etag": "\"0e051899728dd1:0\"",
-      "lastModified": "Mon, 10 Aug 2026 07:12:00 GMT",
+      "contentLength": 3377403,
+      "etag": "\"0edad1a6a2edd1:0\"",
+      "lastModified": "Mon, 17 Aug 2026 17:01:54 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
