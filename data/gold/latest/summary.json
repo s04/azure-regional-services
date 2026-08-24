@@ -1,14 +1,69 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
+      "added": 6,
+      "addedSamples": [
+        {
+          "geography": "Brazil",
+          "offering": "Azure DNS",
+          "region": "Brazil Southeast",
+          "regionDisplayName": "Brazil Southeast",
+          "sku": "Azure DNS Private Resolver",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Migrate",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "NDasr A100 v4-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure DNS",
+          "region": "India South Central",
+          "regionDisplayName": "India South Central",
+          "sku": "Azure DNS Private Resolver",
+          "state": "GA"
+        },
+        {
+          "geography": "South Africa",
+          "offering": "Azure DNS",
+          "region": "South Africa West",
+          "regionDisplayName": "South Africa West *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Azure DNS Private Resolver",
+          "state": "GA"
+        },
+        {
+          "geography": "Switzerland",
+          "offering": "Azure DNS",
+          "region": "Switzerland West",
+          "regionDisplayName": "Switzerland West *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Azure DNS Private Resolver",
+          "state": "GA"
+        }
+      ],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "110d4ac59bb9c9f1d405697563804b57dac92e028c62ca50c4dce19e528172a0",
+    "dataHash": "6309aae363eeb1b21a257451312cf49e3a1833645b039bedd89b3128644ac667",
     "summary": {
       "geographies": [
         {
@@ -29,7 +84,7 @@
         },
         {
           "geography": "Brazil",
-          "rowCount": 508
+          "rowCount": 509
         },
         {
           "geography": "Canada",
@@ -61,7 +116,7 @@
         },
         {
           "geography": "India",
-          "rowCount": 905
+          "rowCount": 906
         },
         {
           "geography": "Indonesia",
@@ -109,7 +164,7 @@
         },
         {
           "geography": "South Africa",
-          "rowCount": 483
+          "rowCount": 484
         },
         {
           "geography": "Spain",
@@ -121,7 +176,7 @@
         },
         {
           "geography": "Switzerland",
-          "rowCount": 551
+          "rowCount": 552
         },
         {
           "geography": "Taiwan",
@@ -137,7 +192,7 @@
         },
         {
           "geography": "United States",
-          "rowCount": 3404
+          "rowCount": 3406
         },
         {
           "geography": "Unknown",
@@ -153,7 +208,7 @@
           "regionCount": 66,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 119
+            "GA": 123
           }
         },
         {
@@ -341,7 +396,7 @@
           "skuCount": 164,
           "stateCounts": {
             "Closing Down": 733,
-            "GA": 4928,
+            "GA": 4929,
             "Preview": 7
           }
         },
@@ -920,6 +975,15 @@
           }
         },
         {
+          "geographyCount": 31,
+          "offering": "Azure Migrate",
+          "regionCount": 45,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 45
+          }
+        },
+        {
           "geographyCount": 23,
           "offering": "Notification Hubs",
           "regionCount": 45,
@@ -932,15 +996,6 @@
         {
           "geographyCount": 25,
           "offering": "Azure Arc-enabled servers",
-          "regionCount": 44,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 44
-          }
-        },
-        {
-          "geographyCount": 31,
-          "offering": "Azure Migrate",
           "regionCount": 44,
           "skuCount": 1,
           "stateCounts": {
@@ -2395,6 +2450,18 @@
         {
           "geography": "United States",
           "offeringCount": 138,
+          "region": "East US 2",
+          "regionFlags": [],
+          "skuCount": 409,
+          "stateCounts": {
+            "Closing Down": 51,
+            "GA": 346,
+            "Preview": 12
+          }
+        },
+        {
+          "geography": "United States",
+          "offeringCount": 138,
           "region": "South Central US",
           "regionFlags": [],
           "skuCount": 408,
@@ -2426,18 +2493,6 @@
             "Closing Down": 49,
             "GA": 340,
             "Preview": 14
-          }
-        },
-        {
-          "geography": "United States",
-          "offeringCount": 137,
-          "region": "East US 2",
-          "regionFlags": [],
-          "skuCount": 407,
-          "stateCounts": {
-            "Closing Down": 51,
-            "GA": 344,
-            "Preview": 12
           }
         },
         {
@@ -2747,10 +2802,10 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 226,
+          "skuCount": 227,
           "stateCounts": {
             "Closing Down": 19,
-            "GA": 204,
+            "GA": 205,
             "Preview": 3
           }
         },
@@ -3025,10 +3080,10 @@
           "offeringCount": 70,
           "region": "Brazil Southeast",
           "regionFlags": [],
-          "skuCount": 171,
+          "skuCount": 172,
           "stateCounts": {
             "Closing Down": 16,
-            "GA": 153,
+            "GA": 154,
             "Preview": 2
           }
         },
@@ -3079,10 +3134,10 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 180,
+          "skuCount": 181,
           "stateCounts": {
             "Closing Down": 13,
-            "GA": 164,
+            "GA": 165,
             "Preview": 3
           }
         },
@@ -3141,10 +3196,10 @@
           "offeringCount": 39,
           "region": "India South Central",
           "regionFlags": [],
-          "skuCount": 110,
+          "skuCount": 111,
           "stateCounts": {
             "Closing Down": 7,
-            "GA": 102,
+            "GA": 103,
             "Preview": 1
           }
         }
@@ -3557,11 +3612,11 @@
           "state": "Closing Down"
         }
       ],
-      "rowCount": 17752,
+      "rowCount": 17758,
       "skuCount": 523,
       "stateCounts": {
         "Closing Down": 1730,
-        "GA": 15639,
+        "GA": 15645,
         "Preview": 383
       },
       "topOfferingsByRegionCount": [
@@ -3571,7 +3626,7 @@
           "regionCount": 66,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 119
+            "GA": 123
           }
         },
         {
@@ -3759,7 +3814,7 @@
           "skuCount": 164,
           "stateCounts": {
             "Closing Down": 733,
-            "GA": 4928,
+            "GA": 4929,
             "Preview": 7
           }
         },
@@ -3866,6 +3921,18 @@
         {
           "geography": "United States",
           "offeringCount": 138,
+          "region": "East US 2",
+          "regionFlags": [],
+          "skuCount": 409,
+          "stateCounts": {
+            "Closing Down": 51,
+            "GA": 346,
+            "Preview": 12
+          }
+        },
+        {
+          "geography": "United States",
+          "offeringCount": 138,
           "region": "South Central US",
           "regionFlags": [],
           "skuCount": 408,
@@ -3897,18 +3964,6 @@
             "Closing Down": 49,
             "GA": 340,
             "Preview": 14
-          }
-        },
-        {
-          "geography": "United States",
-          "offeringCount": 137,
-          "region": "East US 2",
-          "regionFlags": [],
-          "skuCount": 407,
-          "stateCounts": {
-            "Closing Down": 51,
-            "GA": 344,
-            "Preview": 12
           }
         },
         {
@@ -4106,7 +4161,7 @@
       ]
     }
   },
-  "generatedAt": "2026-08-23T18:48:40Z",
+  "generatedAt": "2026-08-24T19:00:09Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14196,9 +14251,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3377403,
-      "etag": "\"0edad1a6a2edd1:0\"",
-      "lastModified": "Mon, 17 Aug 2026 17:01:54 GMT",
+      "contentLength": 3378570,
+      "etag": "\"0469b9b8e33dd1:0\"",
+      "lastModified": "Mon, 24 Aug 2026 06:05:48 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
