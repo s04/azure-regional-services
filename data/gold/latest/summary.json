@@ -1,63 +1,8 @@
 {
   "availability": {
     "changes": {
-      "added": 6,
-      "addedSamples": [
-        {
-          "geography": "Brazil",
-          "offering": "Azure DNS",
-          "region": "Brazil Southeast",
-          "regionDisplayName": "Brazil Southeast",
-          "sku": "Azure DNS Private Resolver",
-          "state": "GA"
-        },
-        {
-          "geography": "United States",
-          "offering": "Azure Migrate",
-          "region": "East US 2",
-          "regionDisplayName": "East US 2",
-          "sku": "",
-          "state": "GA"
-        },
-        {
-          "geography": "United States",
-          "offering": "Virtual Machines",
-          "region": "East US 2",
-          "regionDisplayName": "East US 2",
-          "sku": "NDasr A100 v4-Series",
-          "state": "GA"
-        },
-        {
-          "geography": "India",
-          "offering": "Azure DNS",
-          "region": "India South Central",
-          "regionDisplayName": "India South Central",
-          "sku": "Azure DNS Private Resolver",
-          "state": "GA"
-        },
-        {
-          "geography": "South Africa",
-          "offering": "Azure DNS",
-          "region": "South Africa West",
-          "regionDisplayName": "South Africa West *",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "sku": "Azure DNS Private Resolver",
-          "state": "GA"
-        },
-        {
-          "geography": "Switzerland",
-          "offering": "Azure DNS",
-          "region": "Switzerland West",
-          "regionDisplayName": "Switzerland West *",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "sku": "Azure DNS Private Resolver",
-          "state": "GA"
-        }
-      ],
+      "added": 0,
+      "addedSamples": [],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
@@ -4161,7 +4106,7 @@
       ]
     }
   },
-  "generatedAt": "2026-08-24T19:00:09Z",
+  "generatedAt": "2026-08-25T07:09:05Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
