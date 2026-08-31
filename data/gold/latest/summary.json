@@ -1,23 +1,494 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
-      "removed": 0,
-      "removedSamples": [],
+      "added": 6,
+      "addedSamples": [
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Mbdsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Mbdsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Mbdsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "NCadsH100_v5-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Mbdsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        }
+      ],
+      "removed": 95,
+      "removedSamples": [
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MariaDB",
+          "region": "Australia Central",
+          "regionDisplayName": "Australia Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MySQL",
+          "region": "Australia Central",
+          "regionDisplayName": "Australia Central",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MariaDB",
+          "region": "Australia Central 2",
+          "regionDisplayName": "Australia Central 2 *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MySQL",
+          "region": "Australia Central 2",
+          "regionDisplayName": "Australia Central 2 *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MariaDB",
+          "region": "Australia East",
+          "regionDisplayName": "Australia East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MySQL",
+          "region": "Australia East",
+          "regionDisplayName": "Australia East",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MariaDB",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Database for MySQL",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Belgium",
+          "offering": "Azure Database for MariaDB",
+          "region": "Belgium Central",
+          "regionDisplayName": "Belgium Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Azure Database for MariaDB",
+          "region": "Brazil South",
+          "regionDisplayName": "Brazil South",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Azure Database for MySQL",
+          "region": "Brazil South",
+          "regionDisplayName": "Brazil South",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Azure Database for MariaDB",
+          "region": "Brazil Southeast",
+          "regionDisplayName": "Brazil Southeast",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Brazil",
+          "offering": "Azure Database for MySQL",
+          "region": "Brazil Southeast",
+          "regionDisplayName": "Brazil Southeast",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Canada",
+          "offering": "Azure Database for MariaDB",
+          "region": "Canada Central",
+          "regionDisplayName": "Canada Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Canada",
+          "offering": "Azure Database for MySQL",
+          "region": "Canada Central",
+          "regionDisplayName": "Canada Central",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Canada",
+          "offering": "Azure Database for MariaDB",
+          "region": "Canada East",
+          "regionDisplayName": "Canada East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Canada",
+          "offering": "Azure Database for MySQL",
+          "region": "Canada East",
+          "regionDisplayName": "Canada East",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure Database for MariaDB",
+          "region": "Central India",
+          "regionDisplayName": "Central India",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure Database for MySQL",
+          "region": "Central India",
+          "regionDisplayName": "Central India",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MariaDB",
+          "region": "Central US",
+          "regionDisplayName": "Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MySQL",
+          "region": "Central US",
+          "regionDisplayName": "Central US",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MySQL",
+          "region": "China East",
+          "regionDisplayName": "China East",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MariaDB",
+          "region": "China East 2",
+          "regionDisplayName": "China East 2",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MySQL",
+          "region": "China East 2",
+          "regionDisplayName": "China East 2",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MySQL",
+          "region": "China North",
+          "regionDisplayName": "China North",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MariaDB",
+          "region": "China North 2",
+          "regionDisplayName": "China North 2",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "China (operated by 21Vianet)",
+          "offering": "Azure Database for MySQL",
+          "region": "China North 2",
+          "regionDisplayName": "China North 2",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Denmark",
+          "offering": "Azure Database for MariaDB",
+          "region": "Denmark East",
+          "regionDisplayName": "Denmark East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Asia Pacific",
+          "offering": "Azure Database for MariaDB",
+          "region": "East Asia",
+          "regionDisplayName": "East Asia",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Asia Pacific",
+          "offering": "Azure Database for MySQL",
+          "region": "East Asia",
+          "regionDisplayName": "East Asia",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MariaDB",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MySQL",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MariaDB",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Database for MySQL",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "France",
+          "offering": "Azure Database for MariaDB",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "France",
+          "offering": "Azure Database for MySQL",
+          "region": "France Central",
+          "regionDisplayName": "France Central",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "France",
+          "offering": "Azure Database for MariaDB",
+          "region": "France South",
+          "regionDisplayName": "France South *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "France",
+          "offering": "Azure Database for MySQL",
+          "region": "France South",
+          "regionDisplayName": "France South *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Azure Database for MariaDB",
+          "region": "Germany North",
+          "regionDisplayName": "Germany North *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Azure Database for MySQL",
+          "region": "Germany North",
+          "regionDisplayName": "Germany North *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Azure Database for MariaDB",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Azure Database for MySQL",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Indonesia",
+          "offering": "Azure Database for MariaDB",
+          "region": "Indonesia Central",
+          "regionDisplayName": "Indonesia Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Database for MariaDB",
+          "region": "Japan East",
+          "regionDisplayName": "Japan East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Database for MySQL",
+          "region": "Japan East",
+          "regionDisplayName": "Japan East",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Database for MariaDB",
+          "region": "Japan West",
+          "regionDisplayName": "Japan West",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Database for MySQL",
+          "region": "Japan West",
+          "regionDisplayName": "Japan West",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Korea",
+          "offering": "Azure Database for MariaDB",
+          "region": "Korea Central",
+          "regionDisplayName": "Korea Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Korea",
+          "offering": "Azure Database for MySQL",
+          "region": "Korea Central",
+          "regionDisplayName": "Korea Central",
+          "sku": "Azure Database for MySQL - Single Server",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Korea",
+          "offering": "Azure Database for MariaDB",
+          "region": "Korea South",
+          "regionDisplayName": "Korea South *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        }
+      ],
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "6309aae363eeb1b21a257451312cf49e3a1833645b039bedd89b3128644ac667",
+    "dataHash": "aca6e24179509dd757d2db5ef833bc8fcd0d9f4e431273a44bcbc9155f11d6c3",
     "summary": {
       "geographies": [
         {
           "geography": "Asia Pacific",
-          "rowCount": 746
+          "rowCount": 742
         },
         {
           "geography": "Australia",
-          "rowCount": 1095
+          "rowCount": 1087
         },
         {
           "geography": "Austria",
@@ -25,15 +496,15 @@
         },
         {
           "geography": "Belgium",
-          "rowCount": 221
+          "rowCount": 220
         },
         {
           "geography": "Brazil",
-          "rowCount": 509
+          "rowCount": 505
         },
         {
           "geography": "Canada",
-          "rowCount": 646
+          "rowCount": 642
         },
         {
           "geography": "Chile",
@@ -41,31 +512,31 @@
         },
         {
           "geography": "China (operated by 21Vianet)",
-          "rowCount": 925
+          "rowCount": 919
         },
         {
           "geography": "Denmark",
-          "rowCount": 179
+          "rowCount": 178
         },
         {
           "geography": "Europe",
-          "rowCount": 833
+          "rowCount": 829
         },
         {
           "geography": "France",
-          "rowCount": 534
+          "rowCount": 530
         },
         {
           "geography": "Germany",
-          "rowCount": 543
+          "rowCount": 540
         },
         {
           "geography": "India",
-          "rowCount": 906
+          "rowCount": 900
         },
         {
           "geography": "Indonesia",
-          "rowCount": 246
+          "rowCount": 245
         },
         {
           "geography": "Israel",
@@ -77,11 +548,11 @@
         },
         {
           "geography": "Japan",
-          "rowCount": 689
+          "rowCount": 685
         },
         {
           "geography": "Korea",
-          "rowCount": 531
+          "rowCount": 527
         },
         {
           "geography": "Malaysia",
@@ -97,7 +568,7 @@
         },
         {
           "geography": "Norway",
-          "rowCount": 460
+          "rowCount": 456
         },
         {
           "geography": "Poland",
@@ -109,7 +580,7 @@
         },
         {
           "geography": "South Africa",
-          "rowCount": 484
+          "rowCount": 480
         },
         {
           "geography": "Spain",
@@ -117,27 +588,27 @@
         },
         {
           "geography": "Sweden",
-          "rowCount": 508
+          "rowCount": 506
         },
         {
           "geography": "Switzerland",
-          "rowCount": 552
+          "rowCount": 548
         },
         {
           "geography": "Taiwan",
-          "rowCount": 222
+          "rowCount": 221
         },
         {
           "geography": "United Arab Emirates",
-          "rowCount": 527
+          "rowCount": 524
         },
         {
           "geography": "United Kingdom",
-          "rowCount": 681
+          "rowCount": 677
         },
         {
           "geography": "United States",
-          "rowCount": 3406
+          "rowCount": 3393
         },
         {
           "geography": "Unknown",
@@ -145,7 +616,7 @@
         }
       ],
       "geographyCount": 33,
-      "offeringCount": 192,
+      "offeringCount": 191,
       "offerings": [
         {
           "geographyCount": 33,
@@ -338,11 +809,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 164,
+          "skuCount": 165,
           "stateCounts": {
             "Closing Down": 733,
-            "GA": 4929,
-            "Preview": 7
+            "GA": 4930,
+            "Preview": 12
           }
         },
         {
@@ -473,9 +944,8 @@
           "geographyCount": 32,
           "offering": "Azure Database for MySQL",
           "regionCount": 63,
-          "skuCount": 3,
+          "skuCount": 2,
           "stateCounts": {
-            "Closing Down": 47,
             "GA": 120
           }
         },
@@ -831,15 +1301,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 49
-          }
-        },
-        {
-          "geographyCount": 22,
-          "offering": "Azure Database for MariaDB",
-          "regionCount": 48,
-          "skuCount": 1,
-          "stateCounts": {
-            "Closing Down": 48
           }
         },
         {
@@ -2334,374 +2795,362 @@
       "regions": [
         {
           "geography": "United States",
-          "offeringCount": 149,
+          "offeringCount": 148,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 428,
           "stateCounts": {
-            "Closing Down": 55,
+            "Closing Down": 53,
             "GA": 356,
-            "Preview": 18
+            "Preview": 19
           }
         },
         {
           "geography": "Europe",
-          "offeringCount": 148,
+          "offeringCount": 147,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 430,
+          "skuCount": 428,
           "stateCounts": {
-            "Closing Down": 60,
+            "Closing Down": 58,
             "GA": 353,
             "Preview": 17
           }
         },
         {
           "geography": "Australia",
-          "offeringCount": 141,
+          "offeringCount": 140,
           "region": "Australia East",
           "regionFlags": [],
-          "skuCount": 399,
+          "skuCount": 397,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 338,
             "Preview": 12
           }
         },
         {
           "geography": "Europe",
-          "offeringCount": 141,
+          "offeringCount": 140,
           "region": "North Europe",
           "regionFlags": [],
-          "skuCount": 403,
+          "skuCount": 401,
           "stateCounts": {
-            "Closing Down": 56,
+            "Closing Down": 54,
             "GA": 335,
             "Preview": 12
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 140,
+          "offeringCount": 139,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 396,
+          "skuCount": 394,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 337,
             "Preview": 10
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 409,
+          "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 51,
+            "Closing Down": 49,
             "GA": 346,
-            "Preview": 12
+            "Preview": 13
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 408,
+          "skuCount": 406,
           "stateCounts": {
-            "Closing Down": 51,
+            "Closing Down": 49,
             "GA": 348,
             "Preview": 9
           }
         },
         {
           "geography": "Asia Pacific",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "Southeast Asia",
           "regionFlags": [],
-          "skuCount": 404,
+          "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 53,
+            "Closing Down": 51,
             "GA": 340,
             "Preview": 11
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "West US 2",
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 340,
-            "Preview": 14
+            "Preview": 16
           }
         },
         {
           "geography": "Canada",
-          "offeringCount": 130,
+          "offeringCount": 129,
           "region": "Canada Central",
           "regionFlags": [],
-          "skuCount": 362,
+          "skuCount": 360,
           "stateCounts": {
-            "Closing Down": 44,
+            "Closing Down": 42,
             "GA": 310,
             "Preview": 8
           }
         },
         {
           "geography": "Japan",
-          "offeringCount": 130,
+          "offeringCount": 129,
           "region": "Japan East",
           "regionFlags": [],
-          "skuCount": 381,
+          "skuCount": 379,
           "stateCounts": {
-            "Closing Down": 45,
+            "Closing Down": 43,
             "GA": 330,
             "Preview": 6
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 125,
+          "offeringCount": 124,
           "region": "Central US",
           "regionFlags": [],
-          "skuCount": 377,
+          "skuCount": 375,
           "stateCounts": {
-            "Closing Down": 43,
+            "Closing Down": 41,
             "GA": 325,
             "Preview": 9
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 125,
+          "offeringCount": 124,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 359,
+          "skuCount": 357,
           "stateCounts": {
-            "Closing Down": 31,
+            "Closing Down": 29,
             "GA": 317,
             "Preview": 11
           }
         },
         {
           "geography": "India",
-          "offeringCount": 124,
+          "offeringCount": 123,
           "region": "Central India",
           "regionFlags": [],
-          "skuCount": 351,
+          "skuCount": 349,
           "stateCounts": {
-            "Closing Down": 43,
+            "Closing Down": 41,
             "GA": 300,
             "Preview": 8
           }
         },
         {
           "geography": "Brazil",
-          "offeringCount": 123,
+          "offeringCount": 122,
           "region": "Brazil South",
           "regionFlags": [],
-          "skuCount": 337,
+          "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 38,
+            "Closing Down": 36,
             "GA": 291,
             "Preview": 8
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 123,
+          "offeringCount": 122,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 376,
+          "skuCount": 374,
           "stateCounts": {
-            "Closing Down": 47,
+            "Closing Down": 45,
             "GA": 316,
             "Preview": 13
           }
         },
         {
           "geography": "Germany",
-          "offeringCount": 120,
+          "offeringCount": 119,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 365,
+          "skuCount": 364,
           "stateCounts": {
-            "Closing Down": 35,
+            "Closing Down": 33,
             "GA": 325,
-            "Preview": 5
+            "Preview": 6
           }
         },
         {
           "geography": "Sweden",
-          "offeringCount": 120,
+          "offeringCount": 119,
           "region": "Sweden Central",
           "regionFlags": [],
-          "skuCount": 350,
+          "skuCount": 348,
           "stateCounts": {
-            "Closing Down": 30,
+            "Closing Down": 28,
             "GA": 310,
             "Preview": 10
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 119,
+          "offeringCount": 118,
           "region": "North Central US",
           "regionFlags": [],
-          "skuCount": 346,
+          "skuCount": 345,
           "stateCounts": {
-            "Closing Down": 40,
-            "GA": 296,
+            "Closing Down": 38,
+            "GA": 297,
             "Preview": 10
           }
         },
         {
           "geography": "Asia Pacific",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "East Asia",
           "regionFlags": [],
-          "skuCount": 342,
+          "skuCount": 340,
           "stateCounts": {
-            "Closing Down": 42,
+            "Closing Down": 40,
             "GA": 291,
             "Preview": 9
           }
         },
         {
           "geography": "France",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "France Central",
           "regionFlags": [],
-          "skuCount": 341,
+          "skuCount": 339,
           "stateCounts": {
-            "Closing Down": 35,
+            "Closing Down": 33,
             "GA": 298,
             "Preview": 8
           }
         },
         {
           "geography": "United Arab Emirates",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "UAE North",
           "regionFlags": [],
-          "skuCount": 337,
+          "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 297,
             "Preview": 7
           }
         },
         {
           "geography": "Switzerland",
-          "offeringCount": 116,
+          "offeringCount": 115,
           "region": "Switzerland North",
           "regionFlags": [],
-          "skuCount": 325,
+          "skuCount": 323,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 284,
             "Preview": 8
           }
         },
         {
           "geography": "Korea",
-          "offeringCount": 114,
+          "offeringCount": 113,
           "region": "Korea Central",
           "regionFlags": [],
-          "skuCount": 324,
+          "skuCount": 322,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 284,
             "Preview": 7
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 114,
+          "offeringCount": 113,
           "region": "West Central US",
           "regionFlags": [],
-          "skuCount": 299,
+          "skuCount": 297,
           "stateCounts": {
-            "Closing Down": 25,
+            "Closing Down": 23,
             "GA": 262,
             "Preview": 12
           }
         },
         {
           "geography": "Japan",
-          "offeringCount": 111,
+          "offeringCount": 110,
           "region": "Japan West",
           "regionFlags": [],
-          "skuCount": 308,
+          "skuCount": 306,
           "stateCounts": {
-            "Closing Down": 29,
+            "Closing Down": 27,
             "GA": 274,
             "Preview": 5
           }
         },
         {
           "geography": "South Africa",
-          "offeringCount": 110,
+          "offeringCount": 109,
           "region": "South Africa North",
           "regionFlags": [],
-          "skuCount": 303,
+          "skuCount": 301,
           "stateCounts": {
-            "Closing Down": 28,
+            "Closing Down": 26,
             "GA": 269,
             "Preview": 6
           }
         },
         {
           "geography": "Norway",
-          "offeringCount": 105,
+          "offeringCount": 104,
           "region": "Norway East",
           "regionFlags": [],
-          "skuCount": 286,
+          "skuCount": 284,
           "stateCounts": {
-            "Closing Down": 22,
+            "Closing Down": 20,
             "GA": 258,
             "Preview": 6
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 105,
+          "offeringCount": 104,
           "region": "UK West",
           "regionFlags": [],
-          "skuCount": 285,
+          "skuCount": 283,
           "stateCounts": {
-            "Closing Down": 30,
+            "Closing Down": 28,
             "GA": 251,
             "Preview": 4
           }
         },
         {
           "geography": "Australia",
-          "offeringCount": 103,
+          "offeringCount": 102,
           "region": "Australia Southeast",
           "regionFlags": [],
-          "skuCount": 274,
+          "skuCount": 272,
           "stateCounts": {
-            "Closing Down": 28,
+            "Closing Down": 26,
             "GA": 243,
             "Preview": 3
-          }
-        },
-        {
-          "geography": "Canada",
-          "offeringCount": 102,
-          "region": "Canada East",
-          "regionFlags": [],
-          "skuCount": 284,
-          "stateCounts": {
-            "Closing Down": 30,
-            "GA": 247,
-            "Preview": 7
           }
         },
         {
@@ -2717,13 +3166,25 @@
           }
         },
         {
+          "geography": "Canada",
+          "offeringCount": 101,
+          "region": "Canada East",
+          "regionFlags": [],
+          "skuCount": 282,
+          "stateCounts": {
+            "Closing Down": 28,
+            "GA": 247,
+            "Preview": 7
+          }
+        },
+        {
           "geography": "India",
-          "offeringCount": 95,
+          "offeringCount": 94,
           "region": "South India",
           "regionFlags": [],
-          "skuCount": 263,
+          "skuCount": 261,
           "stateCounts": {
-            "Closing Down": 20,
+            "Closing Down": 18,
             "GA": 239,
             "Preview": 4
           }
@@ -2742,14 +3203,14 @@
         },
         {
           "geography": "Switzerland",
-          "offeringCount": 91,
+          "offeringCount": 90,
           "region": "Switzerland West",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 227,
+          "skuCount": 225,
           "stateCounts": {
-            "Closing Down": 19,
+            "Closing Down": 17,
             "GA": 205,
             "Preview": 3
           }
@@ -2780,24 +3241,24 @@
         },
         {
           "geography": "Australia",
-          "offeringCount": 84,
+          "offeringCount": 83,
           "region": "Australia Central",
           "regionFlags": [],
-          "skuCount": 232,
+          "skuCount": 230,
           "stateCounts": {
-            "Closing Down": 19,
+            "Closing Down": 17,
             "GA": 211,
             "Preview": 2
           }
         },
         {
           "geography": "Indonesia",
-          "offeringCount": 84,
+          "offeringCount": 83,
           "region": "Indonesia Central",
           "regionFlags": [],
-          "skuCount": 246,
+          "skuCount": 245,
           "stateCounts": {
-            "Closing Down": 17,
+            "Closing Down": 16,
             "GA": 227,
             "Preview": 2
           }
@@ -2816,40 +3277,40 @@
         },
         {
           "geography": "Korea",
-          "offeringCount": 82,
+          "offeringCount": 81,
           "region": "Korea South",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 207,
+          "skuCount": 205,
           "stateCounts": {
-            "Closing Down": 14,
+            "Closing Down": 12,
             "GA": 191,
             "Preview": 2
           }
         },
         {
           "geography": "China (operated by 21Vianet)",
-          "offeringCount": 81,
+          "offeringCount": 80,
           "region": "China East 2",
           "regionFlags": [],
-          "skuCount": 192,
+          "skuCount": 190,
           "stateCounts": {
-            "Closing Down": 21,
+            "Closing Down": 19,
             "GA": 168,
             "Preview": 3
           }
         },
         {
           "geography": "Taiwan",
-          "offeringCount": 80,
+          "offeringCount": 79,
           "region": "Taiwan North",
           "regionFlags": [
             "early_access"
           ],
-          "skuCount": 222,
+          "skuCount": 221,
           "stateCounts": {
-            "Closing Down": 16,
+            "Closing Down": 15,
             "GA": 204,
             "Preview": 2
           }
@@ -2868,39 +3329,25 @@
         },
         {
           "geography": "Belgium",
-          "offeringCount": 77,
+          "offeringCount": 76,
           "region": "Belgium Central",
           "regionFlags": [],
-          "skuCount": 221,
+          "skuCount": 220,
           "stateCounts": {
-            "Closing Down": 16,
+            "Closing Down": 15,
             "GA": 204,
             "Preview": 1
           }
         },
         {
           "geography": "China (operated by 21Vianet)",
-          "offeringCount": 77,
+          "offeringCount": 76,
           "region": "China North 2",
           "regionFlags": [],
-          "skuCount": 176,
+          "skuCount": 174,
           "stateCounts": {
-            "Closing Down": 18,
+            "Closing Down": 16,
             "GA": 155,
-            "Preview": 3
-          }
-        },
-        {
-          "geography": "Germany",
-          "offeringCount": 76,
-          "region": "Germany North",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "skuCount": 178,
-          "stateCounts": {
-            "Closing Down": 13,
-            "GA": 162,
             "Preview": 3
           }
         },
@@ -2929,30 +3376,16 @@
           }
         },
         {
-          "geography": "France",
+          "geography": "Germany",
           "offeringCount": 75,
-          "region": "France South",
+          "region": "Germany North",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 193,
+          "skuCount": 176,
           "stateCounts": {
-            "Closing Down": 15,
-            "GA": 174,
-            "Preview": 4
-          }
-        },
-        {
-          "geography": "Australia",
-          "offeringCount": 74,
-          "region": "Australia Central 2",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "skuCount": 190,
-          "stateCounts": {
-            "Closing Down": 15,
-            "GA": 172,
+            "Closing Down": 11,
+            "GA": 162,
             "Preview": 3
           }
         },
@@ -2969,6 +3402,20 @@
           }
         },
         {
+          "geography": "France",
+          "offeringCount": 74,
+          "region": "France South",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "skuCount": 191,
+          "stateCounts": {
+            "Closing Down": 13,
+            "GA": 174,
+            "Preview": 4
+          }
+        },
+        {
           "geography": "New Zealand",
           "offeringCount": 74,
           "region": "New Zealand North",
@@ -2981,16 +3428,16 @@
           }
         },
         {
-          "geography": "India",
-          "offeringCount": 72,
-          "region": "West India",
+          "geography": "Australia",
+          "offeringCount": 73,
+          "region": "Australia Central 2",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 181,
+          "skuCount": 188,
           "stateCounts": {
-            "Closing Down": 16,
-            "GA": 162,
+            "Closing Down": 13,
+            "GA": 172,
             "Preview": 3
           }
         },
@@ -3007,29 +3454,31 @@
           }
         },
         {
-          "geography": "Norway",
+          "geography": "India",
           "offeringCount": 71,
-          "region": "Norway West",
+          "region": "West India",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 174,
+          "skuCount": 179,
           "stateCounts": {
-            "Closing Down": 13,
-            "GA": 158,
+            "Closing Down": 14,
+            "GA": 162,
             "Preview": 3
           }
         },
         {
-          "geography": "Brazil",
+          "geography": "Norway",
           "offeringCount": 70,
-          "region": "Brazil Southeast",
-          "regionFlags": [],
+          "region": "Norway West",
+          "regionFlags": [
+            "restricted_access"
+          ],
           "skuCount": 172,
           "stateCounts": {
-            "Closing Down": 16,
-            "GA": 154,
-            "Preview": 2
+            "Closing Down": 11,
+            "GA": 158,
+            "Preview": 3
           }
         },
         {
@@ -3039,11 +3488,23 @@
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 190,
+          "skuCount": 189,
           "stateCounts": {
-            "Closing Down": 14,
+            "Closing Down": 13,
             "GA": 173,
             "Preview": 3
+          }
+        },
+        {
+          "geography": "Brazil",
+          "offeringCount": 69,
+          "region": "Brazil Southeast",
+          "regionFlags": [],
+          "skuCount": 170,
+          "stateCounts": {
+            "Closing Down": 14,
+            "GA": 154,
+            "Preview": 2
           }
         },
         {
@@ -3062,26 +3523,26 @@
         },
         {
           "geography": "Denmark",
-          "offeringCount": 67,
+          "offeringCount": 66,
           "region": "Denmark East",
           "regionFlags": [],
-          "skuCount": 179,
+          "skuCount": 178,
           "stateCounts": {
-            "Closing Down": 12,
+            "Closing Down": 11,
             "GA": 166,
             "Preview": 1
           }
         },
         {
           "geography": "South Africa",
-          "offeringCount": 67,
+          "offeringCount": 66,
           "region": "South Africa West",
           "regionFlags": [
             "restricted_access"
           ],
-          "skuCount": 181,
+          "skuCount": 179,
           "stateCounts": {
-            "Closing Down": 13,
+            "Closing Down": 11,
             "GA": 165,
             "Preview": 3
           }
@@ -3105,9 +3566,9 @@
           "offeringCount": 56,
           "region": "China North",
           "regionFlags": [],
-          "skuCount": 95,
+          "skuCount": 94,
           "stateCounts": {
-            "Closing Down": 14,
+            "Closing Down": 13,
             "GA": 77,
             "Preview": 4
           }
@@ -3117,9 +3578,9 @@
           "offeringCount": 53,
           "region": "China East",
           "regionFlags": [],
-          "skuCount": 90,
+          "skuCount": 89,
           "stateCounts": {
-            "Closing Down": 11,
+            "Closing Down": 10,
             "GA": 75,
             "Preview": 4
           }
@@ -3427,7 +3888,7 @@
         },
         {
           "geography": "Asia Pacific",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "East Asia",
           "regionDisplayName": "East Asia",
           "sku": "",
@@ -3435,7 +3896,7 @@
         },
         {
           "geography": "Asia Pacific",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "Southeast Asia",
           "regionDisplayName": "Southeast Asia",
           "sku": "",
@@ -3443,26 +3904,7 @@
         },
         {
           "geography": "Australia",
-          "offering": "Azure Database for MariaDB",
-          "region": "Australia Central",
-          "regionDisplayName": "Australia Central",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Azure Database for MariaDB",
-          "region": "Australia Central 2",
-          "regionDisplayName": "Australia Central 2 *",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "Australia East",
           "regionDisplayName": "Australia East",
           "sku": "",
@@ -3470,39 +3912,15 @@
         },
         {
           "geography": "Australia",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "Australia Southeast",
           "regionDisplayName": "Australia Southeast",
           "sku": "",
           "state": "Closing Down"
         },
         {
-          "geography": "Belgium",
-          "offering": "Azure Database for MariaDB",
-          "region": "Belgium Central",
-          "regionDisplayName": "Belgium Central",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Brazil",
-          "offering": "Azure Database for MariaDB",
-          "region": "Brazil South",
-          "regionDisplayName": "Brazil South",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Brazil",
-          "offering": "Azure Database for MariaDB",
-          "region": "Brazil Southeast",
-          "regionDisplayName": "Brazil Southeast",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
           "geography": "Canada",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "Canada Central",
           "regionDisplayName": "Canada Central",
           "sku": "",
@@ -3510,39 +3928,15 @@
         },
         {
           "geography": "Canada",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "Canada East",
           "regionDisplayName": "Canada East",
           "sku": "",
           "state": "Closing Down"
         },
         {
-          "geography": "China (operated by 21Vianet)",
-          "offering": "Azure Database for MariaDB",
-          "region": "China East 2",
-          "regionDisplayName": "China East 2",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "China (operated by 21Vianet)",
-          "offering": "Azure Database for MariaDB",
-          "region": "China North 2",
-          "regionDisplayName": "China North 2",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Denmark",
-          "offering": "Azure Database for MariaDB",
-          "region": "Denmark East",
-          "regionDisplayName": "Denmark East",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
           "geography": "Europe",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "North Europe",
           "regionDisplayName": "North Europe",
           "sku": "",
@@ -3550,19 +3944,86 @@
         },
         {
           "geography": "Europe",
-          "offering": "Azure Database for MariaDB",
+          "offering": "Azure Dedicated HSM",
           "region": "West Europe",
           "regionDisplayName": "West Europe",
           "sku": "",
           "state": "Closing Down"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure Dedicated HSM",
+          "region": "Central India",
+          "regionDisplayName": "Central India",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "India",
+          "offering": "Azure Dedicated HSM",
+          "region": "South India",
+          "regionDisplayName": "South India",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Dedicated HSM",
+          "region": "Japan East",
+          "regionDisplayName": "Japan East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Japan",
+          "offering": "Azure Dedicated HSM",
+          "region": "Japan West",
+          "regionDisplayName": "Japan West",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Switzerland",
+          "offering": "Azure Dedicated HSM",
+          "region": "Switzerland North",
+          "regionDisplayName": "Switzerland North",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Switzerland",
+          "offering": "Azure Dedicated HSM",
+          "region": "Switzerland West",
+          "regionDisplayName": "Switzerland West *",
+          "regionFlags": [
+            "restricted_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Azure Dedicated HSM",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Azure Dedicated HSM",
+          "region": "UK West",
+          "regionDisplayName": "UK West",
+          "sku": "",
+          "state": "Closing Down"
         }
       ],
-      "rowCount": 17758,
-      "skuCount": 523,
+      "rowCount": 17669,
+      "skuCount": 522,
       "stateCounts": {
-        "Closing Down": 1730,
-        "GA": 15645,
-        "Preview": 383
+        "Closing Down": 1635,
+        "GA": 15646,
+        "Preview": 388
       },
       "topOfferingsByRegionCount": [
         {
@@ -3756,11 +4217,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 164,
+          "skuCount": 165,
           "stateCounts": {
             "Closing Down": 733,
-            "GA": 4929,
-            "Preview": 7
+            "GA": 4930,
+            "Preview": 12
           }
         },
         {
@@ -3805,300 +4266,300 @@
       "topRegionsByOfferingCount": [
         {
           "geography": "United States",
-          "offeringCount": 149,
+          "offeringCount": 148,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 428,
           "stateCounts": {
-            "Closing Down": 55,
+            "Closing Down": 53,
             "GA": 356,
-            "Preview": 18
+            "Preview": 19
           }
         },
         {
           "geography": "Europe",
-          "offeringCount": 148,
+          "offeringCount": 147,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 430,
+          "skuCount": 428,
           "stateCounts": {
-            "Closing Down": 60,
+            "Closing Down": 58,
             "GA": 353,
             "Preview": 17
           }
         },
         {
           "geography": "Australia",
-          "offeringCount": 141,
+          "offeringCount": 140,
           "region": "Australia East",
           "regionFlags": [],
-          "skuCount": 399,
+          "skuCount": 397,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 338,
             "Preview": 12
           }
         },
         {
           "geography": "Europe",
-          "offeringCount": 141,
+          "offeringCount": 140,
           "region": "North Europe",
           "regionFlags": [],
-          "skuCount": 403,
+          "skuCount": 401,
           "stateCounts": {
-            "Closing Down": 56,
+            "Closing Down": 54,
             "GA": 335,
             "Preview": 12
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 140,
+          "offeringCount": 139,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 396,
+          "skuCount": 394,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 337,
             "Preview": 10
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 409,
+          "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 51,
+            "Closing Down": 49,
             "GA": 346,
-            "Preview": 12
+            "Preview": 13
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 408,
+          "skuCount": 406,
           "stateCounts": {
-            "Closing Down": 51,
+            "Closing Down": 49,
             "GA": 348,
             "Preview": 9
           }
         },
         {
           "geography": "Asia Pacific",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "Southeast Asia",
           "regionFlags": [],
-          "skuCount": 404,
+          "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 53,
+            "Closing Down": 51,
             "GA": 340,
             "Preview": 11
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
+          "offeringCount": 137,
           "region": "West US 2",
           "regionFlags": [],
           "skuCount": 403,
           "stateCounts": {
-            "Closing Down": 49,
+            "Closing Down": 47,
             "GA": 340,
-            "Preview": 14
+            "Preview": 16
           }
         },
         {
           "geography": "Canada",
-          "offeringCount": 130,
+          "offeringCount": 129,
           "region": "Canada Central",
           "regionFlags": [],
-          "skuCount": 362,
+          "skuCount": 360,
           "stateCounts": {
-            "Closing Down": 44,
+            "Closing Down": 42,
             "GA": 310,
             "Preview": 8
           }
         },
         {
           "geography": "Japan",
-          "offeringCount": 130,
+          "offeringCount": 129,
           "region": "Japan East",
           "regionFlags": [],
-          "skuCount": 381,
+          "skuCount": 379,
           "stateCounts": {
-            "Closing Down": 45,
+            "Closing Down": 43,
             "GA": 330,
             "Preview": 6
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 125,
+          "offeringCount": 124,
           "region": "Central US",
           "regionFlags": [],
-          "skuCount": 377,
+          "skuCount": 375,
           "stateCounts": {
-            "Closing Down": 43,
+            "Closing Down": 41,
             "GA": 325,
             "Preview": 9
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 125,
+          "offeringCount": 124,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 359,
+          "skuCount": 357,
           "stateCounts": {
-            "Closing Down": 31,
+            "Closing Down": 29,
             "GA": 317,
             "Preview": 11
           }
         },
         {
           "geography": "India",
-          "offeringCount": 124,
+          "offeringCount": 123,
           "region": "Central India",
           "regionFlags": [],
-          "skuCount": 351,
+          "skuCount": 349,
           "stateCounts": {
-            "Closing Down": 43,
+            "Closing Down": 41,
             "GA": 300,
             "Preview": 8
           }
         },
         {
           "geography": "Brazil",
-          "offeringCount": 123,
+          "offeringCount": 122,
           "region": "Brazil South",
           "regionFlags": [],
-          "skuCount": 337,
+          "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 38,
+            "Closing Down": 36,
             "GA": 291,
             "Preview": 8
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 123,
+          "offeringCount": 122,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 376,
+          "skuCount": 374,
           "stateCounts": {
-            "Closing Down": 47,
+            "Closing Down": 45,
             "GA": 316,
             "Preview": 13
           }
         },
         {
           "geography": "Germany",
-          "offeringCount": 120,
+          "offeringCount": 119,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 365,
+          "skuCount": 364,
           "stateCounts": {
-            "Closing Down": 35,
+            "Closing Down": 33,
             "GA": 325,
-            "Preview": 5
+            "Preview": 6
           }
         },
         {
           "geography": "Sweden",
-          "offeringCount": 120,
+          "offeringCount": 119,
           "region": "Sweden Central",
           "regionFlags": [],
-          "skuCount": 350,
+          "skuCount": 348,
           "stateCounts": {
-            "Closing Down": 30,
+            "Closing Down": 28,
             "GA": 310,
             "Preview": 10
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 119,
+          "offeringCount": 118,
           "region": "North Central US",
           "regionFlags": [],
-          "skuCount": 346,
+          "skuCount": 345,
           "stateCounts": {
-            "Closing Down": 40,
-            "GA": 296,
+            "Closing Down": 38,
+            "GA": 297,
             "Preview": 10
           }
         },
         {
           "geography": "Asia Pacific",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "East Asia",
           "regionFlags": [],
-          "skuCount": 342,
+          "skuCount": 340,
           "stateCounts": {
-            "Closing Down": 42,
+            "Closing Down": 40,
             "GA": 291,
             "Preview": 9
           }
         },
         {
           "geography": "France",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "France Central",
           "regionFlags": [],
-          "skuCount": 341,
+          "skuCount": 339,
           "stateCounts": {
-            "Closing Down": 35,
+            "Closing Down": 33,
             "GA": 298,
             "Preview": 8
           }
         },
         {
           "geography": "United Arab Emirates",
-          "offeringCount": 117,
+          "offeringCount": 116,
           "region": "UAE North",
           "regionFlags": [],
-          "skuCount": 337,
+          "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 297,
             "Preview": 7
           }
         },
         {
           "geography": "Switzerland",
-          "offeringCount": 116,
+          "offeringCount": 115,
           "region": "Switzerland North",
           "regionFlags": [],
-          "skuCount": 325,
+          "skuCount": 323,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 284,
             "Preview": 8
           }
         },
         {
           "geography": "Korea",
-          "offeringCount": 114,
+          "offeringCount": 113,
           "region": "Korea Central",
           "regionFlags": [],
-          "skuCount": 324,
+          "skuCount": 322,
           "stateCounts": {
-            "Closing Down": 33,
+            "Closing Down": 31,
             "GA": 284,
             "Preview": 7
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 114,
+          "offeringCount": 113,
           "region": "West Central US",
           "regionFlags": [],
-          "skuCount": 299,
+          "skuCount": 297,
           "stateCounts": {
-            "Closing Down": 25,
+            "Closing Down": 23,
             "GA": 262,
             "Preview": 12
           }
@@ -4106,7 +4567,7 @@
       ]
     }
   },
-  "generatedAt": "2026-08-30T21:07:43Z",
+  "generatedAt": "2026-08-31T13:54:03Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14196,9 +14657,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3378570,
-      "etag": "\"0469b9b8e33dd1:0\"",
-      "lastModified": "Mon, 24 Aug 2026 06:05:48 GMT",
+      "contentLength": 3359202,
+      "etag": "\"0ea10ce1e39dd1:0\"",
+      "lastModified": "Mon, 31 Aug 2026 08:00:36 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
