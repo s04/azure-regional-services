@@ -1,49 +1,8 @@
 {
   "availability": {
     "changes": {
-      "added": 5,
-      "addedSamples": [
-        {
-          "geography": "Australia",
-          "offering": "Azure App Testing",
-          "region": "Australia East",
-          "regionDisplayName": "Australia East",
-          "sku": "Playwright Workspaces",
-          "state": "GA"
-        },
-        {
-          "geography": "Japan",
-          "offering": "Azure App Testing",
-          "region": "Japan East",
-          "regionDisplayName": "Japan East",
-          "sku": "Playwright Workspaces",
-          "state": "GA"
-        },
-        {
-          "geography": "Japan",
-          "offering": "Azure Enclave",
-          "region": "Japan East",
-          "regionDisplayName": "Japan East",
-          "sku": "",
-          "state": "Preview"
-        },
-        {
-          "geography": "Japan",
-          "offering": "Azure Enclave",
-          "region": "Japan West",
-          "regionDisplayName": "Japan West",
-          "sku": "",
-          "state": "Preview"
-        },
-        {
-          "geography": "Switzerland",
-          "offering": "Azure App Testing",
-          "region": "Switzerland North",
-          "regionDisplayName": "Switzerland North",
-          "sku": "Playwright Workspaces",
-          "state": "GA"
-        }
-      ],
+      "added": 0,
+      "addedSamples": [],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
@@ -4137,7 +4096,7 @@
       ]
     }
   },
-  "generatedAt": "2026-09-07T21:31:59Z",
+  "generatedAt": "2026-09-08T11:21:12Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
