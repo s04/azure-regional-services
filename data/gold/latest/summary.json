@@ -1,14 +1,23 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
+      "added": 1,
+      "addedSamples": [
+        {
+          "geography": "",
+          "offering": "Azure Data Transfer",
+          "region": "Non Regional",
+          "regionDisplayName": "Non Regional",
+          "sku": "",
+          "state": "GA"
+        }
+      ],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "680d891998c3593b07c2944891e90dac45c0c0c805d7d906be33072cbce33dae",
+    "dataHash": "7ce2810a38f7510c695ae82282d6f9258af3b90d298251e2828a1020cdc76bb5",
     "summary": {
       "geographies": [
         {
@@ -141,11 +150,11 @@
         },
         {
           "geography": "Unknown",
-          "rowCount": 62
+          "rowCount": 63
         }
       ],
       "geographyCount": 33,
-      "offeringCount": 191,
+      "offeringCount": 192,
       "offerings": [
         {
           "geographyCount": 33,
@@ -1646,6 +1655,15 @@
         },
         {
           "geographyCount": 1,
+          "offering": "Azure Data Transfer",
+          "regionCount": 1,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 1
+          }
+        },
+        {
+          "geographyCount": 1,
           "offering": "Azure Defender for IoT",
           "regionCount": 1,
           "skuCount": 1,
@@ -3116,13 +3134,13 @@
         },
         {
           "geography": "Unknown",
-          "offeringCount": 43,
+          "offeringCount": 44,
           "region": "Non Regional",
           "regionFlags": [],
-          "skuCount": 62,
+          "skuCount": 63,
           "stateCounts": {
             "Closing Down": 9,
-            "GA": 50,
+            "GA": 51,
             "Preview": 3
           }
         },
@@ -3547,11 +3565,11 @@
           "state": "Closing Down"
         }
       ],
-      "rowCount": 17674,
-      "skuCount": 522,
+      "rowCount": 17675,
+      "skuCount": 523,
       "stateCounts": {
         "Closing Down": 1635,
-        "GA": 15649,
+        "GA": 15650,
         "Preview": 390
       },
       "topOfferingsByRegionCount": [
@@ -4096,7 +4114,7 @@
       ]
     }
   },
-  "generatedAt": "2026-09-13T20:51:46Z",
+  "generatedAt": "2026-09-15T11:45:55Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14186,9 +14204,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3360138,
-      "etag": "\"01b5d0d33edd1:0\"",
-      "lastModified": "Mon, 07 Sep 2026 14:18:54 GMT",
+      "contentLength": 3360307,
+      "etag": "\"03e32a56244dd1:0\"",
+      "lastModified": "Mon, 14 Sep 2026 16:03:56 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
