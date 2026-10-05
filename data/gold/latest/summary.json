@@ -1,14 +1,473 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
-      "removed": 0,
-      "removedSamples": [],
-      "stateChanged": 0,
-      "stateChangedSamples": []
+      "added": 24,
+      "addedSamples": [
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "DCedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "ECedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Mbsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Mdsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Msv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Mbsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Mdsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Msv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Mbsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Mdsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Msv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "DCedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "ECedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Europe",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "regionDisplayName": "West Europe",
+          "sku": "DCedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Europe",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "regionDisplayName": "West Europe",
+          "sku": "ECedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "regionDisplayName": "West US",
+          "sku": "DCedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "regionDisplayName": "West US",
+          "sku": "ECedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "regionDisplayName": "West US",
+          "sku": "Mdsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "regionDisplayName": "West US",
+          "sku": "Msv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Mbsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Mdsv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Msv4 Medium Memory series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 3",
+          "regionDisplayName": "West US 3",
+          "sku": "DCedsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 3",
+          "regionDisplayName": "West US 3",
+          "sku": "ECedsv6-series",
+          "state": "GA"
+        }
+      ],
+      "removed": 5,
+      "removedSamples": [
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Germany",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "regionDisplayName": "Germany West Central",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        },
+        {
+          "geography": "Spain",
+          "offering": "Storage",
+          "region": "Spain Central",
+          "regionDisplayName": "Spain Central",
+          "sku": "Archive Storage",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "Mbsv4 series",
+          "state": "Preview"
+        }
+      ],
+      "stateChanged": 32,
+      "stateChangedSamples": [
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Australia East",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Australia East",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Canada Central",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Central India",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Central US",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Central US",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "East US",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "East US",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "East US 2",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Italy North",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Japan East",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Japan West",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "North Europe",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "North Europe",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "South Central US",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "South Central US",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "South India",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Southeast Asia",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Sweden Central",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "Switzerland North",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "UAE North",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "UK South",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "UK South",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West Europe",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "West Europe",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "West US",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West US 2",
+          "sku": "",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "sku": "DCdsv3-Series",
+          "to": "Closing Down"
+        },
+        {
+          "from": "GA",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West US 3",
+          "sku": "",
+          "to": "Closing Down"
+        }
+      ]
     },
-    "dataHash": "7b1363714f9f9d79da3a666a0fc8803bae8cf7f4c38b33be37447e6a44772570",
+    "dataHash": "fb1a60fd8099bea6145f5e2d176c078834cc486c096b476528081cc8c5f01c9e",
     "summary": {
       "geographies": [
         {
@@ -49,7 +508,7 @@
         },
         {
           "geography": "Europe",
-          "rowCount": 830
+          "rowCount": 832
         },
         {
           "geography": "France",
@@ -57,7 +516,7 @@
         },
         {
           "geography": "Germany",
-          "rowCount": 540
+          "rowCount": 542
         },
         {
           "geography": "India",
@@ -113,7 +572,7 @@
         },
         {
           "geography": "Spain",
-          "rowCount": 239
+          "rowCount": 238
         },
         {
           "geography": "Sweden",
@@ -137,7 +596,7 @@
         },
         {
           "geography": "United States",
-          "rowCount": 3396
+          "rowCount": 3412
         },
         {
           "geography": "Unknown",
@@ -304,7 +763,7 @@
           "regionCount": 65,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 860
+            "GA": 859
           }
         },
         {
@@ -338,11 +797,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 165,
+          "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 733,
-            "GA": 4931,
-            "Preview": 12
+            "Closing Down": 753,
+            "GA": 4921,
+            "Preview": 22
           }
         },
         {
@@ -1339,7 +1798,7 @@
           "regionCount": 12,
           "skuCount": 1,
           "stateCounts": {
-            "GA": 12
+            "Closing Down": 12
           }
         },
         {
@@ -2345,11 +2804,11 @@
           "offeringCount": 148,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 428,
+          "skuCount": 432,
           "stateCounts": {
-            "Closing Down": 54,
+            "Closing Down": 56,
             "GA": 355,
-            "Preview": 19
+            "Preview": 21
           }
         },
         {
@@ -2357,9 +2816,9 @@
           "offeringCount": 148,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 431,
           "stateCounts": {
-            "Closing Down": 59,
+            "Closing Down": 61,
             "GA": 352,
             "Preview": 18
           }
@@ -2371,8 +2830,8 @@
           "regionFlags": [],
           "skuCount": 399,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 338,
+            "Closing Down": 50,
+            "GA": 336,
             "Preview": 13
           }
         },
@@ -2383,8 +2842,8 @@
           "regionFlags": [],
           "skuCount": 401,
           "stateCounts": {
-            "Closing Down": 55,
-            "GA": 334,
+            "Closing Down": 57,
+            "GA": 332,
             "Preview": 12
           }
         },
@@ -2395,8 +2854,8 @@
           "regionFlags": [],
           "skuCount": 395,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 336,
+            "Closing Down": 50,
+            "GA": 334,
             "Preview": 11
           }
         },
@@ -2405,11 +2864,11 @@
           "offeringCount": 138,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 409,
+          "skuCount": 411,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
-            "Preview": 14
+            "Closing Down": 52,
+            "GA": 343,
+            "Preview": 16
           }
         },
         {
@@ -2417,9 +2876,9 @@
           "offeringCount": 137,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 50,
+            "Closing Down": 52,
             "GA": 347,
             "Preview": 9
           }
@@ -2431,8 +2890,8 @@
           "regionFlags": [],
           "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 52,
-            "GA": 339,
+            "Closing Down": 54,
+            "GA": 337,
             "Preview": 11
           }
         },
@@ -2441,11 +2900,11 @@
           "offeringCount": 137,
           "region": "West US 2",
           "regionFlags": [],
-          "skuCount": 403,
+          "skuCount": 405,
           "stateCounts": {
-            "Closing Down": 47,
-            "GA": 340,
-            "Preview": 16
+            "Closing Down": 49,
+            "GA": 338,
+            "Preview": 18
           }
         },
         {
@@ -2455,8 +2914,8 @@
           "regionFlags": [],
           "skuCount": 361,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 309,
+            "Closing Down": 44,
+            "GA": 308,
             "Preview": 9
           }
         },
@@ -2467,8 +2926,8 @@
           "regionFlags": [],
           "skuCount": 381,
           "stateCounts": {
-            "Closing Down": 44,
-            "GA": 330,
+            "Closing Down": 45,
+            "GA": 329,
             "Preview": 7
           }
         },
@@ -2479,8 +2938,8 @@
           "regionFlags": [],
           "skuCount": 350,
           "stateCounts": {
-            "Closing Down": 41,
-            "GA": 300,
+            "Closing Down": 42,
+            "GA": 299,
             "Preview": 9
           }
         },
@@ -2491,8 +2950,8 @@
           "regionFlags": [],
           "skuCount": 375,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 324,
+            "Closing Down": 44,
+            "GA": 322,
             "Preview": 9
           }
         },
@@ -2501,10 +2960,10 @@
           "offeringCount": 124,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 357,
+          "skuCount": 359,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 317,
+            "Closing Down": 30,
+            "GA": 318,
             "Preview": 11
           }
         },
@@ -2525,11 +2984,11 @@
           "offeringCount": 123,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 376,
+          "skuCount": 380,
           "stateCounts": {
-            "Closing Down": 47,
-            "GA": 316,
-            "Preview": 13
+            "Closing Down": 48,
+            "GA": 317,
+            "Preview": 15
           }
         },
         {
@@ -2537,11 +2996,11 @@
           "offeringCount": 119,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 364,
+          "skuCount": 366,
           "stateCounts": {
-            "Closing Down": 33,
-            "GA": 325,
-            "Preview": 6
+            "Closing Down": 34,
+            "GA": 324,
+            "Preview": 8
           }
         },
         {
@@ -2551,8 +3010,8 @@
           "regionFlags": [],
           "skuCount": 348,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 310,
+            "Closing Down": 29,
+            "GA": 309,
             "Preview": 10
           }
         },
@@ -2599,8 +3058,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 285,
+            "Closing Down": 32,
+            "GA": 284,
             "Preview": 9
           }
         },
@@ -2611,8 +3070,8 @@
           "regionFlags": [],
           "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 297,
+            "Closing Down": 32,
+            "GA": 296,
             "Preview": 7
           }
         },
@@ -2647,8 +3106,8 @@
           "regionFlags": [],
           "skuCount": 307,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 273,
+            "Closing Down": 29,
+            "GA": 272,
             "Preview": 6
           }
         },
@@ -2707,8 +3166,8 @@
           "regionFlags": [],
           "skuCount": 295,
           "stateCounts": {
-            "Closing Down": 23,
-            "GA": 270,
+            "Closing Down": 24,
+            "GA": 269,
             "Preview": 2
           }
         },
@@ -2731,8 +3190,8 @@
           "regionFlags": [],
           "skuCount": 261,
           "stateCounts": {
-            "Closing Down": 18,
-            "GA": 239,
+            "Closing Down": 19,
+            "GA": 238,
             "Preview": 4
           }
         },
@@ -2767,10 +3226,10 @@
           "offeringCount": 88,
           "region": "Spain Central",
           "regionFlags": [],
-          "skuCount": 239,
+          "skuCount": 238,
           "stateCounts": {
             "Closing Down": 12,
-            "GA": 225,
+            "GA": 224,
             "Preview": 2
           }
         },
@@ -3359,6 +3818,102 @@
           "state": "Closing Down"
         },
         {
+          "geography": "Asia Pacific",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Southeast Asia",
+          "regionDisplayName": "Southeast Asia",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Australia East",
+          "regionDisplayName": "Australia East",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Europe",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "North Europe",
+          "regionDisplayName": "North Europe",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Europe",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West Europe",
+          "regionDisplayName": "West Europe",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Sweden",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Sweden Central",
+          "regionDisplayName": "Sweden Central",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "Central US",
+          "regionDisplayName": "Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "East US",
+          "regionDisplayName": "East US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West US 2",
+          "regionDisplayName": "West US 2",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Arc enabled System Center Virtual Machine Manager",
+          "region": "West US 3",
+          "regionDisplayName": "West US 3",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
           "geography": "Belgium",
           "offering": "Azure Data Lake Storage Gen1",
           "region": "Belgium Central",
@@ -3464,113 +4019,14 @@
           "regionDisplayName": "Australia East",
           "sku": "",
           "state": "Closing Down"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Azure Dedicated HSM",
-          "region": "Australia Southeast",
-          "regionDisplayName": "Australia Southeast",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Canada",
-          "offering": "Azure Dedicated HSM",
-          "region": "Canada Central",
-          "regionDisplayName": "Canada Central",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Canada",
-          "offering": "Azure Dedicated HSM",
-          "region": "Canada East",
-          "regionDisplayName": "Canada East",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Europe",
-          "offering": "Azure Dedicated HSM",
-          "region": "North Europe",
-          "regionDisplayName": "North Europe",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Europe",
-          "offering": "Azure Dedicated HSM",
-          "region": "West Europe",
-          "regionDisplayName": "West Europe",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "India",
-          "offering": "Azure Dedicated HSM",
-          "region": "Central India",
-          "regionDisplayName": "Central India",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "India",
-          "offering": "Azure Dedicated HSM",
-          "region": "South India",
-          "regionDisplayName": "South India",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Japan",
-          "offering": "Azure Dedicated HSM",
-          "region": "Japan East",
-          "regionDisplayName": "Japan East",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Japan",
-          "offering": "Azure Dedicated HSM",
-          "region": "Japan West",
-          "regionDisplayName": "Japan West",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Switzerland",
-          "offering": "Azure Dedicated HSM",
-          "region": "Switzerland North",
-          "regionDisplayName": "Switzerland North",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Switzerland",
-          "offering": "Azure Dedicated HSM",
-          "region": "Switzerland West",
-          "regionDisplayName": "Switzerland West *",
-          "regionFlags": [
-            "restricted_access"
-          ],
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "United Kingdom",
-          "offering": "Azure Dedicated HSM",
-          "region": "UK South",
-          "regionDisplayName": "UK South",
-          "sku": "",
-          "state": "Closing Down"
         }
       ],
-      "rowCount": 17684,
-      "skuCount": 524,
+      "rowCount": 17703,
+      "skuCount": 528,
       "stateCounts": {
-        "Closing Down": 1653,
-        "GA": 15633,
-        "Preview": 398
+        "Closing Down": 1685,
+        "GA": 15610,
+        "Preview": 408
       },
       "topOfferingsByRegionCount": [
         {
@@ -3730,7 +4186,7 @@
           "regionCount": 65,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 860
+            "GA": 859
           }
         },
         {
@@ -3764,11 +4220,11 @@
           "geographyCount": 32,
           "offering": "Virtual Machines",
           "regionCount": 65,
-          "skuCount": 165,
+          "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 733,
-            "GA": 4931,
-            "Preview": 12
+            "Closing Down": 753,
+            "GA": 4921,
+            "Preview": 22
           }
         },
         {
@@ -3816,11 +4272,11 @@
           "offeringCount": 148,
           "region": "East US",
           "regionFlags": [],
-          "skuCount": 428,
+          "skuCount": 432,
           "stateCounts": {
-            "Closing Down": 54,
+            "Closing Down": 56,
             "GA": 355,
-            "Preview": 19
+            "Preview": 21
           }
         },
         {
@@ -3828,9 +4284,9 @@
           "offeringCount": 148,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 431,
           "stateCounts": {
-            "Closing Down": 59,
+            "Closing Down": 61,
             "GA": 352,
             "Preview": 18
           }
@@ -3842,8 +4298,8 @@
           "regionFlags": [],
           "skuCount": 399,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 338,
+            "Closing Down": 50,
+            "GA": 336,
             "Preview": 13
           }
         },
@@ -3854,8 +4310,8 @@
           "regionFlags": [],
           "skuCount": 401,
           "stateCounts": {
-            "Closing Down": 55,
-            "GA": 334,
+            "Closing Down": 57,
+            "GA": 332,
             "Preview": 12
           }
         },
@@ -3866,8 +4322,8 @@
           "regionFlags": [],
           "skuCount": 395,
           "stateCounts": {
-            "Closing Down": 48,
-            "GA": 336,
+            "Closing Down": 50,
+            "GA": 334,
             "Preview": 11
           }
         },
@@ -3876,11 +4332,11 @@
           "offeringCount": 138,
           "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 409,
+          "skuCount": 411,
           "stateCounts": {
-            "Closing Down": 50,
-            "GA": 345,
-            "Preview": 14
+            "Closing Down": 52,
+            "GA": 343,
+            "Preview": 16
           }
         },
         {
@@ -3888,9 +4344,9 @@
           "offeringCount": 137,
           "region": "South Central US",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 50,
+            "Closing Down": 52,
             "GA": 347,
             "Preview": 9
           }
@@ -3902,8 +4358,8 @@
           "regionFlags": [],
           "skuCount": 402,
           "stateCounts": {
-            "Closing Down": 52,
-            "GA": 339,
+            "Closing Down": 54,
+            "GA": 337,
             "Preview": 11
           }
         },
@@ -3912,11 +4368,11 @@
           "offeringCount": 137,
           "region": "West US 2",
           "regionFlags": [],
-          "skuCount": 403,
+          "skuCount": 405,
           "stateCounts": {
-            "Closing Down": 47,
-            "GA": 340,
-            "Preview": 16
+            "Closing Down": 49,
+            "GA": 338,
+            "Preview": 18
           }
         },
         {
@@ -3926,8 +4382,8 @@
           "regionFlags": [],
           "skuCount": 361,
           "stateCounts": {
-            "Closing Down": 43,
-            "GA": 309,
+            "Closing Down": 44,
+            "GA": 308,
             "Preview": 9
           }
         },
@@ -3938,8 +4394,8 @@
           "regionFlags": [],
           "skuCount": 381,
           "stateCounts": {
-            "Closing Down": 44,
-            "GA": 330,
+            "Closing Down": 45,
+            "GA": 329,
             "Preview": 7
           }
         },
@@ -3950,8 +4406,8 @@
           "regionFlags": [],
           "skuCount": 350,
           "stateCounts": {
-            "Closing Down": 41,
-            "GA": 300,
+            "Closing Down": 42,
+            "GA": 299,
             "Preview": 9
           }
         },
@@ -3962,8 +4418,8 @@
           "regionFlags": [],
           "skuCount": 375,
           "stateCounts": {
-            "Closing Down": 42,
-            "GA": 324,
+            "Closing Down": 44,
+            "GA": 322,
             "Preview": 9
           }
         },
@@ -3972,10 +4428,10 @@
           "offeringCount": 124,
           "region": "West US 3",
           "regionFlags": [],
-          "skuCount": 357,
+          "skuCount": 359,
           "stateCounts": {
-            "Closing Down": 29,
-            "GA": 317,
+            "Closing Down": 30,
+            "GA": 318,
             "Preview": 11
           }
         },
@@ -3996,11 +4452,11 @@
           "offeringCount": 123,
           "region": "West US",
           "regionFlags": [],
-          "skuCount": 376,
+          "skuCount": 380,
           "stateCounts": {
-            "Closing Down": 47,
-            "GA": 316,
-            "Preview": 13
+            "Closing Down": 48,
+            "GA": 317,
+            "Preview": 15
           }
         },
         {
@@ -4008,11 +4464,11 @@
           "offeringCount": 119,
           "region": "Germany West Central",
           "regionFlags": [],
-          "skuCount": 364,
+          "skuCount": 366,
           "stateCounts": {
-            "Closing Down": 33,
-            "GA": 325,
-            "Preview": 6
+            "Closing Down": 34,
+            "GA": 324,
+            "Preview": 8
           }
         },
         {
@@ -4022,8 +4478,8 @@
           "regionFlags": [],
           "skuCount": 348,
           "stateCounts": {
-            "Closing Down": 28,
-            "GA": 310,
+            "Closing Down": 29,
+            "GA": 309,
             "Preview": 10
           }
         },
@@ -4070,8 +4526,8 @@
           "regionFlags": [],
           "skuCount": 325,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 285,
+            "Closing Down": 32,
+            "GA": 284,
             "Preview": 9
           }
         },
@@ -4082,8 +4538,8 @@
           "regionFlags": [],
           "skuCount": 335,
           "stateCounts": {
-            "Closing Down": 31,
-            "GA": 297,
+            "Closing Down": 32,
+            "GA": 296,
             "Preview": 7
           }
         },
@@ -4114,7 +4570,7 @@
       ]
     }
   },
-  "generatedAt": "2026-10-03T21:18:07Z",
+  "generatedAt": "2026-10-05T14:43:24Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14204,9 +14660,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3362676,
-      "etag": "\"059fbb41d4fdd1:0\"",
-      "lastModified": "Mon, 28 Sep 2026 07:48:10 GMT",
+      "contentLength": 3366837,
+      "etag": "\"01b536c9c54dd1:0\"",
+      "lastModified": "Mon, 05 Oct 2026 07:37:50 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
