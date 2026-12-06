@@ -4144,7 +4144,7 @@
       ]
     }
   },
-  "generatedAt": "2026-12-05T15:39:43Z",
+  "generatedAt": "2026-12-06T00:07:29Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
