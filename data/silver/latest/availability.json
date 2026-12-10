@@ -1,5 +1,5 @@
 {
-  "dataHash": "572c05b85e62246c2a4ea51c75154ae6ac560e8141e0d844ac59c8729467c8f9",
+  "dataHash": "a6143e0eb082bb33f8ba497549bbdf205be04a617b5bf1250d5eec7e551bd386",
   "rows": [
     {
       "geography": "Asia Pacific",
@@ -2253,6 +2253,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Application Gateway",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "",
+      "state": "GA"
+    },
+    {
       "geography": "Mexico",
       "offering": "Application Gateway",
       "region": "Mexico Central",
@@ -2300,6 +2311,17 @@
       "offering": "Application Gateway",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Application Gateway",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -2954,6 +2976,17 @@
       "offering": "Application Gateway",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "Application Gateway v2",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Application Gateway",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Application Gateway v2",
       "state": "GA"
     },
@@ -14738,6 +14771,17 @@
       "state": "Closing Down"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Azure Data Lake Storage Gen1",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "",
+      "state": "Closing Down"
+    },
+    {
       "geography": "United States",
       "offering": "Azure Data Lake Storage Gen1",
       "region": "Central US",
@@ -19501,6 +19545,17 @@
       "offering": "Azure DDoS Protection",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "DDoS IP Protection",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Azure DDoS Protection",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "DDoS IP Protection",
       "state": "GA"
     },
@@ -28351,6 +28406,14 @@
       "state": "GA"
     },
     {
+      "geography": "Europe",
+      "offering": "Azure HorizonDB",
+      "region": "West Europe",
+      "regionDisplayName": "West Europe",
+      "sku": "",
+      "state": "GA"
+    },
+    {
       "geography": "Germany",
       "offering": "Azure HorizonDB",
       "region": "Germany West Central",
@@ -28411,6 +28474,14 @@
       "offering": "Azure HorizonDB",
       "region": "East US",
       "regionDisplayName": "East US",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "United States",
+      "offering": "Azure HorizonDB",
+      "region": "East US 2",
+      "regionDisplayName": "East US 2",
       "sku": "",
       "state": "GA"
     },
@@ -29406,6 +29477,17 @@
       "offering": "Azure Kubernetes Service (AKS)",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Azure Kubernetes Service (AKS)",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -37333,12 +37415,20 @@
       "state": "GA"
     },
     {
+      "geography": "Asia Pacific",
+      "offering": "Azure Red Hat Openshift with Hosted Control Plane (ARO-HCP) - Offering",
+      "region": "East Asia",
+      "regionDisplayName": "East Asia",
+      "sku": "",
+      "state": "GA"
+    },
+    {
       "geography": "Australia",
       "offering": "Azure Red Hat Openshift with Hosted Control Plane (ARO-HCP) - Offering",
       "region": "Australia East",
       "regionDisplayName": "Australia East",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "Brazil",
@@ -37346,7 +37436,7 @@
       "region": "Brazil South",
       "regionDisplayName": "Brazil South",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "Canada",
@@ -37354,7 +37444,7 @@
       "region": "Canada Central",
       "regionDisplayName": "Canada Central",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "Europe",
@@ -37362,7 +37452,7 @@
       "region": "West Europe",
       "regionDisplayName": "West Europe",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "India",
@@ -37370,7 +37460,15 @@
       "region": "Central India",
       "regionDisplayName": "Central India",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
+    },
+    {
+      "geography": "Sweden",
+      "offering": "Azure Red Hat Openshift with Hosted Control Plane (ARO-HCP) - Offering",
+      "region": "Sweden Central",
+      "regionDisplayName": "Sweden Central",
+      "sku": "",
+      "state": "GA"
     },
     {
       "geography": "Switzerland",
@@ -37378,7 +37476,7 @@
       "region": "Switzerland North",
       "regionDisplayName": "Switzerland North",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "United Kingdom",
@@ -37386,7 +37484,7 @@
       "region": "UK South",
       "regionDisplayName": "UK South",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "United States",
@@ -37394,7 +37492,7 @@
       "region": "East US 2",
       "regionDisplayName": "East US 2",
       "sku": "",
-      "state": "Preview"
+      "state": "GA"
     },
     {
       "geography": "",
@@ -48772,6 +48870,17 @@
       "offering": "Backup",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Backup",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -78308,17 +78417,6 @@
       "state": "GA"
     },
     {
-      "geography": "Malaysia",
-      "offering": "Network Watcher",
-      "region": "Southeast Asia 3",
-      "regionDisplayName": "Southeast Asia 3 **",
-      "regionFlags": [
-        "early_access"
-      ],
-      "sku": "",
-      "state": "GA"
-    },
-    {
       "geography": "Mexico",
       "offering": "Network Watcher",
       "region": "Mexico Central",
@@ -78366,6 +78464,17 @@
       "offering": "Network Watcher",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Network Watcher",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -78777,17 +78886,6 @@
       "state": "GA"
     },
     {
-      "geography": "Malaysia",
-      "offering": "Network Watcher",
-      "region": "Southeast Asia 3",
-      "regionDisplayName": "Southeast Asia 3 **",
-      "regionFlags": [
-        "early_access"
-      ],
-      "sku": "Traffic Analytics",
-      "state": "GA"
-    },
-    {
       "geography": "Norway",
       "offering": "Network Watcher",
       "region": "Norway East",
@@ -78808,6 +78906,17 @@
       "offering": "Network Watcher",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "Traffic Analytics",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Network Watcher",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Traffic Analytics",
       "state": "GA"
     },
@@ -88078,6 +88187,17 @@
       "state": "GA"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Storage",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "",
+      "state": "GA"
+    },
+    {
       "geography": "South Africa",
       "offering": "Storage",
       "region": "South Africa North",
@@ -89101,6 +89221,17 @@
       "state": "GA"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Storage",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Azure Data Lake Storage Gen2",
+      "state": "GA"
+    },
+    {
       "geography": "South Africa",
       "offering": "Storage",
       "region": "South Africa North",
@@ -89532,6 +89663,17 @@
       "offering": "Storage",
       "region": "Poland Central",
       "regionDisplayName": "Poland Central",
+      "sku": "Azure File Sync",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Storage",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Azure File Sync",
       "state": "GA"
     },
@@ -94958,6 +95100,17 @@
       "offering": "Storage",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "Ultra Disk Storage",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Storage",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Ultra Disk Storage",
       "state": "GA"
     },
@@ -95518,6 +95671,17 @@
       "offering": "Virtual Machine Scale Sets",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Virtual Machine Scale Sets",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -136316,6 +136480,14 @@
       "offering": "Virtual Machines",
       "region": "South Central US",
       "regionDisplayName": "South Central US",
+      "sku": "HBv5-series",
+      "state": "GA"
+    },
+    {
+      "geography": "United States",
+      "offering": "Virtual Machines",
+      "region": "West US",
+      "regionDisplayName": "West US",
       "sku": "HBv5-series",
       "state": "GA"
     },
