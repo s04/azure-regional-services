@@ -1,11 +1,43 @@
 {
   "availability": {
     "changes": {
-      "added": 75,
+      "added": 127,
       "addedSamples": [
         {
           "geography": "Australia",
-          "offering": "Azure Data Share",
+          "offering": "App Service",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "App Service Free",
+          "state": "GA"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Azure Health Data Services",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "Azure Health Data Services",
+          "state": "GA"
+        },
+        {
+          "geography": "Australia",
+          "offering": "IoT Central",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Australia",
+          "offering": "Microsoft Foundry",
           "region": "Australia Southeast",
           "regionDisplayName": "Australia Southeast",
           "sku": "",
@@ -16,104 +48,92 @@
           "offering": "Microsoft Foundry",
           "region": "Australia Southeast",
           "regionDisplayName": "Australia Southeast",
-          "sku": "Azure Language",
-          "state": "GA"
+          "sku": "Azure Vision",
+          "state": "Closing Down"
         },
         {
           "geography": "Australia",
-          "offering": "Virtual Machines",
+          "offering": "Microsoft Foundry",
           "region": "Australia Southeast",
           "regionDisplayName": "Australia Southeast",
-          "sku": "NCads A100 v4-Series",
+          "sku": "Azure Vision - Face",
           "state": "GA"
         },
         {
-          "geography": "Australia",
+          "geography": "United States",
           "offering": "Virtual Machines",
-          "region": "Australia Southeast",
-          "regionDisplayName": "Australia Southeast",
-          "sku": "NCadsH100_v5-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Virtual Machines",
-          "region": "Australia Southeast",
-          "regionDisplayName": "Australia Southeast",
+          "region": "East US 2",
+          "regionDisplayName": "East US 2",
           "sku": "NDasr A100 v4-Series",
-          "state": "GA"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Virtual Machines",
-          "region": "Australia Southeast",
-          "regionDisplayName": "Australia Southeast",
-          "sku": "NDsr H100 v5-Series",
           "state": "GA"
         },
         {
           "geography": "United States",
           "offering": "App Service",
-          "region": "East US 2",
-          "regionDisplayName": "East US 2",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
           "sku": "App Service Free",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Data Share",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "",
           "state": "GA"
         },
         {
           "geography": "United States",
           "offering": "Azure Migrate",
-          "region": "East US 2",
-          "regionDisplayName": "East US 2",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
           "sku": "",
           "state": "GA"
         },
         {
-          "geography": "Saudi Arabia",
-          "offering": "App Service",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
+          "geography": "United States",
+          "offering": "IoT Central",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
           "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "DS-Series",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "NCads A100 v4-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "NDasr A100 v4-Series",
           "state": "GA"
         },
         {
           "geography": "Saudi Arabia",
-          "offering": "App Service",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "App Service Free",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "App Service",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "App Service Premium v3",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Application Gateway",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Application Gateway v2",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure App Configuration",
+          "offering": "API Management",
           "region": "Saudi Arabia East",
           "regionDisplayName": "Saudi Arabia East **",
           "regionFlags": [
@@ -124,13 +144,57 @@
         },
         {
           "geography": "Saudi Arabia",
-          "offering": "Azure DNS",
+          "offering": "Automation",
           "region": "Saudi Arabia East",
           "regionDisplayName": "Saudi Arabia East **",
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Azure DNS Private Resolver",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure AI Search",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Analysis Services",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Data Share",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Database Migration Service",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
           "state": "GA"
         },
         {
@@ -141,7 +205,7 @@
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Azure Database for MySQL - Flexible Server",
+          "sku": "",
           "state": "GA"
         },
         {
@@ -152,111 +216,12 @@
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Azure Database for PostgreSQL - Flexible Server",
+          "sku": "",
           "state": "GA"
         },
         {
           "geography": "Saudi Arabia",
-          "offering": "Azure Files",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Geo redundant HDD storage",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Firewall",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Firewall Basic",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Firewall",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Firewall Premium",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Firewall",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Firewall Standard",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Health Data Services",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Health Data Services",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Load Balancer",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Standard",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Monitor",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Application Insights",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Monitor",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Log Analytics",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Azure Web Application Firewall",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Web Application Firewall \u2013 Regional v2 (WAF on Application Gateway v2)",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Data Factory",
+          "offering": "Azure Firewall Manager",
           "region": "Saudi Arabia East",
           "regionDisplayName": "Saudi Arabia East **",
           "regionFlags": [
@@ -267,13 +232,285 @@
         },
         {
           "geography": "Saudi Arabia",
-          "offering": "Event Grid",
+          "offering": "Azure Migrate",
           "region": "Saudi Arabia East",
           "regionDisplayName": "Saudi Arabia East **",
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Event Grid Namespace",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Private Link",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure VM Image Builder",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Functions",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "HDInsight",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "IoT Central",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "IoT Hub",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Logic Apps",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Microsoft Foundry",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Notification Hubs",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Virtual Machine Scale Sets",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Migrate",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "API Management",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "App Service",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "App Service",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "App Service Premium v3",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Application Gateway",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Application Gateway v2",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Data Share",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Database Migration Service",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Database for MySQL",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Database for MySQL",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Database for MySQL - Flexible Server",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Database for PostgreSQL",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Database for PostgreSQL",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Database for PostgreSQL - Flexible Server",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Kubernetes Service (AKS)",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Migrate",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        }
+      ],
+      "removed": 6,
+      "removedSamples": [
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Database for PostgreSQL",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Database for PostgreSQL - Flexible Server",
           "state": "GA"
         },
         {
@@ -295,62 +532,7 @@
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Consumption Plan Linux",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Functions",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dedicated Plan",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Functions",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dedicated Plan Linux",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Functions",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Premium Plan",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Functions",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
           "sku": "Premium Plan Linux",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "IoT Hub",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "IoT Hub Device Provisioning Service",
           "state": "GA"
         },
         {
@@ -366,35 +548,13 @@
         },
         {
           "geography": "Saudi Arabia",
-          "offering": "Microsoft Foundry",
+          "offering": "Virtual Machines",
           "region": "Saudi Arabia East",
           "regionDisplayName": "Saudi Arabia East **",
           "regionFlags": [
             "early_access"
           ],
-          "sku": "Azure Vision",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Microsoft Foundry",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Vision - Face",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Storage",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Managed Disks",
+          "sku": "Famsv6-series",
           "state": "GA"
         },
         {
@@ -405,160 +565,36 @@
           "regionFlags": [
             "early_access"
           ],
-          "sku": "A0 - A7",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Azure Dedicated Host",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "D-Series",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "DASv4-Series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "DAv4-Series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "DS-Series",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dadsv6-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Daldsv6-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dalsv6-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dasv6-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Ddsv6-series",
-          "state": "GA"
-        },
-        {
-          "geography": "Saudi Arabia",
-          "offering": "Virtual Machines",
-          "region": "Saudi Arabia East",
-          "regionDisplayName": "Saudi Arabia East **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Dldsv6-series",
+          "sku": "Fasv6-series",
           "state": "GA"
         }
       ],
-      "removed": 2,
-      "removedSamples": [
+      "stateChanged": 3,
+      "stateChangedSamples": [
         {
-          "geography": "Malaysia",
-          "offering": "API Management",
-          "region": "Southeast Asia 3",
-          "regionDisplayName": "Southeast Asia 3 **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "",
-          "state": "GA"
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "East US 2",
+          "sku": "Mdsv4 Medium Memory series",
+          "to": "GA"
         },
         {
-          "geography": "Malaysia",
-          "offering": "Application Gateway",
-          "region": "Southeast Asia 3",
-          "regionDisplayName": "Southeast Asia 3 **",
-          "regionFlags": [
-            "early_access"
-          ],
-          "sku": "Application Gateway v2",
-          "state": "GA"
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "Germany West Central",
+          "sku": "Mdsv4 Medium Memory series",
+          "to": "GA"
+        },
+        {
+          "from": "Preview",
+          "offering": "Virtual Machines",
+          "region": "West US 2",
+          "sku": "Mdsv4 Medium Memory series",
+          "to": "GA"
         }
-      ],
-      "stateChanged": 0,
-      "stateChangedSamples": []
+      ]
     },
-    "dataHash": "bfee7a84b30fe92b1960ffacc6580b9d969ce2952c2a927646f39ba8c4f57559",
+    "dataHash": "c272d9c55cfa2f96562eccb2bcdc289e3aacbbb96579cf081620b2664d7ecacd",
     "summary": {
       "geographies": [
         {
@@ -567,7 +603,7 @@
         },
         {
           "geography": "Australia",
-          "rowCount": 1101
+          "rowCount": 1108
         },
         {
           "geography": "Austria",
@@ -599,7 +635,7 @@
         },
         {
           "geography": "Europe",
-          "rowCount": 827
+          "rowCount": 828
         },
         {
           "geography": "France",
@@ -635,7 +671,7 @@
         },
         {
           "geography": "Malaysia",
-          "rowCount": 332
+          "rowCount": 384
         },
         {
           "geography": "Mexico",
@@ -659,7 +695,7 @@
         },
         {
           "geography": "Saudi Arabia",
-          "rowCount": 166
+          "rowCount": 180
         },
         {
           "geography": "South Africa",
@@ -679,7 +715,7 @@
         },
         {
           "geography": "Taiwan",
-          "rowCount": 194
+          "rowCount": 226
         },
         {
           "geography": "United Arab Emirates",
@@ -687,11 +723,11 @@
         },
         {
           "geography": "United Kingdom",
-          "rowCount": 674
+          "rowCount": 678
         },
         {
           "geography": "United States",
-          "rowCount": 3386
+          "rowCount": 3397
         },
         {
           "geography": "Unknown",
@@ -716,8 +752,17 @@
           "regionCount": 68,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 172,
+            "GA": 174,
             "Preview": 1
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "App Service",
+          "regionCount": 67,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 171
           }
         },
         {
@@ -726,7 +771,7 @@
           "regionCount": 67,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 144,
+            "GA": 145,
             "Preview": 1
           }
         },
@@ -737,6 +782,16 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 67
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Data Explorer",
+          "regionCount": 67,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 62,
+            "Preview": 5
           }
         },
         {
@@ -788,6 +843,16 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Functions",
+          "regionCount": 67,
+          "skuCount": 9,
+          "stateCounts": {
+            "Closing Down": 80,
+            "GA": 435
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "IP Services",
           "regionCount": 67,
           "skuCount": 5,
@@ -811,7 +876,7 @@
           "skuCount": 8,
           "stateCounts": {
             "Closing Down": 89,
-            "GA": 314
+            "GA": 315
           }
         },
         {
@@ -838,7 +903,7 @@
           "regionCount": 67,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 877
+            "GA": 879
           }
         },
         {
@@ -852,13 +917,22 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Virtual Machine Scale Sets",
+          "regionCount": 67,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 67
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "Virtual Machines",
           "regionCount": 67,
           "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 1027,
-            "GA": 4769,
-            "Preview": 22
+            "Closing Down": 1032,
+            "GA": 4806,
+            "Preview": 19
           }
         },
         {
@@ -872,21 +946,30 @@
         },
         {
           "geographyCount": 33,
-          "offering": "App Service",
-          "regionCount": 66,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 167
-          }
-        },
-        {
-          "geographyCount": 32,
-          "offering": "Azure Data Explorer",
+          "offering": "API Management",
           "regionCount": 66,
           "skuCount": 1,
           "stateCounts": {
-            "GA": 61,
-            "Preview": 5
+            "GA": 66
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Database for MySQL",
+          "regionCount": 66,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 125
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Database for PostgreSQL",
+          "regionCount": 66,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 157,
+            "Preview": 28
           }
         },
         {
@@ -900,12 +983,33 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Azure Monitor",
+          "regionCount": 66,
+          "skuCount": 7,
+          "stateCounts": {
+            "Closing Down": 15,
+            "GA": 231,
+            "Preview": 4
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "Azure Stream Analytics",
           "regionCount": 66,
           "skuCount": 2,
           "stateCounts": {
             "GA": 113,
             "Preview": 11
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Backup",
+          "regionCount": 66,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 79,
+            "Preview": 12
           }
         },
         {
@@ -939,30 +1043,11 @@
         },
         {
           "geographyCount": 33,
-          "offering": "Functions",
-          "regionCount": 66,
-          "skuCount": 9,
-          "stateCounts": {
-            "Closing Down": 78,
-            "GA": 431
-          }
-        },
-        {
-          "geographyCount": 33,
           "offering": "VMWatch",
           "regionCount": 66,
           "skuCount": 1,
           "stateCounts": {
             "Preview": 66
-          }
-        },
-        {
-          "geographyCount": 32,
-          "offering": "Virtual Machine Scale Sets",
-          "regionCount": 66,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 66
           }
         },
         {
@@ -985,48 +1070,17 @@
           }
         },
         {
-          "geographyCount": 33,
-          "offering": "Azure Database for MySQL",
-          "regionCount": 65,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 122
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Azure Database for PostgreSQL",
-          "regionCount": 65,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 154,
-            "Preview": 28
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Azure Monitor",
-          "regionCount": 65,
-          "skuCount": 7,
-          "stateCounts": {
-            "Closing Down": 15,
-            "GA": 230,
-            "Preview": 4
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Backup",
-          "regionCount": 65,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 78,
-            "Preview": 12
-          }
-        },
-        {
           "geographyCount": 32,
-          "offering": "API Management",
+          "offering": "Azure Private Link",
+          "regionCount": 65,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 65
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Kubernetes Service (AKS)",
           "regionCount": 64,
           "skuCount": 1,
           "stateCounts": {
@@ -1089,7 +1143,7 @@
         },
         {
           "geographyCount": 33,
-          "offering": "Azure Kubernetes Service (AKS)",
+          "offering": "Azure Database Migration Service",
           "regionCount": 63,
           "skuCount": 1,
           "stateCounts": {
@@ -1097,8 +1151,8 @@
           }
         },
         {
-          "geographyCount": 31,
-          "offering": "Azure Private Link",
+          "geographyCount": 33,
+          "offering": "Azure Firewall Manager",
           "regionCount": 63,
           "skuCount": 1,
           "stateCounts": {
@@ -1136,15 +1190,6 @@
         },
         {
           "geographyCount": 32,
-          "offering": "Azure Firewall Manager",
-          "regionCount": 62,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 62
-          }
-        },
-        {
-          "geographyCount": 32,
           "offering": "Azure SQL Managed Instance",
           "regionCount": 62,
           "skuCount": 1,
@@ -1162,12 +1207,13 @@
           }
         },
         {
-          "geographyCount": 32,
-          "offering": "Azure Database Migration Service",
-          "regionCount": 61,
-          "skuCount": 1,
+          "geographyCount": 33,
+          "offering": "Logic Apps",
+          "regionCount": 62,
+          "skuCount": 4,
           "stateCounts": {
-            "GA": 61
+            "GA": 105,
+            "Preview": 10
           }
         },
         {
@@ -1199,22 +1245,22 @@
           }
         },
         {
-          "geographyCount": 32,
-          "offering": "Logic Apps",
-          "regionCount": 61,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 104,
-            "Preview": 10
-          }
-        },
-        {
           "geographyCount": 29,
           "offering": "Cloud Services Extended Support",
           "regionCount": 60,
           "skuCount": 1,
           "stateCounts": {
             "Closing Down": 60
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "HDInsight",
+          "regionCount": 60,
+          "skuCount": 2,
+          "stateCounts": {
+            "Closing Down": 47,
+            "GA": 60
           }
         },
         {
@@ -1233,16 +1279,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 59
-          }
-        },
-        {
-          "geographyCount": 31,
-          "offering": "HDInsight",
-          "regionCount": 58,
-          "skuCount": 2,
-          "stateCounts": {
-            "Closing Down": 47,
-            "GA": 58
           }
         },
         {
@@ -1273,6 +1309,26 @@
           }
         },
         {
+          "geographyCount": 26,
+          "offering": "Automation",
+          "regionCount": 56,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 25,
+            "GA": 79,
+            "Preview": 1
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure AI Search",
+          "regionCount": 56,
+          "skuCount": 3,
+          "stateCounts": {
+            "GA": 120
+          }
+        },
+        {
           "geographyCount": 24,
           "offering": "Microsoft Defender for Cloud",
           "regionCount": 56,
@@ -1289,15 +1345,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 56
-          }
-        },
-        {
-          "geographyCount": 32,
-          "offering": "Azure AI Search",
-          "regionCount": 55,
-          "skuCount": 3,
-          "stateCounts": {
-            "GA": 119
           }
         },
         {
@@ -1328,14 +1375,12 @@
           }
         },
         {
-          "geographyCount": 24,
-          "offering": "Automation",
-          "regionCount": 54,
-          "skuCount": 3,
+          "geographyCount": 33,
+          "offering": "Data Factory",
+          "regionCount": 53,
+          "skuCount": 1,
           "stateCounts": {
-            "Closing Down": 25,
-            "GA": 77,
-            "Preview": 1
+            "GA": 53
           }
         },
         {
@@ -1344,18 +1389,18 @@
           "regionCount": 53,
           "skuCount": 23,
           "stateCounts": {
-            "Closing Down": 97,
-            "GA": 413,
+            "Closing Down": 100,
+            "GA": 419,
             "Preview": 19
           }
         },
         {
-          "geographyCount": 33,
-          "offering": "Data Factory",
+          "geographyCount": 23,
+          "offering": "IoT Hub",
           "regionCount": 52,
-          "skuCount": 1,
+          "skuCount": 2,
           "stateCounts": {
-            "GA": 52
+            "GA": 89
           }
         },
         {
@@ -1368,12 +1413,12 @@
           }
         },
         {
-          "geographyCount": 21,
-          "offering": "IoT Hub",
-          "regionCount": 50,
-          "skuCount": 2,
+          "geographyCount": 33,
+          "offering": "Azure Migrate",
+          "regionCount": 49,
+          "skuCount": 1,
           "stateCounts": {
-            "GA": 85
+            "GA": 49
           }
         },
         {
@@ -1383,6 +1428,16 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 49
+          }
+        },
+        {
+          "geographyCount": 26,
+          "offering": "Notification Hubs",
+          "regionCount": 48,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 47,
+            "Preview": 1
           }
         },
         {
@@ -1454,16 +1509,6 @@
           }
         },
         {
-          "geographyCount": 23,
-          "offering": "Notification Hubs",
-          "regionCount": 45,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 44,
-            "Preview": 1
-          }
-        },
-        {
           "geographyCount": 25,
           "offering": "Azure Arc-enabled servers",
           "regionCount": 44,
@@ -1474,11 +1519,12 @@
         },
         {
           "geographyCount": 31,
-          "offering": "Azure Migrate",
+          "offering": "Azure VM Image Builder",
           "regionCount": 44,
           "skuCount": 1,
           "stateCounts": {
-            "GA": 44
+            "GA": 43,
+            "Preview": 1
           }
         },
         {
@@ -1497,16 +1543,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 42
-          }
-        },
-        {
-          "geographyCount": 30,
-          "offering": "Azure VM Image Builder",
-          "regionCount": 42,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 41,
-            "Preview": 1
           }
         },
         {
@@ -1585,12 +1621,32 @@
           }
         },
         {
+          "geographyCount": 20,
+          "offering": "Azure Data Share",
+          "regionCount": 34,
+          "skuCount": 2,
+          "stateCounts": {
+            "GA": 52
+          }
+        },
+        {
           "geographyCount": 12,
           "offering": "Azure Managed Applications",
           "regionCount": 34,
           "skuCount": 1,
           "stateCounts": {
             "GA": 34
+          }
+        },
+        {
+          "geographyCount": 20,
+          "offering": "Azure Health Data Services",
+          "regionCount": 33,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 26,
+            "GA": 47,
+            "Preview": 9
           }
         },
         {
@@ -1637,26 +1693,6 @@
           "skuCount": 5,
           "stateCounts": {
             "Closing Down": 119
-          }
-        },
-        {
-          "geographyCount": 17,
-          "offering": "Azure Data Share",
-          "regionCount": 31,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 48
-          }
-        },
-        {
-          "geographyCount": 19,
-          "offering": "Azure Health Data Services",
-          "regionCount": 31,
-          "skuCount": 3,
-          "stateCounts": {
-            "Closing Down": 26,
-            "GA": 45,
-            "Preview": 9
           }
         },
         {
@@ -1741,6 +1777,15 @@
           }
         },
         {
+          "geographyCount": 14,
+          "offering": "Azure Analysis Services",
+          "regionCount": 26,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 26
+          }
+        },
+        {
           "geographyCount": 18,
           "offering": "Security Platform Services",
           "regionCount": 26,
@@ -1759,15 +1804,6 @@
           }
         },
         {
-          "geographyCount": 12,
-          "offering": "Azure Analysis Services",
-          "regionCount": 24,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 24
-          }
-        },
-        {
           "geographyCount": 15,
           "offering": "Azure App Testing",
           "regionCount": 22,
@@ -1779,6 +1815,15 @@
         {
           "geographyCount": 9,
           "offering": "Azure Dedicated HSM",
+          "regionCount": 21,
+          "skuCount": 1,
+          "stateCounts": {
+            "Closing Down": 21
+          }
+        },
+        {
+          "geographyCount": 12,
+          "offering": "IoT Central",
           "regionCount": 21,
           "skuCount": 1,
           "stateCounts": {
@@ -1831,15 +1876,6 @@
           }
         },
         {
-          "geographyCount": 9,
-          "offering": "IoT Central",
-          "regionCount": 16,
-          "skuCount": 1,
-          "stateCounts": {
-            "Closing Down": 16
-          }
-        },
-        {
           "geographyCount": 10,
           "offering": "Azure HorizonDB",
           "regionCount": 15,
@@ -1873,6 +1909,15 @@
           "skuCount": 1,
           "stateCounts": {
             "Preview": 14
+          }
+        },
+        {
+          "geographyCount": 8,
+          "offering": "Azure Data Lake Storage Gen1",
+          "regionCount": 13,
+          "skuCount": 1,
+          "stateCounts": {
+            "Closing Down": 13
           }
         },
         {
@@ -2009,15 +2054,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 9
-          }
-        },
-        {
-          "geographyCount": 5,
-          "offering": "Azure Data Lake Storage Gen1",
-          "regionCount": 8,
-          "skuCount": 1,
-          "stateCounts": {
-            "Closing Down": 8
           }
         },
         {
@@ -2917,10 +2953,10 @@
           "offeringCount": 149,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 430,
           "stateCounts": {
             "Closing Down": 65,
-            "GA": 348,
+            "GA": 349,
             "Preview": 16
           }
         },
@@ -2950,38 +2986,38 @@
         },
         {
           "geography": "United States",
-          "offeringCount": 139,
-          "region": "East US 2",
+          "offeringCount": 140,
+          "region": "South Central US",
           "regionFlags": [],
           "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 56,
-            "GA": 338,
-            "Preview": 14
+            "Closing Down": 57,
+            "GA": 343,
+            "Preview": 8
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 139,
+          "offeringCount": 140,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 391,
+          "skuCount": 395,
           "stateCounts": {
-            "Closing Down": 53,
-            "GA": 329,
+            "Closing Down": 55,
+            "GA": 331,
             "Preview": 9
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
-          "region": "South Central US",
+          "offeringCount": 139,
+          "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 409,
           "stateCounts": {
             "Closing Down": 56,
-            "GA": 342,
-            "Preview": 8
+            "GA": 340,
+            "Preview": 13
           }
         },
         {
@@ -2992,8 +3028,8 @@
           "skuCount": 404,
           "stateCounts": {
             "Closing Down": 53,
-            "GA": 336,
-            "Preview": 15
+            "GA": 337,
+            "Preview": 14
           }
         },
         {
@@ -3112,8 +3148,20 @@
           "skuCount": 364,
           "stateCounts": {
             "Closing Down": 38,
-            "GA": 319,
-            "Preview": 7
+            "GA": 320,
+            "Preview": 6
+          }
+        },
+        {
+          "geography": "United States",
+          "offeringCount": 118,
+          "region": "North Central US",
+          "regionFlags": [],
+          "skuCount": 343,
+          "stateCounts": {
+            "Closing Down": 41,
+            "GA": 293,
+            "Preview": 9
           }
         },
         {
@@ -3162,18 +3210,6 @@
             "Closing Down": 36,
             "GA": 290,
             "Preview": 6
-          }
-        },
-        {
-          "geography": "United States",
-          "offeringCount": 115,
-          "region": "North Central US",
-          "regionFlags": [],
-          "skuCount": 335,
-          "stateCounts": {
-            "Closing Down": 38,
-            "GA": 288,
-            "Preview": 9
           }
         },
         {
@@ -3226,13 +3262,13 @@
         },
         {
           "geography": "Australia",
-          "offeringCount": 104,
+          "offeringCount": 107,
           "region": "Australia Southeast",
           "regionFlags": [],
-          "skuCount": 286,
+          "skuCount": 293,
           "stateCounts": {
-            "Closing Down": 32,
-            "GA": 252,
+            "Closing Down": 35,
+            "GA": 256,
             "Preview": 2
           }
         },
@@ -3406,6 +3442,18 @@
             "Closing Down": 21,
             "GA": 164,
             "Preview": 3
+          }
+        },
+        {
+          "geography": "Taiwan",
+          "offeringCount": 80,
+          "region": "Taiwan North",
+          "regionFlags": [],
+          "skuCount": 226,
+          "stateCounts": {
+            "Closing Down": 20,
+            "GA": 204,
+            "Preview": 2
           }
         },
         {
@@ -3615,18 +3663,6 @@
           }
         },
         {
-          "geography": "Taiwan",
-          "offeringCount": 69,
-          "region": "Taiwan North",
-          "regionFlags": [],
-          "skuCount": 194,
-          "stateCounts": {
-            "Closing Down": 15,
-            "GA": 177,
-            "Preview": 2
-          }
-        },
-        {
           "geography": "Brazil",
           "offeringCount": 68,
           "region": "Brazil Southeast",
@@ -3653,6 +3689,20 @@
           }
         },
         {
+          "geography": "Saudi Arabia",
+          "offeringCount": 65,
+          "region": "Saudi Arabia East",
+          "regionFlags": [
+            "early_access"
+          ],
+          "skuCount": 180,
+          "stateCounts": {
+            "Closing Down": 19,
+            "GA": 160,
+            "Preview": 1
+          }
+        },
+        {
           "geography": "Sweden",
           "offeringCount": 60,
           "region": "Sweden South",
@@ -3664,6 +3714,19 @@
             "Closing Down": 14,
             "GA": 139,
             "Preview": 4
+          }
+        },
+        {
+          "geography": "Malaysia",
+          "offeringCount": 58,
+          "region": "Southeast Asia 3",
+          "regionFlags": [
+            "early_access"
+          ],
+          "skuCount": 162,
+          "stateCounts": {
+            "Closing Down": 18,
+            "GA": 144
           }
         },
         {
@@ -3691,20 +3754,6 @@
           }
         },
         {
-          "geography": "Saudi Arabia",
-          "offeringCount": 50,
-          "region": "Saudi Arabia East",
-          "regionFlags": [
-            "early_access"
-          ],
-          "skuCount": 166,
-          "stateCounts": {
-            "Closing Down": 18,
-            "GA": 147,
-            "Preview": 1
-          }
-        },
-        {
           "geography": "India",
           "offeringCount": 45,
           "region": "India South Central",
@@ -3726,19 +3775,6 @@
             "Closing Down": 9,
             "GA": 51,
             "Preview": 3
-          }
-        },
-        {
-          "geography": "Malaysia",
-          "offeringCount": 41,
-          "region": "Southeast Asia 3",
-          "regionFlags": [
-            "early_access"
-          ],
-          "skuCount": 110,
-          "stateCounts": {
-            "Closing Down": 13,
-            "GA": 97
           }
         }
       ],
@@ -4040,6 +4076,14 @@
           "state": "Closing Down"
         },
         {
+          "geography": "Australia",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Australia Southeast",
+          "regionDisplayName": "Australia Southeast",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
           "geography": "Belgium",
           "offering": "Azure Data Lake Storage Gen1",
           "region": "Belgium Central",
@@ -4083,6 +4127,22 @@
           "state": "Closing Down"
         },
         {
+          "geography": "Taiwan",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United Kingdom",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "UK South",
+          "regionDisplayName": "UK South",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
           "geography": "United States",
           "offering": "Azure Data Lake Storage Gen1",
           "region": "Central US",
@@ -4101,58 +4161,34 @@
         {
           "geography": "United States",
           "offering": "Azure Data Lake Storage Gen1",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "South Central US",
+          "regionDisplayName": "South Central US",
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "United States",
+          "offering": "Azure Data Lake Storage Gen1",
           "region": "West US",
           "regionDisplayName": "West US",
           "sku": "",
           "state": "Closing Down"
-        },
-        {
-          "geography": "Asia Pacific",
-          "offering": "Azure Dedicated HSM",
-          "region": "East Asia",
-          "regionDisplayName": "East Asia",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Asia Pacific",
-          "offering": "Azure Dedicated HSM",
-          "region": "Southeast Asia",
-          "regionDisplayName": "Southeast Asia",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Azure Dedicated HSM",
-          "region": "Australia East",
-          "regionDisplayName": "Australia East",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Australia",
-          "offering": "Azure Dedicated HSM",
-          "region": "Australia Southeast",
-          "regionDisplayName": "Australia Southeast",
-          "sku": "",
-          "state": "Closing Down"
-        },
-        {
-          "geography": "Canada",
-          "offering": "Azure Dedicated HSM",
-          "region": "Canada Central",
-          "regionDisplayName": "Canada Central",
-          "sku": "",
-          "state": "Closing Down"
         }
       ],
-      "rowCount": 17923,
+      "rowCount": 18044,
       "skuCount": 526,
       "stateCounts": {
-        "Closing Down": 1959,
-        "GA": 15597,
-        "Preview": 367
+        "Closing Down": 1979,
+        "GA": 15701,
+        "Preview": 364
       },
       "topOfferingsByRegionCount": [
         {
@@ -4170,8 +4206,17 @@
           "regionCount": 68,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 172,
+            "GA": 174,
             "Preview": 1
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "App Service",
+          "regionCount": 67,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 171
           }
         },
         {
@@ -4180,7 +4225,7 @@
           "regionCount": 67,
           "skuCount": 3,
           "stateCounts": {
-            "GA": 144,
+            "GA": 145,
             "Preview": 1
           }
         },
@@ -4191,6 +4236,16 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 67
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Data Explorer",
+          "regionCount": 67,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 62,
+            "Preview": 5
           }
         },
         {
@@ -4242,6 +4297,16 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Functions",
+          "regionCount": 67,
+          "skuCount": 9,
+          "stateCounts": {
+            "Closing Down": 80,
+            "GA": 435
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "IP Services",
           "regionCount": 67,
           "skuCount": 5,
@@ -4265,7 +4330,7 @@
           "skuCount": 8,
           "stateCounts": {
             "Closing Down": 89,
-            "GA": 314
+            "GA": 315
           }
         },
         {
@@ -4292,7 +4357,7 @@
           "regionCount": 67,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 877
+            "GA": 879
           }
         },
         {
@@ -4306,13 +4371,22 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Virtual Machine Scale Sets",
+          "regionCount": 67,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 67
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "Virtual Machines",
           "regionCount": 67,
           "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 1027,
-            "GA": 4769,
-            "Preview": 22
+            "Closing Down": 1032,
+            "GA": 4806,
+            "Preview": 19
           }
         },
         {
@@ -4326,55 +4400,7 @@
         },
         {
           "geographyCount": 33,
-          "offering": "App Service",
-          "regionCount": 66,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 167
-          }
-        },
-        {
-          "geographyCount": 32,
-          "offering": "Azure Data Explorer",
-          "regionCount": 66,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 61,
-            "Preview": 5
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Azure Firewall",
-          "regionCount": 66,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 251
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Azure Stream Analytics",
-          "regionCount": 66,
-          "skuCount": 2,
-          "stateCounts": {
-            "GA": 113,
-            "Preview": 11
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Cloud Services",
-          "regionCount": 66,
-          "skuCount": 7,
-          "stateCounts": {
-            "Closing Down": 66,
-            "GA": 303
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Container Registry",
+          "offering": "API Management",
           "regionCount": 66,
           "skuCount": 1,
           "stateCounts": {
@@ -4383,12 +4409,21 @@
         },
         {
           "geographyCount": 33,
-          "offering": "Event Grid",
+          "offering": "Azure Database for MySQL",
           "regionCount": 66,
           "skuCount": 2,
           "stateCounts": {
-            "GA": 101,
-            "Preview": 1
+            "GA": 125
+          }
+        },
+        {
+          "geographyCount": 33,
+          "offering": "Azure Database for PostgreSQL",
+          "regionCount": 66,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 157,
+            "Preview": 28
           }
         }
       ],
@@ -4410,10 +4445,10 @@
           "offeringCount": 149,
           "region": "West Europe",
           "regionFlags": [],
-          "skuCount": 429,
+          "skuCount": 430,
           "stateCounts": {
             "Closing Down": 65,
-            "GA": 348,
+            "GA": 349,
             "Preview": 16
           }
         },
@@ -4443,38 +4478,38 @@
         },
         {
           "geography": "United States",
-          "offeringCount": 139,
-          "region": "East US 2",
+          "offeringCount": 140,
+          "region": "South Central US",
           "regionFlags": [],
           "skuCount": 408,
           "stateCounts": {
-            "Closing Down": 56,
-            "GA": 338,
-            "Preview": 14
+            "Closing Down": 57,
+            "GA": 343,
+            "Preview": 8
           }
         },
         {
           "geography": "United Kingdom",
-          "offeringCount": 139,
+          "offeringCount": 140,
           "region": "UK South",
           "regionFlags": [],
-          "skuCount": 391,
+          "skuCount": 395,
           "stateCounts": {
-            "Closing Down": 53,
-            "GA": 329,
+            "Closing Down": 55,
+            "GA": 331,
             "Preview": 9
           }
         },
         {
           "geography": "United States",
-          "offeringCount": 138,
-          "region": "South Central US",
+          "offeringCount": 139,
+          "region": "East US 2",
           "regionFlags": [],
-          "skuCount": 406,
+          "skuCount": 409,
           "stateCounts": {
             "Closing Down": 56,
-            "GA": 342,
-            "Preview": 8
+            "GA": 340,
+            "Preview": 13
           }
         },
         {
@@ -4485,8 +4520,8 @@
           "skuCount": 404,
           "stateCounts": {
             "Closing Down": 53,
-            "GA": 336,
-            "Preview": 15
+            "GA": 337,
+            "Preview": 14
           }
         },
         {
@@ -4605,8 +4640,20 @@
           "skuCount": 364,
           "stateCounts": {
             "Closing Down": 38,
-            "GA": 319,
-            "Preview": 7
+            "GA": 320,
+            "Preview": 6
+          }
+        },
+        {
+          "geography": "United States",
+          "offeringCount": 118,
+          "region": "North Central US",
+          "regionFlags": [],
+          "skuCount": 343,
+          "stateCounts": {
+            "Closing Down": 41,
+            "GA": 293,
+            "Preview": 9
           }
         },
         {
@@ -4658,18 +4705,6 @@
           }
         },
         {
-          "geography": "United States",
-          "offeringCount": 115,
-          "region": "North Central US",
-          "regionFlags": [],
-          "skuCount": 335,
-          "stateCounts": {
-            "Closing Down": 38,
-            "GA": 288,
-            "Preview": 9
-          }
-        },
-        {
           "geography": "Korea",
           "offeringCount": 114,
           "region": "Korea Central",
@@ -4696,7 +4731,7 @@
       ]
     }
   },
-  "generatedAt": "2026-12-18T12:49:42Z",
+  "generatedAt": "2026-12-23T13:51:55Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -4704,705 +4739,12 @@
   },
   "price": {
     "changes": {
-      "added": 5,
-      "addedSamples": [
-        {
-          "armRegionName": "japaneast",
-          "armSkuName": "Standard_D48ds_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2026-12-01T00:00:00Z",
-          "location": "JA East",
-          "meterId": "03526fa2-29e4-5696-8fbc-4e5a5233728e",
-          "meterName": "Standard_D48ds_v7",
-          "productId": "DZH318Z0V5ZT",
-          "productName": "Virtual Machines Ddsv7-series Linux",
-          "retailPrice": 5.059,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0V5ZT/043R",
-          "skuName": "Standard_D48ds_v7",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 5.059
-        },
-        {
-          "armRegionName": "japaneast",
-          "armSkuName": "Standard_E20s_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2026-12-01T00:00:00Z",
-          "location": "JA East",
-          "meterId": "03759d73-e9f2-5fdd-b66a-c31a0d80db48",
-          "meterName": "Standard_E20s_v7",
-          "productId": "DZH318Z0V615",
-          "productName": "Virtual Machines Esv7-series Windows",
-          "retailPrice": 3.015,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0V615/04CL",
-          "skuName": "Standard_E20s_v7",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 3.015
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_D32ds_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2026-12-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "054b8a39-4b10-5559-9c18-e5e456d7765e",
-          "meterName": "Standard_D32ds_v7 Spot",
-          "productId": "DZH318Z0V5ZQ",
-          "productName": "Virtual Machines Ddsv7-series Windows",
-          "retailPrice": 0.9588,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0V5ZQ/000N",
-          "skuName": "Standard_D32ds_v7 Spot",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 0.9588
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_D96ds_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2026-12-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "00de2c6d-1586-5f4b-b792-8bb1e781e522",
-          "meterName": "Standard_D96ds_v7 Spot",
-          "productId": "DZH318Z0V5ZT",
-          "productName": "Virtual Machines Ddsv7-series Linux",
-          "retailPrice": 1.9932,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0V5ZT/004B",
-          "skuName": "Standard_D96ds_v7 Spot",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 1.9932
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_E96ds_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2026-12-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "02433255-86b6-58c4-90a1-8d38cfce70bf",
-          "meterName": "Standard_E96ds_v7 Spot",
-          "productId": "DZH318Z0V61C",
-          "productName": "Virtual Machines Edsv7-series Linux",
-          "retailPrice": 2.4598,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0V61C/00PK",
-          "skuName": "Standard_E96ds_v7 Spot",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 2.4598
-        }
-      ],
-      "priceChanged": 80,
-      "priceChangedSamples": [
-        {
-          "from": 0.21025,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.105125,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.1044,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0522,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.0261,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.01305,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.0522,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0261,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.31175,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.1558,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.4379,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21888,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.4379,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21888,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.31175,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "australiaeast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.1558,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.29,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.145,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.144,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.072,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.036,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.018,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.072,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.036,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.43,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.2149,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.604,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.3019,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.604,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.3019,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.43,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "brazilsouth",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.2149,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.145,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0725,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.072,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.036,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.018,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.009,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.036,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.018,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.215,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.10745,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.302,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15095,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.302,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15095,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.215,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "eastus",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.10745,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.145,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0725,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.072,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.036,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.018,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.009,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.036,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.018,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.215,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.10745,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.302,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15095,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.302,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15095,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.215,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "eastus2",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.10745,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.21025,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.105125,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.1044,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0522,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.0261,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.01305,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.0522,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0261,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.31175,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.1558,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.4379,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21888,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.4379,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21888,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.31175,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "japaneast",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.1558,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.20735,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.103675,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.10296,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.05148,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.02574,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Batsv2",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.01287,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.05148,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Bafsv2",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.02574,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.30745,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dsv7 Ser Comp",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15365,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.43186,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Optimized Esv7 Ser Comp",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21586,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.43186,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv Memory Opt Easv7 Ser Comp",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.21586,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.30745,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flex Serv General Purpose Dasv7 Ser Comp",
-          "region": "northeurope",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.15365,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.203,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Basv2",
-          "region": "southeastasia",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.1015,
-          "unitOfMeasure": "1 Hour"
-        },
-        {
-          "from": 0.1008,
-          "meterName": "1 vCore",
-          "productName": "Azure Database for PostgreSQL Flexible Server Burstable Balsv2",
-          "region": "southeastasia",
-          "service": "Azure Database for PostgreSQL",
-          "skuName": "1 vCore",
-          "to": 0.0504,
-          "unitOfMeasure": "1 Hour"
-        }
-      ],
-      "removed": 5,
-      "removedSamples": [
-        {
-          "armRegionName": "japaneast",
-          "armSkuName": "Standard_D96a_v4",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2021-11-01T00:00:00Z",
-          "location": "JA East",
-          "meterId": "06f5a8e5-744b-5b55-a62c-6fdd282bdb06",
-          "meterName": "D96a v4/D96as v4",
-          "productId": "DZH318Z0CM94",
-          "productName": "Virtual Machines Dav4 Series Windows",
-          "retailPrice": 10.368,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0CM94/00CD",
-          "skuName": "D96a v4",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 10.368
-        },
-        {
-          "armRegionName": "japaneast",
-          "armSkuName": "Standard_D4als_v7",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2025-12-01T00:00:00Z",
-          "location": "JA East",
-          "meterId": "06fbebb4-d685-5a80-9ea6-faba758044d5",
-          "meterName": "D4als v7 Spot",
-          "productId": "DZH318Z0TBH4",
-          "productName": "Virtual Machines Dalsv7 Series Windows",
-          "retailPrice": 0.072626,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0TBH4/0285",
-          "skuName": "D4als v7 Spot",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 0.072626
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_E48d_v5",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2021-11-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "06b23fe0-e526-561e-9bde-23969bfc37f8",
-          "meterName": "E48d v5 Low Priority",
-          "productId": "DZH318Z08M9Q",
-          "productName": "Virtual Machines Edv5 Series Windows",
-          "retailPrice": 2.554,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z08M9Q/00DH",
-          "skuName": "Standard_E48d_v5 Low Priority",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 2.554
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_D32as_v5",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2021-11-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "06c9c4e5-62b4-550b-a84a-4f13b37c116b",
-          "meterName": "D32as v5 Low Priority",
-          "productId": "DZH318Z08W0T",
-          "productName": "Virtual Machines Dasv5 Series",
-          "retailPrice": 0.346,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z08W0T/000K",
-          "skuName": "Standard_D32as_v5 Low Priority",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 0.346
-        },
-        {
-          "armRegionName": "southeastasia",
-          "armSkuName": "Standard_L2as_v4",
-          "currencyCode": "USD",
-          "effectiveStartDate": "2025-11-01T00:00:00Z",
-          "location": "AP Southeast",
-          "meterId": "06ba1532-a9a4-5203-9aba-1ff85b4afd66",
-          "meterName": "L2as v4 Spot",
-          "productId": "DZH318Z0M2SF",
-          "productName": "Virtual Machines Lasv4 Series",
-          "retailPrice": 0.038069,
-          "serviceFamily": "Compute",
-          "serviceId": "DZH313Z7MMC8",
-          "serviceName": "Virtual Machines",
-          "skuId": "DZH318Z0M2SF/003L",
-          "skuName": "L2as v4 Spot",
-          "unitOfMeasure": "1 Hour",
-          "unitPrice": 0.038069
-        }
-      ]
+      "added": 0,
+      "addedSamples": [],
+      "priceChanged": 0,
+      "priceChangedSamples": [],
+      "removed": 0,
+      "removedSamples": []
     },
     "dataHash": "bd55d02a068cdaf2df1d48671bc09a4ebf50ee40bbe6c95cf5f0b724409b5cfe",
     "failures": [],
@@ -15479,9 +14821,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3412483,
-      "etag": "W/\"0439cd7be8cdd1:0\"",
-      "lastModified": "Tue, 15 Dec 2026 18:05:18 GMT",
+      "contentLength": 3435643,
+      "etag": "W/\"08d392ad91dd1:0\"",
+      "lastModified": "Mon, 21 Dec 2026 05:36:02 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
