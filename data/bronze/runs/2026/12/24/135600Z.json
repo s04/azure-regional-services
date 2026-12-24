@@ -1,0 +1,51 @@
+{
+  "availabilityHash": "c272d9c55cfa2f96562eccb2bcdc289e3aacbbb96579cf081620b2664d7ecacd",
+  "availabilityRows": 18044,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T13:56:00Z",
+  "medallion": {
+    "bronze": "source-shaped captures",
+    "gold": "dashboard-ready summaries and time series",
+    "silver": "normalized service and price datasets"
+  },
+  "priceFailures": [],
+  "priceHash": "bd55d02a068cdaf2df1d48671bc09a4ebf50ee40bbe6c95cf5f0b724409b5cfe",
+  "priceItems": 9062,
+  "priceQueries": 100,
+  "sources": {
+    "availability": {
+      "contentLength": 3435643,
+      "etag": "W/\"08d392ad91dd1:0\"",
+      "lastModified": "Mon, 21 Dec 2026 05:36:02 GMT",
+      "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
+    },
+    "prices": {
+      "apiVersion": "2023-01-01-preview",
+      "url": "https://prices.azure.com/api/retail/prices"
+    }
+  },
+  "trackedRegions": [
+    "eastus",
+    "eastus2",
+    "westus2",
+    "westeurope",
+    "northeurope",
+    "swedencentral",
+    "brazilsouth",
+    "japaneast",
+    "australiaeast",
+    "southeastasia"
+  ],
+  "trackedServices": [
+    "Virtual Machines",
+    "Storage",
+    "Azure App Service",
+    "SQL Database",
+    "Azure Kubernetes Service",
+    "Azure Cosmos DB",
+    "Functions",
+    "Load Balancer",
+    "Azure Database for PostgreSQL",
+    "Application Gateway"
+  ]
+}
