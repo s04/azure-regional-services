@@ -1,5 +1,5 @@
 {
-  "dataHash": "c272d9c55cfa2f96562eccb2bcdc289e3aacbbb96579cf081620b2664d7ecacd",
+  "dataHash": "1200f16f0fb69711ae1e3025ae78b76bd6012da840840967ee4106f4bb002db5",
   "rows": [
     {
       "geography": "Asia Pacific",
@@ -1538,6 +1538,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "App Service",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "App Service Free",
+      "state": "GA"
+    },
+    {
       "geography": "Saudi Arabia",
       "offering": "App Service",
       "region": "Saudi Arabia East",
@@ -1545,6 +1556,14 @@
       "regionFlags": [
         "early_access"
       ],
+      "sku": "App Service Free",
+      "state": "GA"
+    },
+    {
+      "geography": "Taiwan",
+      "offering": "App Service",
+      "region": "Taiwan North",
+      "regionDisplayName": "Taiwan North",
       "sku": "App Service Free",
       "state": "GA"
     },
@@ -3555,6 +3574,17 @@
       "regionDisplayName": "Korea South *",
       "regionFlags": [
         "restricted_access"
+      ],
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Automation",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
       ],
       "sku": "",
       "state": "GA"
@@ -5308,6 +5338,17 @@
       "offering": "Azure Analysis Services",
       "region": "Japan West",
       "regionDisplayName": "Japan West",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Azure Analysis Services",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -14937,6 +14978,17 @@
       "state": "Closing Down"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Azure Data Lake Storage Gen1",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "",
+      "state": "Closing Down"
+    },
+    {
       "geography": "Saudi Arabia",
       "offering": "Azure Data Lake Storage Gen1",
       "region": "Saudi Arabia East",
@@ -17497,6 +17549,17 @@
       "offering": "Azure Database for PostgreSQL",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "Azure Database for PostgreSQL - Flexible Server",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Azure Database for PostgreSQL",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Azure Database for PostgreSQL - Flexible Server",
       "state": "GA"
     },
@@ -21439,6 +21502,17 @@
       "offering": "Azure DNS",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "Azure DNS Private Resolver",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Azure DNS",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Azure DNS Private Resolver",
       "state": "GA"
     },
@@ -28720,6 +28794,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Azure Health Data Services",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Azure Health Data Services",
+      "state": "GA"
+    },
+    {
       "geography": "Qatar",
       "offering": "Azure Health Data Services",
       "region": "Qatar Central",
@@ -35403,6 +35488,17 @@
       "offering": "Azure Monitor",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "Log Analytics",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Azure Monitor",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Log Analytics",
       "state": "GA"
     },
@@ -57003,6 +57099,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Event Grid",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Event Grid Namespace",
+      "state": "GA"
+    },
+    {
       "geography": "Norway",
       "offering": "Event Grid",
       "region": "Norway East",
@@ -60705,6 +60812,17 @@
       "state": "GA"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Functions",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Consumption Plan",
+      "state": "GA"
+    },
+    {
       "geography": "South Africa",
       "offering": "Functions",
       "region": "South Africa North",
@@ -63125,6 +63243,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Functions",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Premium Plan",
+      "state": "GA"
+    },
+    {
       "geography": "Mexico",
       "offering": "Functions",
       "region": "Mexico Central",
@@ -63716,6 +63845,17 @@
       "state": "GA"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Functions",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Premium Plan Linux",
+      "state": "GA"
+    },
+    {
       "geography": "South Africa",
       "offering": "Functions",
       "region": "South Africa North",
@@ -64173,6 +64313,17 @@
       "offering": "HDInsight",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "HDInsight",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -65287,6 +65438,17 @@
       "regionDisplayName": "Korea South *",
       "regionFlags": [
         "restricted_access"
+      ],
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "IoT Hub",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
       ],
       "sku": "",
       "state": "GA"
@@ -70394,6 +70556,17 @@
       "offering": "Logic Apps",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Logic Apps",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "",
       "state": "GA"
     },
@@ -73835,6 +74008,17 @@
       "state": "Preview"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Microsoft Foundry",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "",
+      "state": "GA"
+    },
+    {
       "geography": "Norway",
       "offering": "Microsoft Foundry",
       "region": "Norway East",
@@ -75248,6 +75432,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Microsoft Foundry",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Azure Language",
+      "state": "GA"
+    },
+    {
       "geography": "Norway",
       "offering": "Microsoft Foundry",
       "region": "Norway East",
@@ -75260,6 +75455,17 @@
       "offering": "Microsoft Foundry",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "Azure Language",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Microsoft Foundry",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Azure Language",
       "state": "GA"
     },
@@ -76720,6 +76926,14 @@
       "offering": "Microsoft Foundry",
       "region": "East US 2",
       "regionDisplayName": "East US 2",
+      "sku": "Azure Vision - Face",
+      "state": "GA"
+    },
+    {
+      "geography": "United States",
+      "offering": "Microsoft Foundry",
+      "region": "North Central US",
+      "regionDisplayName": "North Central US",
       "sku": "Azure Vision - Face",
       "state": "GA"
     },
@@ -90483,6 +90697,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Storage",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Azure File Sync",
+      "state": "GA"
+    },
+    {
       "geography": "New Zealand",
       "offering": "Storage",
       "region": "New Zealand North",
@@ -95932,6 +96157,17 @@
       "regionDisplayName": "Korea South *",
       "regionFlags": [
         "restricted_access"
+      ],
+      "sku": "Ultra Disk Storage",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Storage",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
       ],
       "sku": "Ultra Disk Storage",
       "state": "GA"
@@ -100500,6 +100736,14 @@
       "state": "Closing Down"
     },
     {
+      "geography": "Taiwan",
+      "offering": "Virtual Machines",
+      "region": "Taiwan North",
+      "regionDisplayName": "Taiwan North",
+      "sku": "D-Series",
+      "state": "Closing Down"
+    },
+    {
       "geography": "United Arab Emirates",
       "offering": "Virtual Machines",
       "region": "UAE Central",
@@ -104412,6 +104656,17 @@
       "offering": "Virtual Machines",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "Dasv6-series",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Dasv6-series",
       "state": "GA"
     },
@@ -108501,6 +108756,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Ddsv6-series",
+      "state": "GA"
+    },
+    {
       "geography": "Mexico",
       "offering": "Virtual Machines",
       "region": "Mexico Central",
@@ -116397,6 +116663,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Dsv6-series",
+      "state": "GA"
+    },
+    {
       "geography": "Mexico",
       "offering": "Virtual Machines",
       "region": "Mexico Central",
@@ -119699,6 +119976,17 @@
       "offering": "Virtual Machines",
       "region": "Malaysia West",
       "regionDisplayName": "Malaysia West",
+      "sku": "Eadsv6-series",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Eadsv6-series",
       "state": "GA"
     },
@@ -134198,6 +134486,17 @@
       "state": "GA"
     },
     {
+      "geography": "Saudi Arabia",
+      "offering": "Virtual Machines",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Famsv6-series",
+      "state": "GA"
+    },
+    {
       "geography": "South Africa",
       "offering": "Virtual Machines",
       "region": "South Africa North",
@@ -134816,6 +135115,17 @@
       "offering": "Virtual Machines",
       "region": "Qatar Central",
       "regionDisplayName": "Qatar Central",
+      "sku": "Fasv6-series",
+      "state": "GA"
+    },
+    {
+      "geography": "Saudi Arabia",
+      "offering": "Virtual Machines",
+      "region": "Saudi Arabia East",
+      "regionDisplayName": "Saudi Arabia East **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "Fasv6-series",
       "state": "GA"
     },
@@ -140360,6 +140670,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "M-Series",
+      "state": "GA"
+    },
+    {
       "geography": "Mexico",
       "offering": "Virtual Machines",
       "region": "Mexico Central",
@@ -142917,6 +143238,17 @@
       "state": "GA"
     },
     {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
+      "sku": "Mv2 SKL-series",
+      "state": "GA"
+    },
+    {
       "geography": "Saudi Arabia",
       "offering": "Virtual Machines",
       "region": "Saudi Arabia East",
@@ -143521,6 +143853,14 @@
       "offering": "Virtual Machines",
       "region": "East US 2",
       "regionDisplayName": "East US 2",
+      "sku": "NCadsH100_v5-series",
+      "state": "GA"
+    },
+    {
+      "geography": "United States",
+      "offering": "Virtual Machines",
+      "region": "North Central US",
+      "regionDisplayName": "North Central US",
       "sku": "NCadsH100_v5-series",
       "state": "GA"
     },
@@ -144306,6 +144646,17 @@
       "offering": "Virtual Machines",
       "region": "Korea Central",
       "regionDisplayName": "Korea Central",
+      "sku": "NDsr H100 v5-Series",
+      "state": "GA"
+    },
+    {
+      "geography": "Malaysia",
+      "offering": "Virtual Machines",
+      "region": "Southeast Asia 3",
+      "regionDisplayName": "Southeast Asia 3 **",
+      "regionFlags": [
+        "early_access"
+      ],
       "sku": "NDsr H100 v5-Series",
       "state": "GA"
     },

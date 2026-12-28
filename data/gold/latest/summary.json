@@ -1,14 +1,366 @@
 {
   "availability": {
     "changes": {
-      "added": 0,
-      "addedSamples": [],
+      "added": 33,
+      "addedSamples": [
+        {
+          "geography": "United States",
+          "offering": "Microsoft Foundry",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "Azure Vision - Face",
+          "state": "GA"
+        },
+        {
+          "geography": "United States",
+          "offering": "Virtual Machines",
+          "region": "North Central US",
+          "regionDisplayName": "North Central US",
+          "sku": "NCadsH100_v5-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Azure Database for PostgreSQL",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Database for PostgreSQL - Flexible Server",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Functions",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Consumption Plan",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Functions",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Premium Plan Linux",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Microsoft Foundry",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Language",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Virtual Machines",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Famsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Saudi Arabia",
+          "offering": "Virtual Machines",
+          "region": "Saudi Arabia East",
+          "regionDisplayName": "Saudi Arabia East **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Fasv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "App Service",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "App Service Free",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Automation",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Analysis Services",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure DNS",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure DNS Private Resolver",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Health Data Services",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Health Data Services",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Azure Monitor",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Log Analytics",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Event Grid",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Event Grid Namespace",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Functions",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Premium Plan",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "HDInsight",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "IoT Hub",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Logic Apps",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Microsoft Foundry",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Microsoft Foundry",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure Language",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Storage",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Azure File Sync",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Storage",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Ultra Disk Storage",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Dasv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Ddsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Dsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Eadsv6-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "M-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "Mv2 SKL-series",
+          "state": "GA"
+        },
+        {
+          "geography": "Malaysia",
+          "offering": "Virtual Machines",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "NDsr H100 v5-Series",
+          "state": "GA"
+        },
+        {
+          "geography": "Taiwan",
+          "offering": "App Service",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North",
+          "sku": "App Service Free",
+          "state": "GA"
+        },
+        {
+          "geography": "Taiwan",
+          "offering": "Virtual Machines",
+          "region": "Taiwan North",
+          "regionDisplayName": "Taiwan North",
+          "sku": "D-Series",
+          "state": "Closing Down"
+        }
+      ],
       "removed": 0,
       "removedSamples": [],
       "stateChanged": 0,
       "stateChangedSamples": []
     },
-    "dataHash": "c272d9c55cfa2f96562eccb2bcdc289e3aacbbb96579cf081620b2664d7ecacd",
+    "dataHash": "1200f16f0fb69711ae1e3025ae78b76bd6012da840840967ee4106f4bb002db5",
     "summary": {
       "geographies": [
         {
@@ -85,7 +437,7 @@
         },
         {
           "geography": "Malaysia",
-          "rowCount": 384
+          "rowCount": 407
         },
         {
           "geography": "Mexico",
@@ -109,7 +461,7 @@
         },
         {
           "geography": "Saudi Arabia",
-          "rowCount": 180
+          "rowCount": 186
         },
         {
           "geography": "South Africa",
@@ -129,7 +481,7 @@
         },
         {
           "geography": "Taiwan",
-          "rowCount": 226
+          "rowCount": 228
         },
         {
           "geography": "United Arab Emirates",
@@ -141,7 +493,7 @@
         },
         {
           "geography": "United States",
-          "rowCount": 3397
+          "rowCount": 3399
         },
         {
           "geography": "Unknown",
@@ -157,7 +509,7 @@
           "regionCount": 68,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 126
+            "GA": 127
           }
         },
         {
@@ -176,7 +528,7 @@
           "regionCount": 67,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 171
+            "GA": 173
           }
         },
         {
@@ -262,7 +614,7 @@
           "skuCount": 9,
           "stateCounts": {
             "Closing Down": 80,
-            "GA": 435
+            "GA": 438
           }
         },
         {
@@ -317,7 +669,7 @@
           "regionCount": 67,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 879
+            "GA": 881
           }
         },
         {
@@ -344,8 +696,8 @@
           "regionCount": 67,
           "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 1032,
-            "GA": 4806,
+            "Closing Down": 1033,
+            "GA": 4816,
             "Preview": 19
           }
         },
@@ -382,7 +734,7 @@
           "regionCount": 66,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 157,
+            "GA": 158,
             "Preview": 28
           }
         },
@@ -402,7 +754,7 @@
           "skuCount": 7,
           "stateCounts": {
             "Closing Down": 15,
-            "GA": 231,
+            "GA": 232,
             "Preview": 4
           }
         },
@@ -451,7 +803,7 @@
           "regionCount": 66,
           "skuCount": 2,
           "stateCounts": {
-            "GA": 101,
+            "GA": 102,
             "Preview": 1
           }
         },
@@ -594,6 +946,16 @@
         },
         {
           "geographyCount": 33,
+          "offering": "Logic Apps",
+          "regionCount": 63,
+          "skuCount": 4,
+          "stateCounts": {
+            "GA": 106,
+            "Preview": 10
+          }
+        },
+        {
+          "geographyCount": 33,
           "offering": "Azure Bastion",
           "regionCount": 62,
           "skuCount": 3,
@@ -618,16 +980,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 62
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "Logic Apps",
-          "regionCount": 62,
-          "skuCount": 4,
-          "stateCounts": {
-            "GA": 105,
-            "Preview": 10
           }
         },
         {
@@ -659,22 +1011,22 @@
           }
         },
         {
+          "geographyCount": 33,
+          "offering": "HDInsight",
+          "regionCount": 61,
+          "skuCount": 2,
+          "stateCounts": {
+            "Closing Down": 47,
+            "GA": 61
+          }
+        },
+        {
           "geographyCount": 29,
           "offering": "Cloud Services Extended Support",
           "regionCount": 60,
           "skuCount": 1,
           "stateCounts": {
             "Closing Down": 60
-          }
-        },
-        {
-          "geographyCount": 33,
-          "offering": "HDInsight",
-          "regionCount": 60,
-          "skuCount": 2,
-          "stateCounts": {
-            "Closing Down": 47,
-            "GA": 60
           }
         },
         {
@@ -693,6 +1045,17 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 59
+          }
+        },
+        {
+          "geographyCount": 27,
+          "offering": "Automation",
+          "regionCount": 57,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 25,
+            "GA": 80,
+            "Preview": 1
           }
         },
         {
@@ -720,17 +1083,6 @@
           "skuCount": 1,
           "stateCounts": {
             "GA": 57
-          }
-        },
-        {
-          "geographyCount": 26,
-          "offering": "Automation",
-          "regionCount": 56,
-          "skuCount": 3,
-          "stateCounts": {
-            "Closing Down": 25,
-            "GA": 79,
-            "Preview": 1
           }
         },
         {
@@ -804,7 +1156,7 @@
           "skuCount": 23,
           "stateCounts": {
             "Closing Down": 100,
-            "GA": 419,
+            "GA": 423,
             "Preview": 19
           }
         },
@@ -814,7 +1166,7 @@
           "regionCount": 52,
           "skuCount": 2,
           "stateCounts": {
-            "GA": 89
+            "GA": 90
           }
         },
         {
@@ -1044,23 +1396,23 @@
           }
         },
         {
+          "geographyCount": 21,
+          "offering": "Azure Health Data Services",
+          "regionCount": 34,
+          "skuCount": 3,
+          "stateCounts": {
+            "Closing Down": 26,
+            "GA": 48,
+            "Preview": 9
+          }
+        },
+        {
           "geographyCount": 12,
           "offering": "Azure Managed Applications",
           "regionCount": 34,
           "skuCount": 1,
           "stateCounts": {
             "GA": 34
-          }
-        },
-        {
-          "geographyCount": 20,
-          "offering": "Azure Health Data Services",
-          "regionCount": 33,
-          "skuCount": 3,
-          "stateCounts": {
-            "Closing Down": 26,
-            "GA": 47,
-            "Preview": 9
           }
         },
         {
@@ -1146,6 +1498,15 @@
           }
         },
         {
+          "geographyCount": 15,
+          "offering": "Azure Analysis Services",
+          "regionCount": 27,
+          "skuCount": 1,
+          "stateCounts": {
+            "GA": 27
+          }
+        },
+        {
           "geographyCount": 16,
           "offering": "Azure Container Storage",
           "regionCount": 27,
@@ -1188,15 +1549,6 @@
           "skuCount": 1,
           "stateCounts": {
             "Closing Down": 27
-          }
-        },
-        {
-          "geographyCount": 14,
-          "offering": "Azure Analysis Services",
-          "regionCount": 26,
-          "skuCount": 1,
-          "stateCounts": {
-            "GA": 26
           }
         },
         {
@@ -1308,6 +1660,15 @@
           }
         },
         {
+          "geographyCount": 9,
+          "offering": "Azure Data Lake Storage Gen1",
+          "regionCount": 14,
+          "skuCount": 1,
+          "stateCounts": {
+            "Closing Down": 14
+          }
+        },
+        {
           "geographyCount": 8,
           "offering": "Azure Digital Twins",
           "regionCount": 14,
@@ -1323,15 +1684,6 @@
           "skuCount": 1,
           "stateCounts": {
             "Preview": 14
-          }
-        },
-        {
-          "geographyCount": 8,
-          "offering": "Azure Data Lake Storage Gen1",
-          "regionCount": 13,
-          "skuCount": 1,
-          "stateCounts": {
-            "Closing Down": 13
           }
         },
         {
@@ -2571,10 +2923,10 @@
           "offeringCount": 118,
           "region": "North Central US",
           "regionFlags": [],
-          "skuCount": 343,
+          "skuCount": 345,
           "stateCounts": {
             "Closing Down": 41,
-            "GA": 293,
+            "GA": 295,
             "Preview": 9
           }
         },
@@ -2863,10 +3215,10 @@
           "offeringCount": 80,
           "region": "Taiwan North",
           "regionFlags": [],
-          "skuCount": 226,
+          "skuCount": 228,
           "stateCounts": {
-            "Closing Down": 20,
-            "GA": 204,
+            "Closing Down": 21,
+            "GA": 205,
             "Preview": 2
           }
         },
@@ -3109,11 +3461,24 @@
           "regionFlags": [
             "early_access"
           ],
-          "skuCount": 180,
+          "skuCount": 186,
           "stateCounts": {
             "Closing Down": 19,
-            "GA": 160,
+            "GA": 166,
             "Preview": 1
+          }
+        },
+        {
+          "geography": "Malaysia",
+          "offeringCount": 64,
+          "region": "Southeast Asia 3",
+          "regionFlags": [
+            "early_access"
+          ],
+          "skuCount": 185,
+          "stateCounts": {
+            "Closing Down": 19,
+            "GA": 166
           }
         },
         {
@@ -3128,19 +3493,6 @@
             "Closing Down": 14,
             "GA": 139,
             "Preview": 4
-          }
-        },
-        {
-          "geography": "Malaysia",
-          "offeringCount": 58,
-          "region": "Southeast Asia 3",
-          "regionFlags": [
-            "early_access"
-          ],
-          "skuCount": 162,
-          "stateCounts": {
-            "Closing Down": 18,
-            "GA": 144
           }
         },
         {
@@ -3530,6 +3882,17 @@
           "state": "Closing Down"
         },
         {
+          "geography": "Malaysia",
+          "offering": "Azure Data Lake Storage Gen1",
+          "region": "Southeast Asia 3",
+          "regionDisplayName": "Southeast Asia 3 **",
+          "regionFlags": [
+            "early_access"
+          ],
+          "sku": "",
+          "state": "Closing Down"
+        },
+        {
           "geography": "Saudi Arabia",
           "offering": "Azure Data Lake Storage Gen1",
           "region": "Saudi Arabia East",
@@ -3587,21 +3950,13 @@
           "regionDisplayName": "South Central US",
           "sku": "",
           "state": "Closing Down"
-        },
-        {
-          "geography": "United States",
-          "offering": "Azure Data Lake Storage Gen1",
-          "region": "West US",
-          "regionDisplayName": "West US",
-          "sku": "",
-          "state": "Closing Down"
         }
       ],
-      "rowCount": 18044,
+      "rowCount": 18077,
       "skuCount": 526,
       "stateCounts": {
-        "Closing Down": 1979,
-        "GA": 15701,
+        "Closing Down": 1981,
+        "GA": 15732,
         "Preview": 364
       },
       "topOfferingsByRegionCount": [
@@ -3611,7 +3966,7 @@
           "regionCount": 68,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 126
+            "GA": 127
           }
         },
         {
@@ -3630,7 +3985,7 @@
           "regionCount": 67,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 171
+            "GA": 173
           }
         },
         {
@@ -3716,7 +4071,7 @@
           "skuCount": 9,
           "stateCounts": {
             "Closing Down": 80,
-            "GA": 435
+            "GA": 438
           }
         },
         {
@@ -3771,7 +4126,7 @@
           "regionCount": 67,
           "skuCount": 16,
           "stateCounts": {
-            "GA": 879
+            "GA": 881
           }
         },
         {
@@ -3798,8 +4153,8 @@
           "regionCount": 67,
           "skuCount": 169,
           "stateCounts": {
-            "Closing Down": 1032,
-            "GA": 4806,
+            "Closing Down": 1033,
+            "GA": 4816,
             "Preview": 19
           }
         },
@@ -3836,7 +4191,7 @@
           "regionCount": 66,
           "skuCount": 4,
           "stateCounts": {
-            "GA": 157,
+            "GA": 158,
             "Preview": 28
           }
         }
@@ -4063,10 +4418,10 @@
           "offeringCount": 118,
           "region": "North Central US",
           "regionFlags": [],
-          "skuCount": 343,
+          "skuCount": 345,
           "stateCounts": {
             "Closing Down": 41,
-            "GA": 293,
+            "GA": 295,
             "Preview": 9
           }
         },
@@ -4145,7 +4500,7 @@
       ]
     }
   },
-  "generatedAt": "2026-12-25T22:57:48Z",
+  "generatedAt": "2026-12-28T16:43:15Z",
   "layers": {
     "bronze": "data/bronze/latest",
     "gold": "data/gold/latest",
@@ -14235,9 +14590,9 @@
   "schemaVersion": 1,
   "sources": {
     "availability": {
-      "contentLength": 3435643,
-      "etag": "W/\"08d392ad91dd1:0\"",
-      "lastModified": "Mon, 21 Dec 2026 05:36:02 GMT",
+      "contentLength": 3442036,
+      "etag": "W/\"0a58de2ba96dd1:0\"",
+      "lastModified": "Mon, 28 Dec 2026 11:02:10 GMT",
       "url": "https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/table"
     },
     "prices": {
