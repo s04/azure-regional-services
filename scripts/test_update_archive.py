@@ -35,11 +35,11 @@ class FetchTests(unittest.TestCase):
 
 class ArchiveTests(unittest.TestCase):
     def test_failed_query_stops_before_building_snapshot(self):
-        failure = {"service": "Storage", "region": "eastus", "error": "timeout"}
         with (
             patch.object(archive, "fetch", return_value=(b"const data = []", {})),
-            patch.object(archive, "fetch_price_snapshot", return_value={"failures": [failure]}),
+            patch.object(archive, "fetch_json", side_effect=TimeoutError()) as query,
             patch.object(archive, "build_medallion_documents") as build,
         ):
             self.assertEqual(archive.main(), 2)
+            query.assert_called_once()
             build.assert_not_called()

@@ -452,7 +452,6 @@ def fetch_price_snapshot(
 ) -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     query_summaries: list[dict[str, Any]] = []
-    failures: list[dict[str, str]] = []
 
     for service in services:
         for region in regions:
@@ -464,14 +463,8 @@ def fetch_price_snapshot(
                 try:
                     payload, _headers = fetch_json(url, timeout)
                 except Exception as exc:  # noqa: BLE001
-                    failures.append(
-                        {
-                            "error": str(exc),
-                            "region": region,
-                            "service": service,
-                        }
-                    )
-                    break
+                    # A partial snapshot cannot be published. Stop before further requests.
+                    return {"failures": [{"error": repr(exc), "region": region, "service": service}]}
 
                 page_items = payload.get("Items", [])
                 remaining = max_items_per_query - len(query_items)
@@ -516,7 +509,7 @@ def fetch_price_snapshot(
     query_summaries.sort(key=lambda item: (item["service"], item["region"]))
 
     return {
-        "failures": failures,
+        "failures": [],
         "items": all_items,
         "querySummaries": query_summaries,
         "trackedRegions": regions,
