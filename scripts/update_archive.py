@@ -12,8 +12,10 @@ import sys
 import time
 from collections import Counter
 from datetime import UTC, datetime
+from http.client import IncompleteRead
 from pathlib import Path
 from typing import Any
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -97,10 +99,24 @@ def fetch(url: str, accept: str, timeout: int = 60) -> tuple[bytes, dict[str, st
             "User-Agent": USER_AGENT,
         },
     )
-    with urlopen(request, timeout=timeout) as response:
-        body = response.read()
-        headers = {key.lower(): value for key, value in response.headers.items()}
-    return body, headers
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=timeout) as response:
+                body = response.read()
+                headers = {key.lower(): value for key, value in response.headers.items()}
+            return body, headers
+        except (OSError, IncompleteRead) as exc:
+            delay = 2 ** (attempt + 1)
+            if isinstance(exc, HTTPError):
+                if exc.code not in (408, 429, 500, 502, 503, 504):
+                    raise
+                retry_after = exc.headers.get("Retry-After", "")
+                if retry_after.isdecimal():
+                    delay = max(delay, int(retry_after))
+            if attempt == 2 or delay > 60:
+                raise
+            print(f"{exc!r}, retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
 
 
 def fetch_json(url: str, timeout: int = 60) -> tuple[dict[str, Any], dict[str, str]]:
@@ -888,6 +904,11 @@ def main() -> int:
     price_snapshot = fetch_price_snapshot(
         tracked_services, tracked_regions, max_items_per_query, timeout
     )
+    if price_snapshot["failures"]:
+        for failure in price_snapshot["failures"]:
+            print("Price query failed for {service} in {region}: {error}".format(**failure), file=sys.stderr)
+        return 2
+
     price_items = price_snapshot["items"]
     price_hash = stable_hash(
         {
@@ -939,9 +960,6 @@ def main() -> int:
         f"{availability_summary['offeringCount']} offerings, "
         f"{len(price_items)} tracked price items"
     )
-    if price_snapshot["failures"]:
-        print(f"Price query failures: {len(price_snapshot['failures'])}", file=sys.stderr)
-        return 2
     return 0
 
 
